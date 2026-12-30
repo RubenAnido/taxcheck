@@ -96,6 +96,7 @@ export interface ResultadoRenta {
   /** Impuesto entre ingresos, para compararlo con lo que retuvo cada uno. */
   porcentajeImpuesto: string;
   fuenteRetenciones: Fuente;
+  fuenteRepartoIrpf: Fuente;
   obligacion: ObligacionDeclarar;
   /** `null` si no hay hijos. */
   ahorroHijos: AhorroHijos | null;
@@ -476,6 +477,7 @@ export function calcularRenta(
     })),
     porcentajeImpuesto: porcentaje(impuesto, ingresos),
     fuenteRetenciones: estado.retenciones.fuente,
+    fuenteRepartoIrpf: estado.repartoIrpf.fuente,
     obligacion: obligacionDeDeclarar(pagadores, estado.obligacionDeclarar),
     ahorroHijos,
     pasos,

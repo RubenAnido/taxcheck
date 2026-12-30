@@ -98,6 +98,8 @@ export interface ValoresEstado {
   };
   /** Norma que dice cómo calcula cada pagador su retención. */
   retenciones: { fuente: Fuente };
+  /** Norma que reparte el IRPF entre el Estado y las comunidades. */
+  repartoIrpf: { fuente: Fuente };
 }
 
 export interface ValoresComunidad {
@@ -107,4 +109,28 @@ export interface ValoresComunidad {
   escalaGeneral: Escala;
   minimoContribuyente: MinimoContribuyente;
   minimoHijos: MinimoHijos;
+}
+
+/** Tipos de cotización: "23.6" es el 23,6 %. */
+export interface TiposCotizacion {
+  empresa: Decimal;
+  trabajador: Decimal;
+}
+
+/** Cotización a la Seguridad Social de un sueldo del Régimen General. */
+export interface ValoresCotizacion {
+  ejercicio: number;
+  conceptos: {
+    nombre: string;
+    paraQue: string;
+    tipos: TiposCotizacion;
+    fuente: Fuente;
+  }[];
+  /** Por encima de este sueldo mensual ya no se cotiza por los conceptos. */
+  tope: { mensual: Decimal; fuente: Fuente };
+  /** Cuota por la parte del sueldo mensual que pasa del tope. */
+  solidaridad: {
+    tramos: { hasta: Decimal | null; tipos: TiposCotizacion }[];
+    fuente: Fuente;
+  };
 }

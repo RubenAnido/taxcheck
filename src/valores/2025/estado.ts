@@ -72,6 +72,14 @@ export const estado2025: ValoresEstado = {
     otrosPagadores: "1500",
     fuente: fuente("art. 96"),
   },
+  repartoIrpf: {
+    fuente: {
+      norma: "Ley 22/2009, de financiación de las comunidades, art. 26",
+      enlace: "https://www.boe.es/buscar/act.php?id=BOE-A-2009-20375",
+      comprobado: "2026-12-30",
+      estado: "definitivo",
+    },
+  },
   retenciones: {
     fuente: {
       norma: "Real Decreto 439/2007, reglamento del IRPF, arts. 81 y 83",

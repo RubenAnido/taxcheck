@@ -1,6 +1,6 @@
 # Plan de la entrega 1: renta de 2026 explicada
 
-**Estado:** aprobado el 30-12-2026. Pasos 1 a 6 terminados. Desarrolla el apartado 5 de [requisitos.md](requisitos.md).
+**Estado:** aprobado el 30-12-2026. Pasos 1 a 7 terminados. Desarrolla el apartado 5 de [requisitos.md](requisitos.md).
 
 ## Resultado
 
@@ -63,6 +63,11 @@ Los pasos 1 a 10 no publican nada.
 - **Redondeo de la escala.** El cálculo oficial parte de la cuota acumulada que publica la norma en cada tramo, ya redondeada. Sumar los tramos sin redondear puede fallar por un céntimo.
 - **Edad.** El aumento del mínimo se aplica a quien cumple 65 o 75 años en el ejercicio, aunque la ley diga «superior a».
 - **Deducción ligada al salario mínimo.** Renta WEB Open no la aplica sola: hay que rellenar una ventana aparte. La web debe avisar de ello a quien le corresponda.
+
+### Reparto del IRPF
+
+- **Deducción ligada al salario mínimo.** Se enseña aparte. La Ley 22/2009, art. 26, da a la comunidad su cuota completa y no le descuenta esta deducción, así que parece que la asume el Estado. Es una lectura del texto, sin confirmar: la web no lo afirma.
+- **Parte de la empresa.** Se deduce de lo que cotizó la persona, con contrato indefinido. Por encima del tope se supone el mismo sueldo todos los meses.
 
 ## Riesgos
 

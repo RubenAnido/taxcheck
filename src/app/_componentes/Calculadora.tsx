@@ -14,6 +14,8 @@ import {
   type PagadorEscrito,
 } from "@/entrada/renta";
 import { calcularRenta, type ResultadoRenta } from "@/motor/renta";
+import { calcularReparto, type Reparto } from "@/motor/reparto";
+import { cotizacion2026 } from "@/valores/2026/cotizacion";
 import { estado2026 } from "@/valores/2026/estado";
 import { madrid2026 } from "@/valores/2026/madrid";
 import { Campo } from "./Campo";
@@ -59,7 +61,7 @@ const EJEMPLO_CON_PARO: Formulario = {
 export function Calculadora() {
   const [formulario, setFormulario] = useState(FORMULARIO_VACIO);
   const [errores, setErrores] = useState<Errores>({});
-  const [resultado, setResultado] = useState<ResultadoRenta | null>(null);
+  const [resultado, setResultado] = useState<{ renta: ResultadoRenta; reparto: Reparto } | null>(null);
   const tituloResultado = useRef<HTMLHeadingElement>(null);
   const botonHijo = useRef<HTMLButtonElement>(null);
   const botonAnadir = useRef<HTMLButtonElement>(null);
@@ -144,7 +146,8 @@ export function Calculadora() {
     }
     flushSync(() => {
       setErrores({});
-      setResultado(calcularRenta(leido.datos, estado2026, madrid2026));
+      const renta = calcularRenta(leido.datos, estado2026, madrid2026);
+      setResultado({ renta, reparto: calcularReparto(leido.datos, renta, cotizacion2026) });
     });
     tituloResultado.current?.focus();
   };
@@ -233,7 +236,7 @@ export function Calculadora() {
           </button>
         </div>
       </form>
-      {resultado && <Resultado r={resultado} ref={tituloResultado} />}
+      {resultado && <Resultado r={resultado.renta} reparto={resultado.reparto} ref={tituloResultado} />}
     </>
   );
 }

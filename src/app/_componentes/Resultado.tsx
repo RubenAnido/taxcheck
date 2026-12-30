@@ -1,7 +1,9 @@
 import type { Ref } from "react";
 import { euros, type Paso } from "@/motor/explicacion";
 import type { AhorroHijos, ResultadoRenta } from "@/motor/renta";
-import type { Fuente } from "@/valores/tipos";
+import type { Reparto as DatosReparto } from "@/motor/reparto";
+import { Norma } from "./Norma";
+import { Reparto } from "./Reparto";
 
 const GRUPOS: { titulo: string; pasos: string[] }[] = [
   {
@@ -16,20 +18,6 @@ const GRUPOS: { titulo: string; pasos: string[] }[] = [
 ];
 
 const porcentaje = (p: string) => `${p.replace(".", ",")} %`;
-const fecha = (iso: string) => iso.split("-").reverse().join("-");
-
-function Norma({ fuente }: { fuente: Fuente }) {
-  return (
-    <>
-      <a href={fuente.enlace} rel="noreferrer" className="text-teal-900 underline">
-        {fuente.norma}
-      </a>{" "}
-      <span className="text-stone-600">
-        (comprobado el <span className="whitespace-nowrap">{fecha(fuente.comprobado)}</span>)
-      </span>
-    </>
-  );
-}
 
 function Retenciones({ r }: { r: ResultadoRenta }) {
   const celda = "py-2 pl-3 text-right tabular-nums";
@@ -235,7 +223,13 @@ function Desplegable({ paso }: { paso: Paso }) {
   );
 }
 
-export function Resultado({ r, ref }: { r: ResultadoRenta; ref: Ref<HTMLHeadingElement> }) {
+interface Props {
+  r: ResultadoRenta;
+  reparto: DatosReparto;
+  ref: Ref<HTMLHeadingElement>;
+}
+
+export function Resultado({ r, reparto, ref }: Props) {
   const importe = euros(r.resultado.replace("-", ""));
   const aDevolver = r.resultado.startsWith("-");
   const cero = Number(r.resultado) === 0;
@@ -292,6 +286,8 @@ export function Resultado({ r, ref }: { r: ResultadoRenta; ref: Ref<HTMLHeadingE
           )}
         </div>
       ))}
+
+      {Number(reparto.total) > 0 && <Reparto r={r} reparto={reparto} />}
     </section>
   );
 }
