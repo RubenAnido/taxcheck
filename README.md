@@ -4,6 +4,7 @@ Web gratuita que explica la nómina y la renta en España. Está en construcció
 
 - [Requisitos de la fase 1](docs/requisitos.md)
 - [Plan de la primera entrega](docs/plan-entrega-1.md)
+- [Fichas de normas del Estado y de cada comunidad](docs/normas/README.md)
 
 ## Trabajar en el proyecto
 
@@ -16,6 +17,7 @@ Hace falta Node.js 22 o posterior.
 | `npm test` | Pasa las pruebas |
 | `npm run lint` | Revisa el código |
 | `npm run build` | Genera la web en la carpeta `out` |
+| `npm run normas comprobar` | Avisa si el BOE ha cambiado alguna ley |
 
 Todos los datos de ejemplo y de prueba son inventados. No añadas datos de personas reales.
 
