@@ -5,6 +5,8 @@
 
 ## Escala (art. 18 bis)
 
+La publicó la Ley 9/2025 con efectos desde el 1 de enero de **2025**: vale igual para 2025 y 2026.
+
 | Desde | Cuota previa | Tipo |
 |---:|---:|---:|
 | 0 | 0 | 9 % |

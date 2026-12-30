@@ -106,6 +106,8 @@ export interface ValoresComunidad {
   ejercicio: number;
   id: string;
   nombre: string;
+  /** Con el artículo que lleve en una frase: «la Región de Murcia». */
+  enFrase: string;
   escalaGeneral: Escala;
   minimoContribuyente: MinimoContribuyente;
   minimoHijos: MinimoHijos;

@@ -10,7 +10,7 @@ export default function Inicio() {
       <div className="mt-6 rounded-lg border-l-4 border-amber-600 bg-amber-50 p-4">
         <p>
           <strong>Versión de prueba.</strong> Calcula la renta de <strong>2026</strong>, la que se
-          declara en 2027, solo en la <strong>Comunidad de Madrid</strong>.
+          declara en 2027, si vivías en España y fuera del País Vasco, Navarra, Ceuta y Melilla.
         </p>
         <p className="mt-2">
           Aún no sirve para la declaración conjunta ni si tienes discapacidad, padres a cargo, plan de

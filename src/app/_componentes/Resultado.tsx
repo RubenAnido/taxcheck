@@ -136,7 +136,7 @@ function AhorroPorHijos({ a }: { a: AhorroHijos }) {
         <ul className="mt-2 list-disc space-y-1 pl-5">
           <li>la deducción por maternidad, con hijos menores de 3 años;</li>
           <li>la de familia numerosa, o la de quien cría solo a dos hijos;</li>
-          <li>las de la Comunidad de Madrid, como nacimiento, gastos educativos o cuidado de hijos;</li>
+          <li>las deducciones por hijos de tu comunidad;</li>
           <li>la declaración conjunta, que puede convenir si crías a tus hijos sin pareja.</li>
         </ul>
       </div>

@@ -19,7 +19,9 @@
 
 ## Mínimos (art. 2)
 
-Suben un 10 %: el del contribuyente mayor de 65 y de 75 años, el del segundo hijo y siguientes, el de ascendientes y el de discapacidad. **No suben** los 5.550 generales ni los 2.400 del primer hijo.
+Suben un 10 %: el del contribuyente mayor de 65 y de 75 años, el del segundo hijo y siguientes, el de ascendientes y el de discapacidad. **No suben** los 2.400 del primer hijo ni los 5.550 de quien tiene menos de 65 años.
+
+Desde los 65 años sube el mínimo entero, también los 5.550: 6.105 + 1.265, y otros 1.540 desde los 75. El texto no lo deja claro, pero es lo que aplica el simulador de 2025.
 
 ## Deducciones
 

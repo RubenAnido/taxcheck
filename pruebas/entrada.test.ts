@@ -38,7 +38,7 @@ describe("formulario", () => {
     retencion: "4.900,10",
   };
   const leer = (nacimiento: string, ...pagadores: PagadorEscrito[]) =>
-    leerFormulario({ nacimiento, hijos: [], pagadores, alquiler: ALQUILER_VACIO }, 2026, 25);
+    leerFormulario({ comunidad: "madrid", nacimiento, hijos: [], pagadores, alquiler: ALQUILER_VACIO }, 2026, 25);
   const errores = (cambios: Partial<PagadorEscrito>) => {
     const leido = leer("1985", { ...empresa, ...cambios });
     return "errores" in leido ? Object.keys(leido.errores) : [];
@@ -46,6 +46,7 @@ describe("formulario", () => {
 
   it("pasa los datos al motor; la especie vacía es cero", () => {
     expect(leer("1985", empresa)).toEqual({
+      comunidad: "madrid",
       datos: {
         nacimiento: 1985,
         hijos: [],
@@ -68,6 +69,7 @@ describe("formulario", () => {
   it("señala cada campo que falta", () => {
     const leido = leerFormulario(FORMULARIO_VACIO, 2026, 25);
     expect("errores" in leido && Object.keys(leido.errores)).toEqual([
+      "comunidad",
       "nacimiento",
       idCampo(0, "dinerario"),
       idCampo(0, "seguridadSocial"),
@@ -93,7 +95,7 @@ describe("formulario", () => {
   it("comprueba la edad de los hijos", () => {
     const con = (nacimiento: string) => {
       const hijos = [{ clave: 3, nacimiento, reparto: "mitad" as const }];
-      return leerFormulario({ nacimiento: "1975", hijos, pagadores: [empresa], alquiler: ALQUILER_VACIO }, 2026, 25);
+      return leerFormulario({ comunidad: "madrid", nacimiento: "1975", hijos, pagadores: [empresa], alquiler: ALQUILER_VACIO }, 2026, 25);
     };
     for (const malo of ["", "15", "2027", "2001"]) {
       const leido = con(malo);

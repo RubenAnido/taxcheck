@@ -26,6 +26,8 @@ export interface HijoEscrito {
 export type AlquilerEscrito = DatosAlquiler;
 
 export interface Formulario {
+  /** Identificador de la comunidad; vacío hasta que se elige. */
+  comunidad: string;
   nacimiento: string;
   hijos: HijoEscrito[];
   pagadores: PagadorEscrito[];
@@ -34,7 +36,7 @@ export interface Formulario {
 
 export type Importe = Exclude<keyof PagadorEscrito, "clave" | "tipo">;
 
-/** Errores por identificador de campo: "nacimiento", `idCampo`, `idHijo` o `idAlquiler`. */
+/** Errores por identificador de campo: "comunidad", "nacimiento", `idCampo`, `idHijo` o `idAlquiler`. */
 export type Errores = Record<string, string>;
 
 export const idCampo = (clave: number, campo: Importe) => `pagador-${clave}-${campo}`;
@@ -57,6 +59,7 @@ export const pagadorVacio = (clave: number, tipo: TipoPagador = "empresa"): Paga
 });
 
 export const FORMULARIO_VACIO: Formulario = {
+  comunidad: "",
   nacimiento: "",
   hijos: [],
   pagadores: [pagadorVacio(0)],
@@ -173,8 +176,9 @@ export function leerFormulario(
   f: Formulario,
   ejercicio: number,
   hijoMenorDe: number,
-): { datos: DatosRenta; alquiler: DatosAlquiler | null } | { errores: Errores } {
+): { comunidad: string; datos: DatosRenta; alquiler: DatosAlquiler | null } | { errores: Errores } {
   const errores: Errores = {};
+  if (f.comunidad === "") errores.comunidad = "Elige tu comunidad.";
 
   const nacimiento = f.nacimiento.trim();
   const edad = ejercicio - Number(nacimiento);
@@ -189,5 +193,5 @@ export function leerFormulario(
   const alquiler = leerAlquiler(f.alquiler, errores);
   return Object.keys(errores).length > 0
     ? { errores }
-    : { datos: { nacimiento: Number(nacimiento), hijos, pagadores }, alquiler };
+    : { comunidad: f.comunidad, datos: { nacimiento: Number(nacimiento), hijos, pagadores }, alquiler };
 }

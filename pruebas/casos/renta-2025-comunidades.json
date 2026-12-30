@@ -1,0 +1,3354 @@
+{
+  "origen": "Renta WEB Open, ejercicio 2025, versión 1.21",
+  "comparado": "2026-12-30",
+  "nota": "Personas inventadas. Los números de «simulador» son las casillas del modelo 100.",
+  "casos": [
+    {
+      "id": "andalucia-17000",
+      "comunidad": "andalucia",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "17000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "1101.60",
+            "retencion": "300.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "273.37",
+        "0546": "250.57",
+        "0414": "255.20",
+        "0595": "268.74"
+      }
+    },
+    {
+      "id": "andalucia-17500-con-paro",
+      "comunidad": "andalucia",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "14500.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "942.50",
+            "retencion": "500.00"
+          },
+          {
+            "tipo": "paro",
+            "dinerario": "3000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "141.00",
+            "retencion": "0.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "408.73",
+        "0546": "385.93",
+        "0414": "340.00",
+        "0595": "454.66"
+      }
+    },
+    {
+      "id": "andalucia-hijos-30000",
+      "comunidad": "andalucia",
+      "datos": {
+        "nacimiento": 1950,
+        "hijos": [
+          {
+            "nacimiento": 2008,
+            "reparto": "entero"
+          },
+          {
+            "nacimiento": 2012,
+            "reparto": "entero"
+          },
+          {
+            "nacimiento": 2016,
+            "reparto": "entero"
+          },
+          {
+            "nacimiento": 2023,
+            "reparto": "entero"
+          }
+        ],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "30000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "1944.00",
+            "retencion": "6000.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "233.40",
+        "0546": "72.90",
+        "0595": "306.30"
+      }
+    },
+    {
+      "id": "andalucia-hijos-95000",
+      "comunidad": "andalucia",
+      "datos": {
+        "nacimiento": 1950,
+        "hijos": [
+          {
+            "nacimiento": 2008,
+            "reparto": "entero"
+          },
+          {
+            "nacimiento": 2012,
+            "reparto": "entero"
+          },
+          {
+            "nacimiento": 2016,
+            "reparto": "entero"
+          },
+          {
+            "nacimiento": 2023,
+            "reparto": "entero"
+          }
+        ],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "95000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "3817.63",
+            "retencion": "19000.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "12759.03",
+        "0546": "12598.53",
+        "0595": "25357.56"
+      }
+    },
+    {
+      "id": "andalucia-25000",
+      "comunidad": "andalucia",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "25000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "1620.00",
+            "retencion": "5000.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "1762.50",
+        "0546": "1698.95",
+        "0595": "3461.45"
+      }
+    },
+    {
+      "id": "andalucia-48000",
+      "comunidad": "andalucia",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "48000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "3110.40",
+            "retencion": "9600.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "5258.08",
+        "0546": "5194.53",
+        "0595": "10452.61"
+      }
+    },
+    {
+      "id": "andalucia-90000",
+      "comunidad": "andalucia",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "90000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "3817.63",
+            "retencion": "18000.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "13864.53",
+        "0546": "13800.98",
+        "0595": "27665.51"
+      }
+    },
+    {
+      "id": "andalucia-230000",
+      "comunidad": "andalucia",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "230000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "3817.63",
+            "retencion": "46000.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "45364.53",
+        "0546": "45300.98",
+        "0595": "90665.51"
+      }
+    },
+    {
+      "id": "aragon-17000",
+      "comunidad": "aragon",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "17000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "1101.60",
+            "retencion": "300.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "273.37",
+        "0546": "273.37",
+        "0414": "255.20",
+        "0595": "291.54"
+      }
+    },
+    {
+      "id": "aragon-17500-con-paro",
+      "comunidad": "aragon",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "14500.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "942.50",
+            "retencion": "500.00"
+          },
+          {
+            "tipo": "paro",
+            "dinerario": "3000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "141.00",
+            "retencion": "0.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "408.73",
+        "0546": "408.73",
+        "0414": "340.00",
+        "0595": "477.46"
+      }
+    },
+    {
+      "id": "aragon-hijos-30000",
+      "comunidad": "aragon",
+      "datos": {
+        "nacimiento": 1950,
+        "hijos": [
+          {
+            "nacimiento": 2008,
+            "reparto": "entero"
+          },
+          {
+            "nacimiento": 2012,
+            "reparto": "entero"
+          },
+          {
+            "nacimiento": 2016,
+            "reparto": "entero"
+          },
+          {
+            "nacimiento": 2023,
+            "reparto": "entero"
+          }
+        ],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "30000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "1944.00",
+            "retencion": "6000.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "233.40",
+        "0546": "233.40",
+        "0595": "466.80"
+      }
+    },
+    {
+      "id": "aragon-hijos-95000",
+      "comunidad": "aragon",
+      "datos": {
+        "nacimiento": 1950,
+        "hijos": [
+          {
+            "nacimiento": 2008,
+            "reparto": "entero"
+          },
+          {
+            "nacimiento": 2012,
+            "reparto": "entero"
+          },
+          {
+            "nacimiento": 2016,
+            "reparto": "entero"
+          },
+          {
+            "nacimiento": 2023,
+            "reparto": "entero"
+          }
+        ],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "95000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "3817.63",
+            "retencion": "19000.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "12759.03",
+        "0546": "13085.17",
+        "0595": "25844.20"
+      }
+    },
+    {
+      "id": "aragon-25000",
+      "comunidad": "aragon",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "25000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "1620.00",
+            "retencion": "5000.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "1762.50",
+        "0546": "1716.64",
+        "0595": "3479.14"
+      }
+    },
+    {
+      "id": "aragon-48000",
+      "comunidad": "aragon",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "48000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "3110.40",
+            "retencion": "9600.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "5258.08",
+        "0546": "5150.62",
+        "0595": "10408.70"
+      }
+    },
+    {
+      "id": "aragon-90000",
+      "comunidad": "aragon",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "90000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "3817.63",
+            "retencion": "18000.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "13864.53",
+        "0546": "14069.81",
+        "0595": "27934.34"
+      }
+    },
+    {
+      "id": "aragon-230000",
+      "comunidad": "aragon",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "230000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "3817.63",
+            "retencion": "46000.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "45364.53",
+        "0546": "49482.54",
+        "0595": "94847.07"
+      }
+    },
+    {
+      "id": "asturias-17000",
+      "comunidad": "asturias",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "17000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "1101.60",
+            "retencion": "300.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "273.37",
+        "0546": "209.03",
+        "0414": "255.20",
+        "0595": "227.20"
+      }
+    },
+    {
+      "id": "asturias-17500-con-paro",
+      "comunidad": "asturias",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "14500.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "942.50",
+            "retencion": "500.00"
+          },
+          {
+            "tipo": "paro",
+            "dinerario": "3000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "141.00",
+            "retencion": "0.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "408.73",
+        "0546": "337.26",
+        "0414": "340.00",
+        "0595": "405.99"
+      }
+    },
+    {
+      "id": "asturias-hijos-30000",
+      "comunidad": "asturias",
+      "datos": {
+        "nacimiento": 1950,
+        "hijos": [
+          {
+            "nacimiento": 2008,
+            "reparto": "entero"
+          },
+          {
+            "nacimiento": 2012,
+            "reparto": "entero"
+          },
+          {
+            "nacimiento": 2016,
+            "reparto": "entero"
+          },
+          {
+            "nacimiento": 2023,
+            "reparto": "entero"
+          }
+        ],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "30000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "1944.00",
+            "retencion": "6000.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "233.40",
+        "0546": "0.00",
+        "0595": "233.40"
+      }
+    },
+    {
+      "id": "asturias-hijos-95000",
+      "comunidad": "asturias",
+      "datos": {
+        "nacimiento": 1950,
+        "hijos": [
+          {
+            "nacimiento": 2008,
+            "reparto": "entero"
+          },
+          {
+            "nacimiento": 2012,
+            "reparto": "entero"
+          },
+          {
+            "nacimiento": 2016,
+            "reparto": "entero"
+          },
+          {
+            "nacimiento": 2023,
+            "reparto": "entero"
+          }
+        ],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "95000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "3817.63",
+            "retencion": "19000.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "12759.03",
+        "0546": "12648.30",
+        "0595": "25407.33"
+      }
+    },
+    {
+      "id": "asturias-25000",
+      "comunidad": "asturias",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "25000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "1620.00",
+            "retencion": "5000.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "1762.50",
+        "0546": "1716.10",
+        "0595": "3478.60"
+      }
+    },
+    {
+      "id": "asturias-48000",
+      "comunidad": "asturias",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "48000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "3110.40",
+            "retencion": "9600.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "5258.08",
+        "0546": "5241.33",
+        "0595": "10499.41"
+      }
+    },
+    {
+      "id": "asturias-90000",
+      "comunidad": "asturias",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "90000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "3817.63",
+            "retencion": "18000.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "13864.53",
+        "0546": "14019.20",
+        "0595": "27883.73"
+      }
+    },
+    {
+      "id": "asturias-230000",
+      "comunidad": "asturias",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "230000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "3817.63",
+            "retencion": "46000.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "45364.53",
+        "0546": "49365.59",
+        "0595": "94730.12"
+      }
+    },
+    {
+      "id": "baleares-17000",
+      "comunidad": "baleares",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "17000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "1101.60",
+            "retencion": "300.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "273.37",
+        "0546": "258.98",
+        "0414": "255.20",
+        "0595": "277.15"
+      }
+    },
+    {
+      "id": "baleares-17500-con-paro",
+      "comunidad": "baleares",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "14500.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "942.50",
+            "retencion": "500.00"
+          },
+          {
+            "tipo": "paro",
+            "dinerario": "3000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "141.00",
+            "retencion": "0.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "408.73",
+        "0546": "387.21",
+        "0414": "340.00",
+        "0595": "455.94"
+      }
+    },
+    {
+      "id": "baleares-hijos-30000",
+      "comunidad": "baleares",
+      "datos": {
+        "nacimiento": 1950,
+        "hijos": [
+          {
+            "nacimiento": 2008,
+            "reparto": "entero"
+          },
+          {
+            "nacimiento": 2012,
+            "reparto": "entero"
+          },
+          {
+            "nacimiento": 2016,
+            "reparto": "entero"
+          },
+          {
+            "nacimiento": 2023,
+            "reparto": "entero"
+          }
+        ],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "30000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "1944.00",
+            "retencion": "6000.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "233.40",
+        "0546": "0.00",
+        "0595": "233.40"
+      }
+    },
+    {
+      "id": "baleares-hijos-95000",
+      "comunidad": "baleares",
+      "datos": {
+        "nacimiento": 1950,
+        "hijos": [
+          {
+            "nacimiento": 2008,
+            "reparto": "entero"
+          },
+          {
+            "nacimiento": 2012,
+            "reparto": "entero"
+          },
+          {
+            "nacimiento": 2016,
+            "reparto": "entero"
+          },
+          {
+            "nacimiento": 2023,
+            "reparto": "entero"
+          }
+        ],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "95000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "3817.63",
+            "retencion": "19000.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "12759.03",
+        "0546": "12010.89",
+        "0595": "24769.92"
+      }
+    },
+    {
+      "id": "baleares-hijo-65-anos-48000",
+      "comunidad": "baleares",
+      "datos": {
+        "nacimiento": 1958,
+        "hijos": [
+          {
+            "nacimiento": 2010,
+            "reparto": "entero"
+          }
+        ],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "48000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "3110.40",
+            "retencion": "9600.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "4920.83",
+        "0546": "4886.38",
+        "0595": "9807.21"
+      }
+    },
+    {
+      "id": "baleares-25000",
+      "comunidad": "baleares",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "25000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "1620.00",
+            "retencion": "5000.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "1762.50",
+        "0546": "1782.15",
+        "0595": "3544.65"
+      }
+    },
+    {
+      "id": "baleares-48000",
+      "comunidad": "baleares",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "48000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "3110.40",
+            "retencion": "9600.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "5258.08",
+        "0546": "5266.18",
+        "0595": "10524.26"
+      }
+    },
+    {
+      "id": "baleares-90000",
+      "comunidad": "baleares",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "90000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "3817.63",
+            "retencion": "18000.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "13864.53",
+        "0546": "13425.17",
+        "0595": "27289.70"
+      }
+    },
+    {
+      "id": "baleares-230000",
+      "comunidad": "baleares",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "230000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "3817.63",
+            "retencion": "46000.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "45364.53",
+        "0546": "46750.64",
+        "0595": "92115.17"
+      }
+    },
+    {
+      "id": "canarias-17000",
+      "comunidad": "canarias",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "17000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "1101.60",
+            "retencion": "300.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "273.37",
+        "0546": "253.94",
+        "0414": "255.20",
+        "0595": "272.11"
+      }
+    },
+    {
+      "id": "canarias-17500-con-paro",
+      "comunidad": "canarias",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "14500.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "942.50",
+            "retencion": "500.00"
+          },
+          {
+            "tipo": "paro",
+            "dinerario": "3000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "141.00",
+            "retencion": "0.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "408.73",
+        "0546": "382.17",
+        "0414": "340.00",
+        "0595": "450.90"
+      }
+    },
+    {
+      "id": "canarias-hijos-30000",
+      "comunidad": "canarias",
+      "datos": {
+        "nacimiento": 1950,
+        "hijos": [
+          {
+            "nacimiento": 2008,
+            "reparto": "entero"
+          },
+          {
+            "nacimiento": 2012,
+            "reparto": "entero"
+          },
+          {
+            "nacimiento": 2016,
+            "reparto": "entero"
+          },
+          {
+            "nacimiento": 2023,
+            "reparto": "entero"
+          }
+        ],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "30000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "1944.00",
+            "retencion": "6000.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "233.40",
+        "0546": "183.40"
+      },
+      "nota": "El simulador resta solo 160 € de la deducción canaria para mayores de 65 años (art. 11), que la web no calcula. Su casilla 0595 daba 256.80."
+    },
+    {
+      "id": "canarias-hijos-95000",
+      "comunidad": "canarias",
+      "datos": {
+        "nacimiento": 1950,
+        "hijos": [
+          {
+            "nacimiento": 2008,
+            "reparto": "entero"
+          },
+          {
+            "nacimiento": 2012,
+            "reparto": "entero"
+          },
+          {
+            "nacimiento": 2016,
+            "reparto": "entero"
+          },
+          {
+            "nacimiento": 2023,
+            "reparto": "entero"
+          }
+        ],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "95000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "3817.63",
+            "retencion": "19000.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "12759.03",
+        "0546": "12998.54",
+        "0595": "25757.57"
+      }
+    },
+    {
+      "id": "canarias-25000",
+      "comunidad": "canarias",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "25000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "1620.00",
+            "retencion": "5000.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "1762.50",
+        "0546": "1659.41",
+        "0595": "3421.91"
+      }
+    },
+    {
+      "id": "canarias-48000",
+      "comunidad": "canarias",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "48000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "3110.40",
+            "retencion": "9600.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "5258.08",
+        "0546": "4984.21",
+        "0595": "10242.29"
+      }
+    },
+    {
+      "id": "canarias-90000",
+      "comunidad": "canarias",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "90000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "3817.63",
+            "retencion": "18000.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "13864.53",
+        "0546": "13954.19",
+        "0595": "27818.72"
+      }
+    },
+    {
+      "id": "canarias-230000",
+      "comunidad": "canarias",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "230000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "3817.63",
+            "retencion": "46000.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "45364.53",
+        "0546": "49822.28",
+        "0595": "95186.81"
+      }
+    },
+    {
+      "id": "cantabria-17000",
+      "comunidad": "cantabria",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "17000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "1101.60",
+            "retencion": "300.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "273.37",
+        "0546": "244.60",
+        "0414": "255.20",
+        "0595": "262.77"
+      }
+    },
+    {
+      "id": "cantabria-17500-con-paro",
+      "comunidad": "cantabria",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "14500.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "942.50",
+            "retencion": "500.00"
+          },
+          {
+            "tipo": "paro",
+            "dinerario": "3000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "141.00",
+            "retencion": "0.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "408.73",
+        "0546": "365.70",
+        "0414": "340.00",
+        "0595": "434.43"
+      }
+    },
+    {
+      "id": "cantabria-hijos-30000",
+      "comunidad": "cantabria",
+      "datos": {
+        "nacimiento": 1950,
+        "hijos": [
+          {
+            "nacimiento": 2008,
+            "reparto": "entero"
+          },
+          {
+            "nacimiento": 2012,
+            "reparto": "entero"
+          },
+          {
+            "nacimiento": 2016,
+            "reparto": "entero"
+          },
+          {
+            "nacimiento": 2023,
+            "reparto": "entero"
+          }
+        ],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "30000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "1944.00",
+            "retencion": "6000.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "233.40",
+        "0546": "225.62",
+        "0595": "459.02"
+      }
+    },
+    {
+      "id": "cantabria-hijos-95000",
+      "comunidad": "cantabria",
+      "datos": {
+        "nacimiento": 1950,
+        "hijos": [
+          {
+            "nacimiento": 2008,
+            "reparto": "entero"
+          },
+          {
+            "nacimiento": 2012,
+            "reparto": "entero"
+          },
+          {
+            "nacimiento": 2016,
+            "reparto": "entero"
+          },
+          {
+            "nacimiento": 2023,
+            "reparto": "entero"
+          }
+        ],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "95000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "3817.63",
+            "retencion": "19000.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "12759.03",
+        "0546": "12581.53",
+        "0595": "25340.56"
+      }
+    },
+    {
+      "id": "cantabria-25000",
+      "comunidad": "cantabria",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "25000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "1620.00",
+            "retencion": "5000.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "1762.50",
+        "0546": "1568.35",
+        "0595": "3330.85"
+      }
+    },
+    {
+      "id": "cantabria-48000",
+      "comunidad": "cantabria",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "48000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "3110.40",
+            "retencion": "9600.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "5258.08",
+        "0546": "4956.38",
+        "0595": "10214.46"
+      }
+    },
+    {
+      "id": "cantabria-90000",
+      "comunidad": "cantabria",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "90000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "3817.63",
+            "retencion": "18000.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "13864.53",
+        "0546": "13477.28",
+        "0595": "27341.81"
+      }
+    },
+    {
+      "id": "cantabria-230000",
+      "comunidad": "cantabria",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "230000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "3817.63",
+            "retencion": "46000.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "45364.53",
+        "0546": "47660.93",
+        "0595": "93025.46"
+      }
+    },
+    {
+      "id": "castilla-la-mancha-17000",
+      "comunidad": "castilla-la-mancha",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "17000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "1101.60",
+            "retencion": "300.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "273.37",
+        "0546": "273.37",
+        "0414": "255.20",
+        "0595": "291.54"
+      }
+    },
+    {
+      "id": "castilla-la-mancha-17500-con-paro",
+      "comunidad": "castilla-la-mancha",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "14500.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "942.50",
+            "retencion": "500.00"
+          },
+          {
+            "tipo": "paro",
+            "dinerario": "3000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "141.00",
+            "retencion": "0.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "408.73",
+        "0546": "408.73",
+        "0414": "340.00",
+        "0595": "477.46"
+      }
+    },
+    {
+      "id": "castilla-la-mancha-hijos-30000",
+      "comunidad": "castilla-la-mancha",
+      "datos": {
+        "nacimiento": 1950,
+        "hijos": [
+          {
+            "nacimiento": 2008,
+            "reparto": "entero"
+          },
+          {
+            "nacimiento": 2012,
+            "reparto": "entero"
+          },
+          {
+            "nacimiento": 2016,
+            "reparto": "entero"
+          },
+          {
+            "nacimiento": 2023,
+            "reparto": "entero"
+          }
+        ],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "30000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "1944.00",
+            "retencion": "6000.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "233.40",
+        "0546": "233.40"
+      },
+      "nota": "El simulador resta solo 150 € de la deducción por tener 75 años (Ley 8/2013, art. 6), que la web no calcula. Su casilla 0595 daba 316.80."
+    },
+    {
+      "id": "castilla-la-mancha-hijos-95000",
+      "comunidad": "castilla-la-mancha",
+      "datos": {
+        "nacimiento": 1950,
+        "hijos": [
+          {
+            "nacimiento": 2008,
+            "reparto": "entero"
+          },
+          {
+            "nacimiento": 2012,
+            "reparto": "entero"
+          },
+          {
+            "nacimiento": 2016,
+            "reparto": "entero"
+          },
+          {
+            "nacimiento": 2023,
+            "reparto": "entero"
+          }
+        ],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "95000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "3817.63",
+            "retencion": "19000.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "12759.03",
+        "0546": "12759.03",
+        "0595": "25518.06"
+      }
+    },
+    {
+      "id": "castilla-la-mancha-25000",
+      "comunidad": "castilla-la-mancha",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "25000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "1620.00",
+            "retencion": "5000.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "1762.50",
+        "0546": "1762.50",
+        "0595": "3525.00"
+      }
+    },
+    {
+      "id": "castilla-la-mancha-48000",
+      "comunidad": "castilla-la-mancha",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "48000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "3110.40",
+            "retencion": "9600.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "5258.08",
+        "0546": "5258.08",
+        "0595": "10516.16"
+      }
+    },
+    {
+      "id": "castilla-la-mancha-90000",
+      "comunidad": "castilla-la-mancha",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "90000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "3817.63",
+            "retencion": "18000.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "13864.53",
+        "0546": "13864.53",
+        "0595": "27729.06"
+      }
+    },
+    {
+      "id": "castilla-la-mancha-230000",
+      "comunidad": "castilla-la-mancha",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "230000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "3817.63",
+            "retencion": "46000.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "45364.53",
+        "0546": "45364.53",
+        "0595": "90729.06"
+      }
+    },
+    {
+      "id": "castilla-y-leon-17000",
+      "comunidad": "castilla-y-leon",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "17000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "1101.60",
+            "retencion": "300.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "273.37",
+        "0546": "258.98",
+        "0414": "255.20",
+        "0595": "277.15"
+      }
+    },
+    {
+      "id": "castilla-y-leon-17500-con-paro",
+      "comunidad": "castilla-y-leon",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "14500.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "942.50",
+            "retencion": "500.00"
+          },
+          {
+            "tipo": "paro",
+            "dinerario": "3000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "141.00",
+            "retencion": "0.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "408.73",
+        "0546": "387.21",
+        "0414": "340.00",
+        "0595": "455.94"
+      }
+    },
+    {
+      "id": "castilla-y-leon-hijos-30000",
+      "comunidad": "castilla-y-leon",
+      "datos": {
+        "nacimiento": 1950,
+        "hijos": [
+          {
+            "nacimiento": 2008,
+            "reparto": "entero"
+          },
+          {
+            "nacimiento": 2012,
+            "reparto": "entero"
+          },
+          {
+            "nacimiento": 2016,
+            "reparto": "entero"
+          },
+          {
+            "nacimiento": 2023,
+            "reparto": "entero"
+          }
+        ],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "30000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "1944.00",
+            "retencion": "6000.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "233.40",
+        "0546": "217.84",
+        "0595": "451.24"
+      }
+    },
+    {
+      "id": "castilla-y-leon-hijos-95000",
+      "comunidad": "castilla-y-leon",
+      "datos": {
+        "nacimiento": 1950,
+        "hijos": [
+          {
+            "nacimiento": 2008,
+            "reparto": "entero"
+          },
+          {
+            "nacimiento": 2012,
+            "reparto": "entero"
+          },
+          {
+            "nacimiento": 2016,
+            "reparto": "entero"
+          },
+          {
+            "nacimiento": 2023,
+            "reparto": "entero"
+          }
+        ],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "95000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "3817.63",
+            "retencion": "19000.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "12759.03",
+        "0546": "12557.99",
+        "0595": "25317.02"
+      }
+    },
+    {
+      "id": "castilla-y-leon-25000",
+      "comunidad": "castilla-y-leon",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "25000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "1620.00",
+            "retencion": "5000.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "1762.50",
+        "0546": "1716.20",
+        "0595": "3478.70"
+      }
+    },
+    {
+      "id": "castilla-y-leon-48000",
+      "comunidad": "castilla-y-leon",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "48000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "3110.40",
+            "retencion": "9600.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "5258.08",
+        "0546": "5073.58",
+        "0595": "10331.66"
+      }
+    },
+    {
+      "id": "castilla-y-leon-90000",
+      "comunidad": "castilla-y-leon",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "90000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "3817.63",
+            "retencion": "18000.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "13864.53",
+        "0546": "13635.99",
+        "0595": "27500.52"
+      }
+    },
+    {
+      "id": "castilla-y-leon-230000",
+      "comunidad": "castilla-y-leon",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "230000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "3817.63",
+            "retencion": "46000.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "45364.53",
+        "0546": "43735.99",
+        "0595": "89100.52"
+      }
+    },
+    {
+      "id": "cataluna-17000",
+      "comunidad": "cataluna",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "17000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "1101.60",
+            "retencion": "300.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "273.37",
+        "0546": "273.37",
+        "0414": "255.20",
+        "0595": "291.54"
+      }
+    },
+    {
+      "id": "cataluna-17500-con-paro",
+      "comunidad": "cataluna",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "14500.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "942.50",
+            "retencion": "500.00"
+          },
+          {
+            "tipo": "paro",
+            "dinerario": "3000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "141.00",
+            "retencion": "0.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "408.73",
+        "0546": "408.73",
+        "0414": "340.00",
+        "0595": "477.46"
+      }
+    },
+    {
+      "id": "cataluna-hijos-30000",
+      "comunidad": "cataluna",
+      "datos": {
+        "nacimiento": 1950,
+        "hijos": [
+          {
+            "nacimiento": 2008,
+            "reparto": "entero"
+          },
+          {
+            "nacimiento": 2012,
+            "reparto": "entero"
+          },
+          {
+            "nacimiento": 2016,
+            "reparto": "entero"
+          },
+          {
+            "nacimiento": 2023,
+            "reparto": "entero"
+          }
+        ],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "30000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "1944.00",
+            "retencion": "6000.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "233.40",
+        "0546": "248.96",
+        "0595": "482.36"
+      }
+    },
+    {
+      "id": "cataluna-hijos-95000",
+      "comunidad": "cataluna",
+      "datos": {
+        "nacimiento": 1950,
+        "hijos": [
+          {
+            "nacimiento": 2008,
+            "reparto": "entero"
+          },
+          {
+            "nacimiento": 2012,
+            "reparto": "entero"
+          },
+          {
+            "nacimiento": 2016,
+            "reparto": "entero"
+          },
+          {
+            "nacimiento": 2023,
+            "reparto": "entero"
+          }
+        ],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "95000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "3817.63",
+            "retencion": "19000.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "12759.03",
+        "0546": "12939.21",
+        "0595": "25698.24"
+      }
+    },
+    {
+      "id": "cataluna-25000",
+      "comunidad": "cataluna",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "25000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "1620.00",
+            "retencion": "5000.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "1762.50",
+        "0546": "1770.25",
+        "0595": "3532.75"
+      }
+    },
+    {
+      "id": "cataluna-48000",
+      "comunidad": "cataluna",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "48000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "3110.40",
+            "retencion": "9600.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "5258.08",
+        "0546": "5486.77",
+        "0595": "10744.85"
+      }
+    },
+    {
+      "id": "cataluna-90000",
+      "comunidad": "cataluna",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "90000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "3817.63",
+            "retencion": "18000.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "13864.53",
+        "0546": "14111.96",
+        "0595": "27976.49"
+      }
+    },
+    {
+      "id": "cataluna-230000",
+      "comunidad": "cataluna",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "230000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "3817.63",
+            "retencion": "46000.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "45364.53",
+        "0546": "48429.25",
+        "0595": "93793.78"
+      }
+    },
+    {
+      "id": "comunitat-valenciana-17000",
+      "comunidad": "comunitat-valenciana",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "17000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "1101.60",
+            "retencion": "300.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "273.37",
+        "0546": "209.03",
+        "0414": "255.20",
+        "0595": "227.20"
+      }
+    },
+    {
+      "id": "comunitat-valenciana-17500-con-paro",
+      "comunidad": "comunitat-valenciana",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "14500.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "942.50",
+            "retencion": "500.00"
+          },
+          {
+            "tipo": "paro",
+            "dinerario": "3000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "141.00",
+            "retencion": "0.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "408.73",
+        "0546": "337.26",
+        "0414": "340.00",
+        "0595": "405.99"
+      }
+    },
+    {
+      "id": "comunitat-valenciana-hijos-30000",
+      "comunidad": "comunitat-valenciana",
+      "datos": {
+        "nacimiento": 1950,
+        "hijos": [
+          {
+            "nacimiento": 2008,
+            "reparto": "entero"
+          },
+          {
+            "nacimiento": 2012,
+            "reparto": "entero"
+          },
+          {
+            "nacimiento": 2016,
+            "reparto": "entero"
+          },
+          {
+            "nacimiento": 2023,
+            "reparto": "entero"
+          }
+        ],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "30000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "1944.00",
+            "retencion": "6000.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "233.40",
+        "0546": "0.00",
+        "0595": "233.40"
+      }
+    },
+    {
+      "id": "comunitat-valenciana-hijos-95000",
+      "comunidad": "comunitat-valenciana",
+      "datos": {
+        "nacimiento": 1950,
+        "hijos": [
+          {
+            "nacimiento": 2008,
+            "reparto": "entero"
+          },
+          {
+            "nacimiento": 2012,
+            "reparto": "entero"
+          },
+          {
+            "nacimiento": 2016,
+            "reparto": "entero"
+          },
+          {
+            "nacimiento": 2023,
+            "reparto": "entero"
+          }
+        ],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "95000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "3817.63",
+            "retencion": "19000.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "12759.03",
+        "0546": "13810.83",
+        "0595": "26569.86"
+      }
+    },
+    {
+      "id": "comunitat-valenciana-25000",
+      "comunidad": "comunitat-valenciana",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "25000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "1620.00",
+            "retencion": "5000.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "1762.50",
+        "0546": "1656.15",
+        "0595": "3418.65"
+      }
+    },
+    {
+      "id": "comunitat-valenciana-48000",
+      "comunidad": "comunitat-valenciana",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "48000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "3110.40",
+            "retencion": "9600.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "5258.08",
+        "0546": "5158.47",
+        "0595": "10416.55"
+      }
+    },
+    {
+      "id": "comunitat-valenciana-90000",
+      "comunidad": "comunitat-valenciana",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "90000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "3817.63",
+            "retencion": "18000.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "13864.53",
+        "0546": "14958.88",
+        "0595": "28823.41"
+      }
+    },
+    {
+      "id": "comunitat-valenciana-230000",
+      "comunidad": "comunitat-valenciana",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "230000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "3817.63",
+            "retencion": "46000.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "45364.53",
+        "0546": "54284.35",
+        "0595": "99648.88"
+      }
+    },
+    {
+      "id": "extremadura-17000",
+      "comunidad": "extremadura",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "17000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "1101.60",
+            "retencion": "300.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "273.37",
+        "0546": "230.21",
+        "0414": "255.20",
+        "0595": "248.38"
+      }
+    },
+    {
+      "id": "extremadura-17500-con-paro",
+      "comunidad": "extremadura",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "14500.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "942.50",
+            "retencion": "500.00"
+          },
+          {
+            "tipo": "paro",
+            "dinerario": "3000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "141.00",
+            "retencion": "0.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "408.73",
+        "0546": "344.19",
+        "0414": "340.00",
+        "0595": "412.92"
+      }
+    },
+    {
+      "id": "extremadura-hijos-30000",
+      "comunidad": "extremadura",
+      "datos": {
+        "nacimiento": 1950,
+        "hijos": [
+          {
+            "nacimiento": 2008,
+            "reparto": "entero"
+          },
+          {
+            "nacimiento": 2012,
+            "reparto": "entero"
+          },
+          {
+            "nacimiento": 2016,
+            "reparto": "entero"
+          },
+          {
+            "nacimiento": 2023,
+            "reparto": "entero"
+          }
+        ],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "30000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "1944.00",
+            "retencion": "6000.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "233.40",
+        "0546": "272.30",
+        "0595": "505.70"
+      }
+    },
+    {
+      "id": "extremadura-hijos-95000",
+      "comunidad": "extremadura",
+      "datos": {
+        "nacimiento": 1950,
+        "hijos": [
+          {
+            "nacimiento": 2008,
+            "reparto": "entero"
+          },
+          {
+            "nacimiento": 2012,
+            "reparto": "entero"
+          },
+          {
+            "nacimiento": 2016,
+            "reparto": "entero"
+          },
+          {
+            "nacimiento": 2023,
+            "reparto": "entero"
+          }
+        ],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "95000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "3817.63",
+            "retencion": "19000.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "12759.03",
+        "0546": "13983.27",
+        "0595": "26742.30"
+      }
+    },
+    {
+      "id": "extremadura-25000",
+      "comunidad": "extremadura",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "25000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "1620.00",
+            "retencion": "5000.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "1762.50",
+        "0546": "1515.80",
+        "0595": "3278.30"
+      }
+    },
+    {
+      "id": "extremadura-48000",
+      "comunidad": "extremadura",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "48000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "3110.40",
+            "retencion": "9600.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "5258.08",
+        "0546": "5506.82",
+        "0595": "10764.90"
+      }
+    },
+    {
+      "id": "extremadura-90000",
+      "comunidad": "extremadura",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "90000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "3817.63",
+            "retencion": "18000.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "13864.53",
+        "0546": "14802.77",
+        "0595": "28667.30"
+      }
+    },
+    {
+      "id": "extremadura-230000",
+      "comunidad": "extremadura",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "230000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "3817.63",
+            "retencion": "46000.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "45364.53",
+        "0546": "49547.59",
+        "0595": "94912.12"
+      }
+    },
+    {
+      "id": "galicia-17000",
+      "comunidad": "galicia",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "17000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "1101.60",
+            "retencion": "300.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "273.37",
+        "0546": "237.47",
+        "0414": "255.20",
+        "0595": "255.64"
+      }
+    },
+    {
+      "id": "galicia-17500-con-paro",
+      "comunidad": "galicia",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "14500.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "942.50",
+            "retencion": "500.00"
+          },
+          {
+            "tipo": "paro",
+            "dinerario": "3000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "141.00",
+            "retencion": "0.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "408.73",
+        "0546": "365.70",
+        "0414": "340.00",
+        "0595": "434.43"
+      }
+    },
+    {
+      "id": "galicia-hijos-30000",
+      "comunidad": "galicia",
+      "datos": {
+        "nacimiento": 1950,
+        "hijos": [
+          {
+            "nacimiento": 2008,
+            "reparto": "entero"
+          },
+          {
+            "nacimiento": 2012,
+            "reparto": "entero"
+          },
+          {
+            "nacimiento": 2016,
+            "reparto": "entero"
+          },
+          {
+            "nacimiento": 2023,
+            "reparto": "entero"
+          }
+        ],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "30000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "1944.00",
+            "retencion": "6000.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "233.40",
+        "0546": "74.94",
+        "0595": "308.34"
+      }
+    },
+    {
+      "id": "galicia-hijos-95000",
+      "comunidad": "galicia",
+      "datos": {
+        "nacimiento": 1950,
+        "hijos": [
+          {
+            "nacimiento": 2008,
+            "reparto": "entero"
+          },
+          {
+            "nacimiento": 2012,
+            "reparto": "entero"
+          },
+          {
+            "nacimiento": 2016,
+            "reparto": "entero"
+          },
+          {
+            "nacimiento": 2023,
+            "reparto": "entero"
+          }
+        ],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "95000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "3817.63",
+            "retencion": "19000.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "12759.03",
+        "0546": "12566.63",
+        "0595": "25325.66"
+      }
+    },
+    {
+      "id": "galicia-25000",
+      "comunidad": "galicia",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "25000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "1620.00",
+            "retencion": "5000.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "1762.50",
+        "0546": "1635.77",
+        "0595": "3398.27"
+      }
+    },
+    {
+      "id": "galicia-48000",
+      "comunidad": "galicia",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "48000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "3110.40",
+            "retencion": "9600.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "5258.08",
+        "0546": "5109.84",
+        "0595": "10367.92"
+      }
+    },
+    {
+      "id": "galicia-90000",
+      "comunidad": "galicia",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "90000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "3817.63",
+            "retencion": "18000.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "13864.53",
+        "0546": "13699.18",
+        "0595": "27563.71"
+      }
+    },
+    {
+      "id": "galicia-230000",
+      "comunidad": "galicia",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "230000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "3817.63",
+            "retencion": "46000.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "45364.53",
+        "0546": "45199.18",
+        "0595": "90563.71"
+      }
+    },
+    {
+      "id": "la-rioja-17000",
+      "comunidad": "la-rioja",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "17000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "1101.60",
+            "retencion": "300.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "273.37",
+        "0546": "230.21",
+        "0414": "255.20",
+        "0595": "248.38"
+      }
+    },
+    {
+      "id": "la-rioja-17500-con-paro",
+      "comunidad": "la-rioja",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "14500.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "942.50",
+            "retencion": "500.00"
+          },
+          {
+            "tipo": "paro",
+            "dinerario": "3000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "141.00",
+            "retencion": "0.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "408.73",
+        "0546": "344.19",
+        "0414": "340.00",
+        "0595": "412.92"
+      }
+    },
+    {
+      "id": "la-rioja-hijos-30000",
+      "comunidad": "la-rioja",
+      "datos": {
+        "nacimiento": 1950,
+        "hijos": [
+          {
+            "nacimiento": 2008,
+            "reparto": "entero"
+          },
+          {
+            "nacimiento": 2012,
+            "reparto": "entero"
+          },
+          {
+            "nacimiento": 2016,
+            "reparto": "entero"
+          },
+          {
+            "nacimiento": 2023,
+            "reparto": "entero"
+          }
+        ],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "30000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "1944.00",
+            "retencion": "6000.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "233.40",
+        "0546": "211.62",
+        "0595": "445.02"
+      }
+    },
+    {
+      "id": "la-rioja-hijos-95000",
+      "comunidad": "la-rioja",
+      "datos": {
+        "nacimiento": 1950,
+        "hijos": [
+          {
+            "nacimiento": 2008,
+            "reparto": "entero"
+          },
+          {
+            "nacimiento": 2012,
+            "reparto": "entero"
+          },
+          {
+            "nacimiento": 2016,
+            "reparto": "entero"
+          },
+          {
+            "nacimiento": 2023,
+            "reparto": "entero"
+          }
+        ],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "95000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "3817.63",
+            "retencion": "19000.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "12759.03",
+        "0546": "13189.28",
+        "0595": "25948.31"
+      }
+    },
+    {
+      "id": "la-rioja-25000",
+      "comunidad": "la-rioja",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "25000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "1620.00",
+            "retencion": "5000.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "1762.50",
+        "0546": "1533.98",
+        "0595": "3296.48"
+      }
+    },
+    {
+      "id": "la-rioja-48000",
+      "comunidad": "la-rioja",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "48000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "3110.40",
+            "retencion": "9600.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "5258.08",
+        "0546": "4796.70",
+        "0595": "10054.78"
+      }
+    },
+    {
+      "id": "la-rioja-90000",
+      "comunidad": "la-rioja",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "90000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "3817.63",
+            "retencion": "18000.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "13864.53",
+        "0546": "13922.58",
+        "0595": "27787.11"
+      }
+    },
+    {
+      "id": "la-rioja-230000",
+      "comunidad": "la-rioja",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "230000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "3817.63",
+            "retencion": "46000.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "45364.53",
+        "0546": "50827.14",
+        "0595": "96191.67"
+      }
+    },
+    {
+      "id": "murcia-17000",
+      "comunidad": "murcia",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "17000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "1101.60",
+            "retencion": "300.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "273.37",
+        "0546": "273.37",
+        "0414": "255.20",
+        "0595": "291.54"
+      }
+    },
+    {
+      "id": "murcia-17500-con-paro",
+      "comunidad": "murcia",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "14500.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "942.50",
+            "retencion": "500.00"
+          },
+          {
+            "tipo": "paro",
+            "dinerario": "3000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "141.00",
+            "retencion": "0.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "408.73",
+        "0546": "408.73",
+        "0414": "340.00",
+        "0595": "477.46"
+      }
+    },
+    {
+      "id": "murcia-hijos-30000",
+      "comunidad": "murcia",
+      "datos": {
+        "nacimiento": 1950,
+        "hijos": [
+          {
+            "nacimiento": 2008,
+            "reparto": "entero"
+          },
+          {
+            "nacimiento": 2012,
+            "reparto": "entero"
+          },
+          {
+            "nacimiento": 2016,
+            "reparto": "entero"
+          },
+          {
+            "nacimiento": 2023,
+            "reparto": "entero"
+          }
+        ],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "30000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "1944.00",
+            "retencion": "6000.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "233.40",
+        "0546": "206.95",
+        "0595": "440.35"
+      }
+    },
+    {
+      "id": "murcia-hijos-95000",
+      "comunidad": "murcia",
+      "datos": {
+        "nacimiento": 1950,
+        "hijos": [
+          {
+            "nacimiento": 2008,
+            "reparto": "entero"
+          },
+          {
+            "nacimiento": 2012,
+            "reparto": "entero"
+          },
+          {
+            "nacimiento": 2016,
+            "reparto": "entero"
+          },
+          {
+            "nacimiento": 2023,
+            "reparto": "entero"
+          }
+        ],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "95000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "3817.63",
+            "retencion": "19000.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "12759.03",
+        "0546": "12483.53",
+        "0595": "25242.56"
+      }
+    },
+    {
+      "id": "murcia-25000",
+      "comunidad": "murcia",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "25000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "1620.00",
+            "retencion": "5000.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "1762.50",
+        "0546": "1680.44",
+        "0595": "3442.94"
+      }
+    },
+    {
+      "id": "murcia-48000",
+      "comunidad": "murcia",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "48000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "3110.40",
+            "retencion": "9600.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "5258.08",
+        "0546": "4950.14",
+        "0595": "10208.22"
+      }
+    },
+    {
+      "id": "murcia-90000",
+      "comunidad": "murcia",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "90000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "3817.63",
+            "retencion": "18000.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "13864.53",
+        "0546": "13453.93",
+        "0595": "27318.46"
+      }
+    },
+    {
+      "id": "murcia-230000",
+      "comunidad": "murcia",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "230000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "3817.63",
+            "retencion": "46000.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "45364.53",
+        "0546": "44953.93",
+        "0595": "90318.46"
+      }
+    }
+  ]
+}

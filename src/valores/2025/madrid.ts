@@ -1,16 +1,16 @@
-import type { Fuente, ValoresComunidad } from "../tipos";
+import { leyDelBoe } from "../fuente";
+import type { ValoresComunidad } from "../tipos";
 
-const fuente = (articulo: string): Fuente => ({
-  norma: `Decreto Legislativo 1/2010, de la Comunidad de Madrid, ${articulo}`,
-  enlace: "https://www.boe.es/buscar/act.php?id=BOCM-m-2010-90068",
-  comprobado: "2026-12-30",
-  estado: "definitivo",
-});
+const fuente = leyDelBoe(
+  "Decreto Legislativo 1/2010, de la Comunidad de Madrid",
+  "BOCM-m-2010-90068",
+);
 
 export const madrid2025: ValoresComunidad = {
   ejercicio: 2025,
   id: "madrid",
   nombre: "Comunidad de Madrid",
+  enFrase: "la Comunidad de Madrid",
   escalaGeneral: {
     tramos: [
       { hasta: "13362.22", cuotaPrevia: "0", tipo: "8.5" },

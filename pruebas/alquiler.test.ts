@@ -87,7 +87,7 @@ describe("el alquiler en el formulario", () => {
   const leer = (alquiler: Partial<AlquilerEscrito>) => {
     const pagador = { ...pagadorVacio(0), dinerario: "25000", seguridadSocial: "1625", retencion: "0" };
     return leerFormulario(
-      { nacimiento: "1990", hijos: [], pagadores: [pagador], alquiler: { ...ALQUILER_VACIO, ...alquiler } },
+      { comunidad: "madrid", nacimiento: "1990", hijos: [], pagadores: [pagador], alquiler: { ...ALQUILER_VACIO, ...alquiler } },
       2026,
       25,
     );

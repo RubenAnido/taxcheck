@@ -1,11 +1,18 @@
 import { describe, expect, it } from "vitest";
 import type { Escala, Fuente } from "@/valores/tipos";
 import { estado2025 } from "@/valores/2025/estado";
-import { madrid2025 } from "@/valores/2025/madrid";
+import { comunidades2025 } from "@/valores/2025/comunidades";
 import { estado2026 } from "@/valores/2026/estado";
-import { madrid2026 } from "@/valores/2026/madrid";
+import { comunidad2026, comunidades2026 } from "@/valores/2026/comunidades";
+import { deduccionesSinCalcular2026 } from "@/valores/2026/deducciones-comunidad";
 
-const TODOS = { estado2025, madrid2025, estado2026, madrid2026 };
+const TODOS = {
+  estado2025,
+  estado2026,
+  ...Object.fromEntries(
+    [...comunidades2025, ...comunidades2026].map((c) => [`${c.id} ${c.ejercicio}`, c]),
+  ),
+};
 
 /** Busca los bloques con importes y exige que cada uno tenga su fuente. */
 function bloques(valor: object): object[] {
@@ -41,7 +48,36 @@ describe.each(Object.entries(TODOS))("valores de %s", (_, valores) => {
       const desde = Number(tramos[i - 2]?.hasta ?? 0);
       const esperada =
         Number(previo.cuotaPrevia) + ((Number(previo.hasta) - desde) * Number(previo.tipo)) / 100;
-      expect(Math.abs(Number(tramos[i]!.cuotaPrevia) - esperada)).toBeLessThan(0.006);
+      // Alguna ley, como la de Asturias, publica cuotas con redondeos encadenados.
+      expect(Math.abs(Number(tramos[i]!.cuotaPrevia) - esperada)).toBeLessThan(0.01);
     }
+  });
+});
+
+describe("las comunidades", () => {
+  it("son 15, sin repetir y por orden alfabético", () => {
+    const nombres = comunidades2026.map((c) => c.nombre);
+    expect(new Set(comunidades2026.map((c) => c.id)).size).toBe(15);
+    expect(nombres).toEqual([...nombres].sort((a, b) => a.localeCompare(b, "es")));
+  });
+
+  it("todas avisan de sus deducciones, con su norma", () => {
+    expect(Object.keys(deduccionesSinCalcular2026).sort()).toEqual(
+      comunidades2026.map((c) => c.id).sort(),
+    );
+    for (const c of comunidades2026) {
+      const { ejemplos, fuente } = deduccionesSinCalcular2026[c.id]!;
+      expect(ejemplos.length).toBeGreaterThan(2);
+      expect(fuente.enlace).toBe(c.escalaGeneral.fuente.enlace);
+    }
+  });
+
+  it("solo Extremadura y la Comunitat Valenciana cambian de escala en 2026", () => {
+    const distintas = comunidades2026.filter((c, i) => c.escalaGeneral !== comunidades2025[i]!.escalaGeneral);
+    expect(distintas.map((c) => c.id).sort()).toEqual(["comunitat-valenciana", "extremadura"]);
+  });
+
+  it("rechaza una que no conoce", () => {
+    expect(() => comunidad2026("atlantida")).toThrow(RangeError);
   });
 });

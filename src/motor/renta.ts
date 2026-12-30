@@ -335,7 +335,7 @@ export function calcularRenta(
     const sobreBase = aplicarEscala(base, escala);
     const sobreMinimo = aplicarEscala(D.min(base, minimo), escala);
     const importe = sobreBase.minus(sobreMinimo);
-    const nombre = destino === "estado" ? "el Estado" : `la ${comunidad.nombre}`;
+    const nombre = destino === "estado" ? "el Estado" : comunidad.enFrase;
     anotar({
       id: `cuota-${destino}`,
       nombre: `Impuesto para ${nombre}`,

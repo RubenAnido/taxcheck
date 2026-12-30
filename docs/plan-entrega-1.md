@@ -1,6 +1,6 @@
 # Plan de la entrega 1: renta de 2026 explicada
 
-**Estado:** aprobado el 30-12-2026. Pasos 1 a 8 terminados. Desarrolla el apartado 5 de [requisitos.md](requisitos.md).
+**Estado:** aprobado el 30-12-2026. Pasos 1 a 9 terminados. Desarrolla el apartado 5 de [requisitos.md](requisitos.md).
 
 ## Resultado
 
@@ -63,6 +63,15 @@ Los pasos 1 a 10 no publican nada.
 - **Redondeo de la escala.** El cálculo oficial parte de la cuota acumulada que publica la norma en cada tramo, ya redondeada. Sumar los tramos sin redondear puede fallar por un céntimo.
 - **Edad.** El aumento del mínimo se aplica a quien cumple 65 o 75 años en el ejercicio, aunque la ley diga «superior a».
 - **Deducción ligada al salario mínimo.** Renta WEB Open no la aplica sola: hay que rellenar una ventana aparte. La web debe avisar de ello a quien le corresponda.
+
+### Las otras 14 comunidades
+
+- **Contraste.** Ocho casos de 2025 por comunidad: cuatro sueldos que recorren la escala, dos con cuatro hijos y 75 años, uno con sueldo bajo y uno con paro. En Baleares, además, uno con 67 años.
+- **Canarias.** Su escala se publicó en diciembre de 2025 con efectos desde el 1 de enero de ese mismo año. El BOE la da como vigente desde 2026: para saber qué año cubre una norma hay que leer sus efectos, no solo esa fecha.
+- **Baleares.** Desde los 65 años sube un 10 % todo el mínimo del contribuyente, también la parte general.
+- **Escalas de 2026.** Solo cambian las de Extremadura y la Comunitat Valenciana. No hay simulador de 2026 para contrastarlas: se han comparado con el BOE.
+- **Deducciones de cada comunidad.** Se avisa de las más comunes, con su norma, y no se suman. El simulador sí resta solo dos por edad: la de Canarias (65 años) y la de Castilla-La Mancha (75).
+- **Cataluña.** Quien declara por tener varios pagadores puede tener una deducción propia (art. 612-10). Es la única que podría calcularse con lo que ya se pregunta.
 
 ### Reparto del IRPF
 

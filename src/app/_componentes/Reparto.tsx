@@ -34,10 +34,9 @@ function Muestra({ id }: { id: Destino }) {
 export function Reparto({ r, reparto }: { r: ResultadoRenta; reparto: DatosReparto }) {
   const { partes, desgloseIrpf, irpf, cotizacion } = reparto;
   const empresa = partes.find((p) => p.id === "empresa");
-  const comunidad = `Comunidad${r.comunidad.replace(/^Comunidad/, "")}`;
   const nombres: Record<Destino, string> = {
     persona: "Para ti",
-    comunidad,
+    comunidad: r.comunidad,
     estado: "Estado",
     irpf: "IRPF: comunidad y Estado",
     "seguridad-social": "Seguridad Social, tu parte",

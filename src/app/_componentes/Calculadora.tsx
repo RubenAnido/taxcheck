@@ -18,16 +18,20 @@ import { calcularAlquiler, type ResultadoAlquiler } from "@/motor/alquiler";
 import { calcularRenta, type ResultadoRenta } from "@/motor/renta";
 import { calcularReparto, type Reparto } from "@/motor/reparto";
 import { alquiler2026 } from "@/valores/2026/alquiler";
+import { comunidad2026, comunidades2026 } from "@/valores/2026/comunidades";
 import { cotizacion2026 } from "@/valores/2026/cotizacion";
+import { deduccionesSinCalcular2026 } from "@/valores/2026/deducciones-comunidad";
 import { estado2026 } from "@/valores/2026/estado";
-import { madrid2026 } from "@/valores/2026/madrid";
+import type { ValoresComunidad } from "@/valores/tipos";
 import { AhorroPorAlquiler, Alquiler } from "./Alquiler";
 import { Campo } from "./Campo";
+import { Comunidad, DeduccionesComunidad } from "./Comunidad";
 import { Hijos } from "./Hijos";
 import { Pagador } from "./Pagador";
 import { Resultado } from "./Resultado";
 
 const EJEMPLO: Formulario = {
+  comunidad: "madrid",
   alquiler: ALQUILER_VACIO,
   nacimiento: "1985",
   hijos: [],
@@ -50,9 +54,7 @@ const EJEMPLO_CON_HIJOS: Formulario = {
 };
 
 const EJEMPLO_CON_PARO: Formulario = {
-  alquiler: ALQUILER_VACIO,
-  nacimiento: "1985",
-  hijos: [],
+  ...EJEMPLO,
   pagadores: [
     {
       ...pagadorVacio(0),
@@ -65,6 +67,7 @@ const EJEMPLO_CON_PARO: Formulario = {
 };
 
 interface Calculado {
+  comunidad: ValoresComunidad;
   renta: ResultadoRenta;
   reparto: Reparto;
   alquiler: ResultadoAlquiler | null;
@@ -160,8 +163,10 @@ export function Calculadora() {
     }
     flushSync(() => {
       setErrores({});
-      const renta = calcularRenta(leido.datos, estado2026, madrid2026);
+      const comunidad = comunidad2026(leido.comunidad);
+      const renta = calcularRenta(leido.datos, estado2026, comunidad);
       setResultado({
+        comunidad,
         renta,
         reparto: calcularReparto(leido.datos, renta, cotizacion2026),
         alquiler: leido.alquiler && calcularAlquiler(leido.alquiler, renta, alquiler2026),
@@ -182,7 +187,14 @@ export function Calculadora() {
           Están en el certificado de retenciones que te da cada pagador antes de la campaña de la
           renta. Si aún no lo tienes, suma tus nóminas del año, con las pagas extra.
         </p>
-        <div className="mt-6">
+        <div className="mt-6 space-y-7">
+          <Comunidad
+            ejercicio={estado2026.ejercicio}
+            opciones={comunidades2026}
+            valor={formulario.comunidad}
+            error={errores.comunidad}
+            alCambiar={(comunidad) => cambiar({ ...formulario, comunidad }, "comunidad")}
+          />
           <Campo
             id="nacimiento"
             etiqueta="Año de nacimiento"
@@ -265,6 +277,10 @@ export function Calculadora() {
       </form>
       {resultado && (
         <Resultado r={resultado.renta} reparto={resultado.reparto} ref={tituloResultado}>
+          <DeduccionesComunidad
+            enFrase={resultado.comunidad.enFrase}
+            deducciones={deduccionesSinCalcular2026[resultado.comunidad.id]!}
+          />
           {resultado.alquiler && (
             <AhorroPorAlquiler a={resultado.alquiler} dudaDesde={DUDA_ALQUILER} />
           )}
