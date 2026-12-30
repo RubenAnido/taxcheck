@@ -1,6 +1,6 @@
 # Plan de la entrega 1: renta de 2026 explicada
 
-**Estado:** aprobado el 30-12-2026. Pasos 1 a 5 terminados. Desarrolla el apartado 5 de [requisitos.md](requisitos.md).
+**Estado:** aprobado el 30-12-2026. Pasos 1 a 6 terminados. Desarrolla el apartado 5 de [requisitos.md](requisitos.md).
 
 ## Resultado
 

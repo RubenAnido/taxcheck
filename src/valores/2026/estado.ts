@@ -3,7 +3,7 @@ import { estado2025 } from "../2025/estado";
 
 /**
  * En 2026 solo cambia la deducción ligada al salario mínimo. La escala, el
- * mínimo personal, los gastos, la reducción y la obligación de declarar siguen
+ * mínimo personal y por hijos, los gastos, la reducción y la obligación de declarar siguen
  * como en 2025: comprobado en la ley consolidada el 30-12-2026.
  */
 export const estado2026: ValoresEstado = {

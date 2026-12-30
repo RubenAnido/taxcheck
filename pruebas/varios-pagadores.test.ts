@@ -18,7 +18,7 @@ const p = (
   ingresoACuentaRepercutido: "0",
 });
 const calcular = (...pagadores: DatosPagador[]) =>
-  calcularRenta({ nacimiento: 1985, pagadores }, estado2026, madrid2026);
+  calcularRenta({ nacimiento: 1985, hijos: [], pagadores }, estado2026, madrid2026);
 const motivo = (r: ReturnType<typeof calcular>) =>
   r.pasos.find((x) => x.id === "deduccion-salario-minimo")?.motivo;
 
@@ -64,7 +64,7 @@ describe("el paro y la deducción ligada al salario mínimo", () => {
     const con = (paro: string) => calcular(p("9000", "428.57"), p(paro, "0", "0", "paro"));
     expect(Number(con("7428.57").deduccionSalarioMinimo)).toBeGreaterThan(0);
     expect(con("7429.72").deduccionSalarioMinimo).toBe("0.00");
-    expect(motivo(con("7429.72"))).toContain("6.500,00 €");
+    expect(motivo(con("7429.72"))).toContain("6.500,00\u00a0€");
   });
 
   it("el límite de sueldo no cuenta el paro", () => {
@@ -93,6 +93,6 @@ describe("obligación de declarar", () => {
   it("el paro cuenta como otro pagador", () => {
     const r = calcular(p("14000"), p("4000", "0", "0", "paro"));
     expect(r.obligacion.obligado).toBe(true);
-    expect(r.obligacion.motivo).toContain("15.876,00 €");
+    expect(r.obligacion.motivo).toContain("15.876,00\u00a0€");
   });
 });

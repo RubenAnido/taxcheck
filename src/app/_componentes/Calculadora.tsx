@@ -5,21 +5,25 @@ import { flushSync } from "react-dom";
 import {
   FORMULARIO_VACIO,
   idCampo,
+  idHijo,
   leerFormulario,
   pagadorVacio,
   type Errores,
   type Formulario,
+  type HijoEscrito,
   type PagadorEscrito,
 } from "@/entrada/renta";
 import { calcularRenta, type ResultadoRenta } from "@/motor/renta";
 import { estado2026 } from "@/valores/2026/estado";
 import { madrid2026 } from "@/valores/2026/madrid";
 import { Campo } from "./Campo";
+import { Hijos } from "./Hijos";
 import { Pagador } from "./Pagador";
 import { Resultado } from "./Resultado";
 
 const EJEMPLO: Formulario = {
   nacimiento: "1985",
+  hijos: [],
   pagadores: [
     {
       ...pagadorVacio(0),
@@ -30,8 +34,17 @@ const EJEMPLO: Formulario = {
   ],
 };
 
+const EJEMPLO_CON_HIJOS: Formulario = {
+  ...EJEMPLO,
+  hijos: [
+    { clave: 0, nacimiento: "2017", reparto: "mitad" },
+    { clave: 1, nacimiento: "2025", reparto: "mitad" },
+  ],
+};
+
 const EJEMPLO_CON_PARO: Formulario = {
   nacimiento: "1985",
+  hijos: [],
   pagadores: [
     {
       ...pagadorVacio(0),
@@ -48,6 +61,7 @@ export function Calculadora() {
   const [errores, setErrores] = useState<Errores>({});
   const [resultado, setResultado] = useState<ResultadoRenta | null>(null);
   const tituloResultado = useRef<HTMLHeadingElement>(null);
+  const botonHijo = useRef<HTMLButtonElement>(null);
   const botonAnadir = useRef<HTMLButtonElement>(null);
 
   // Al cambiar un dato se retira el resultado: ya no correspondería a lo escrito.
@@ -88,6 +102,23 @@ export function Calculadora() {
     botonAnadir.current?.focus();
   };
 
+  const anadirHijo = () => {
+    const clave = Math.max(-1, ...formulario.hijos.map((h) => h.clave)) + 1;
+    const nuevo: HijoEscrito = { clave, nacimiento: "", reparto: "mitad" };
+    flushSync(() => cambiar({ ...formulario, hijos: [...formulario.hijos, nuevo] }));
+    document.getElementById(idHijo(clave))?.focus();
+  };
+
+  const quitarHijo = (clave: number) => {
+    flushSync(() =>
+      cambiar(
+        { ...formulario, hijos: formulario.hijos.filter((h) => h.clave !== clave) },
+        idHijo(clave),
+      ),
+    );
+    botonHijo.current?.focus();
+  };
+
   const rellenar = (nuevo: Formulario) => {
     setFormulario(nuevo);
     setErrores({});
@@ -96,7 +127,11 @@ export function Calculadora() {
 
   const calcular = (evento: FormEvent) => {
     evento.preventDefault();
-    const leido = leerFormulario(formulario, estado2026.ejercicio);
+    const leido = leerFormulario(
+      formulario,
+      estado2026.ejercicio,
+      estado2026.requisitosHijos.menorDe,
+    );
     if ("errores" in leido) {
       flushSync(() => {
         setErrores(leido.errores);
@@ -137,6 +172,25 @@ export function Calculadora() {
           />
         </div>
 
+        <Hijos
+          hijos={formulario.hijos}
+          requisitos={estado2026.requisitosHijos}
+          errores={errores}
+          ref={botonHijo}
+          claseBoton={secundario}
+          alAnadir={anadirHijo}
+          alQuitar={quitarHijo}
+          alCambiar={(clave, cambios, campo) =>
+            cambiar(
+              {
+                ...formulario,
+                hijos: formulario.hijos.map((h) => (h.clave === clave ? { ...h, ...cambios } : h)),
+              },
+              campo,
+            )
+          }
+        />
+
         {formulario.pagadores.map((p, i) => (
           <Pagador
             key={p.clave}
@@ -170,6 +224,9 @@ export function Calculadora() {
         <div className="mt-2 flex flex-wrap gap-3">
           <button type="button" onClick={() => rellenar(EJEMPLO)} className={secundario}>
             Una empresa
+          </button>
+          <button type="button" onClick={() => rellenar(EJEMPLO_CON_HIJOS)} className={secundario}>
+            Una empresa y dos hijos
           </button>
           <button type="button" onClick={() => rellenar(EJEMPLO_CON_PARO)} className={secundario}>
             Una empresa y paro

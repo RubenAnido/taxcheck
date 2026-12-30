@@ -8,6 +8,7 @@ const calcular = (dinerario: string, seguridadSocial: string) =>
   calcularRenta(
     {
       nacimiento: 1985,
+      hijos: [],
       pagadores: [
         {
           tipo: "empresa",

@@ -37,12 +37,31 @@ export interface MinimoContribuyente {
   fuente: Fuente;
 }
 
+/** Mínimo por descendientes (LIRPF, art. 58). */
+export interface MinimoHijos {
+  /** Primero, segundo, tercero, y cuarto y siguientes. */
+  porOrden: [Decimal, Decimal, Decimal, Decimal];
+  /** Aumento por cada hijo menor de 3 años. */
+  menorDe3: Decimal;
+  fuente: Fuente;
+}
+
 export interface ValoresEstado {
   ejercicio: number;
   /** Si ya existe Renta WEB Open de ese año y se han comparado los casos. */
   haySimuladorOficial: boolean;
   escalaGeneral: Escala;
   minimoContribuyente: MinimoContribuyente;
+  minimoHijos: MinimoHijos;
+  /** Condiciones para que un hijo dé derecho al mínimo. */
+  requisitosHijos: {
+    /** Tiene que ser menor de esta edad el 31 de diciembre. */
+    menorDe: number;
+    rentasMaximas: Decimal;
+    /** Si declara con más rentas que esto, no da derecho. */
+    rentasMaximasSiDeclara: Decimal;
+    fuente: Fuente;
+  };
   otrosGastosTrabajo: { importe: Decimal; fuente: Fuente };
   /** Reducción por rendimientos del trabajo (LIRPF, art. 20). */
   reduccionTrabajo: {
@@ -87,4 +106,5 @@ export interface ValoresComunidad {
   nombre: string;
   escalaGeneral: Escala;
   minimoContribuyente: MinimoContribuyente;
+  minimoHijos: MinimoHijos;
 }

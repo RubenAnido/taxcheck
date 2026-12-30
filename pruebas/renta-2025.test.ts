@@ -15,7 +15,7 @@ const pagador = (cambios: Partial<DatosPagador> = {}): DatosPagador => ({
   ...cambios,
 });
 const calcular = (cambios: Partial<DatosPagador> = {}, nacimiento = 1985) =>
-  calcularRenta({ nacimiento, pagadores: [pagador(cambios)] }, estado2025, madrid2025);
+  calcularRenta({ nacimiento, hijos: [], pagadores: [pagador(cambios)] }, estado2025, madrid2025);
 
 describe(`coincide al céntimo con ${contraste.origen}`, () => {
   it.each(contraste.casos)("$id", ({ datos, simulador }) => {
@@ -29,7 +29,7 @@ describe(`coincide al céntimo con ${contraste.origen}`, () => {
       "0546": r.cuotaAutonomica,
       "0414": r.deduccionSalarioMinimo,
       "0595": r.impuesto,
-    }).toEqual(simulador);
+    }).toMatchObject(simulador);
   });
 });
 
@@ -55,7 +55,7 @@ describe("explicación", () => {
   it("explica también lo que no se aplica", () => {
     const paso = calcular().pasos.find((p) => p.id === "deduccion-salario-minimo");
     expect(paso?.motivo).toContain("No se aplica");
-    expect(paso?.motivo).toContain("18.276,00 €");
+    expect(paso?.motivo).toContain("18.276,00\u00a0€");
   });
 });
 

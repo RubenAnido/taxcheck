@@ -1,6 +1,6 @@
 import type { Ref } from "react";
 import { euros, type Paso } from "@/motor/explicacion";
-import type { ResultadoRenta } from "@/motor/renta";
+import type { AhorroHijos, ResultadoRenta } from "@/motor/renta";
 import type { Fuente } from "@/valores/tipos";
 
 const GRUPOS: { titulo: string; pasos: string[] }[] = [
@@ -77,6 +77,81 @@ function Retenciones({ r }: { r: ResultadoRenta }) {
       <p className="mt-3 text-sm">
         La norma: <Norma fuente={r.fuenteRetenciones} />
       </p>
+    </section>
+  );
+}
+
+function AhorroPorHijos({ a }: { a: AhorroHijos }) {
+  const celda = "py-2 pl-3 text-right tabular-nums";
+  return (
+    <section aria-labelledby="hijos" className="mt-10">
+      <h2 id="hijos" className="text-2xl font-bold">
+        Tus hijos te ahorran {euros(a.ahorro)}
+      </h2>
+      <p className="mt-2">
+        Una parte de lo que ganas no paga impuesto, porque la necesitas para vivir. Con hijos, esa
+        parte crece: se llama mínimo por descendientes. El Estado y tu comunidad fijan cada uno el
+        suyo.
+      </p>
+      <table className="mt-4 w-full text-[0.95rem]">
+        <caption className="pb-1 text-left font-semibold">Cuánto crece esa parte</caption>
+        <thead>
+          <tr className="border-b-2 border-stone-800 align-bottom">
+            <th scope="col" className="py-2 text-left">Hijo</th>
+            <th scope="col" className="py-2 pl-3 text-right">Estado</th>
+            <th scope="col" className="py-2 pl-3 text-right">Comunidad</th>
+          </tr>
+        </thead>
+        <tbody>
+          {a.hijos.map((h, i) => (
+            <tr key={i} className="border-b border-stone-300 align-top">
+              <th scope="row" className="py-2 text-left font-normal">
+                {h.nombre}
+                <span className="block text-stone-700">{h.detalle}</span>
+              </th>
+              <td className={celda}>{euros(h.estado)}</td>
+              <td className={celda}>{euros(h.comunidad)}</td>
+            </tr>
+          ))}
+        </tbody>
+        <tfoot className="font-bold">
+          <tr className="align-top">
+            <th scope="row" className="py-2 text-left">En total</th>
+            <td className={celda}>{euros(a.minimoEstado)}</td>
+            <td className={celda}>{euros(a.minimoComunidad)}</td>
+          </tr>
+          <tr className="border-t-2 border-stone-800 align-top">
+            <th scope="row" className="py-2 text-left">Impuesto que te ahorras</th>
+            <td className={celda}>{euros(a.ahorroEstado)}</td>
+            <td className={celda}>{euros(a.ahorroComunidad)}</td>
+          </tr>
+        </tfoot>
+      </table>
+      {a.deduccionPerdida !== "0.00" && (
+        <p className="mt-3">
+          El ahorro final es de {euros(a.ahorro)}: a la suma hay que quitarle{" "}
+          {euros(a.deduccionPerdida)}, que ya te ahorraba la deducción ligada al salario mínimo.
+        </p>
+      )}
+      <p className="mt-3 text-sm">La norma:</p>
+      <ul className="text-sm">
+        {a.fuentes.map((f) => (
+          <li key={f.norma}>
+            <Norma fuente={f} />
+          </li>
+        ))}
+      </ul>
+      <div className="mt-5 rounded-lg border-l-4 border-amber-600 bg-amber-50 p-4">
+        <p>
+          <strong>Puede salirte mejor.</strong> Aún no calculamos:
+        </p>
+        <ul className="mt-2 list-disc space-y-1 pl-5">
+          <li>la deducción por maternidad, con hijos menores de 3 años;</li>
+          <li>la de familia numerosa, o la de quien cría solo a dos hijos;</li>
+          <li>las de la Comunidad de Madrid, como nacimiento, gastos educativos o cuidado de hijos;</li>
+          <li>la declaración conjunta, que puede convenir si crías a tus hijos sin pareja.</li>
+        </ul>
+      </div>
     </section>
   );
 }
@@ -197,6 +272,7 @@ export function Resultado({ r, ref }: { r: ResultadoRenta; ref: Ref<HTMLHeadingE
       )}
 
       {r.retenciones.length > 1 && <Retenciones r={r} />}
+      {r.ahorroHijos && <AhorroPorHijos a={r.ahorroHijos} />}
       <Obligacion r={r} />
 
       <h2 className="mt-10 text-2xl font-bold">De dónde sale</h2>

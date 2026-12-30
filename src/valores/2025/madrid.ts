@@ -27,4 +27,9 @@ export const madrid2025: ValoresComunidad = {
     masDe75: "1502.58",
     fuente: fuente("art. 2"),
   },
+  minimoHijos: {
+    porOrden: ["2575.85", "2897.83", "4400", "4950"],
+    menorDe3: "3005.16",
+    fuente: fuente("art. 2 bis"),
+  },
 };

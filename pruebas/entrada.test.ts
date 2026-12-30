@@ -4,6 +4,7 @@ import {
   leerFormulario,
   leerImporteEscrito,
   idCampo,
+  idHijo,
   pagadorVacio,
   type PagadorEscrito,
 } from "@/entrada/renta";
@@ -36,7 +37,7 @@ describe("formulario", () => {
     retencion: "4.900,10",
   };
   const leer = (nacimiento: string, ...pagadores: PagadorEscrito[]) =>
-    leerFormulario({ nacimiento, pagadores }, 2026);
+    leerFormulario({ nacimiento, hijos: [], pagadores }, 2026, 25);
   const errores = (cambios: Partial<PagadorEscrito>) => {
     const leido = leer("1985", { ...empresa, ...cambios });
     return "errores" in leido ? Object.keys(leido.errores) : [];
@@ -46,6 +47,7 @@ describe("formulario", () => {
     expect(leer("1985", empresa)).toEqual({
       datos: {
         nacimiento: 1985,
+        hijos: [],
         pagadores: [
           {
             tipo: "empresa",
@@ -62,7 +64,7 @@ describe("formulario", () => {
   });
 
   it("señala cada campo que falta", () => {
-    const leido = leerFormulario(FORMULARIO_VACIO, 2026);
+    const leido = leerFormulario(FORMULARIO_VACIO, 2026, 25);
     expect("errores" in leido && Object.keys(leido.errores)).toEqual([
       "nacimiento",
       idCampo(0, "dinerario"),
@@ -84,6 +86,18 @@ describe("formulario", () => {
     expect(errores({ ingresoACuentaRepercutido: "1" })).toEqual([
       idCampo(0, "ingresoACuentaRepercutido"),
     ]);
+  });
+
+  it("comprueba la edad de los hijos", () => {
+    const con = (nacimiento: string) => {
+      const hijos = [{ clave: 3, nacimiento, reparto: "mitad" as const }];
+      return leerFormulario({ nacimiento: "1975", hijos, pagadores: [empresa] }, 2026, 25);
+    };
+    for (const malo of ["", "15", "2027", "2001"]) {
+      const leido = con(malo);
+      expect("errores" in leido && Object.keys(leido.errores), malo).toEqual([idHijo(3)]);
+    }
+    expect("datos" in con("2002") && "datos" in con("2026")).toBe(true);
   });
 
   it("si se cambia a paro, la especie que quedó escrita no cuenta", () => {

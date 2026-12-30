@@ -2,6 +2,7 @@ import type {
   Escala,
   Fuente,
   MinimoContribuyente,
+  MinimoHijos,
   ValoresComunidad,
   ValoresEstado,
 } from "@/valores/tipos";
@@ -23,8 +24,16 @@ export interface DatosPagador {
   retencion: string;
 }
 
+export interface DatosHijo {
+  nacimiento: number;
+  /** "mitad" si el otro progenitor también tiene derecho al mínimo. */
+  reparto: "entero" | "mitad";
+}
+
 export interface DatosRenta {
   nacimiento: number;
+  /** Solo los que dan derecho al mínimo: el motor comprueba la edad. */
+  hijos: DatosHijo[];
   pagadores: DatosPagador[];
 }
 
@@ -34,6 +43,28 @@ export interface RetencionPagador {
   retenido: string;
   /** Retenido entre ingresos: "15.32" es el 15,32 %. */
   porcentaje: string;
+}
+
+export interface MinimoPorHijo {
+  nombre: string;
+  detalle: string;
+  estado: string;
+  comunidad: string;
+}
+
+export interface AhorroHijos {
+  /** Del mayor al menor, que es el orden que fija la ley. */
+  hijos: MinimoPorHijo[];
+  minimoEstado: string;
+  minimoComunidad: string;
+  /** Lo que bajan las dos partes del impuesto. */
+  ahorroEstado: string;
+  ahorroComunidad: string;
+  /** Deducción por salario mínimo que ya no cabe, al ser menor el impuesto. */
+  deduccionPerdida: string;
+  /** Lo que baja el impuesto final: las dos partes menos la deducción perdida. */
+  ahorro: string;
+  fuentes: Fuente[];
 }
 
 export interface ObligacionDeclarar {
@@ -66,6 +97,8 @@ export interface ResultadoRenta {
   porcentajeImpuesto: string;
   fuenteRetenciones: Fuente;
   obligacion: ObligacionDeclarar;
+  /** `null` si no hay hijos. */
+  ahorroHijos: AhorroHijos | null;
   pasos: Paso[];
 }
 
@@ -100,6 +133,18 @@ function minimoPorEdad(edad: number, v: MinimoContribuyente): D {
   if (edad >= 65) minimo = minimo.plus(v.masDe65);
   if (edad >= 75) minimo = minimo.plus(v.masDe75);
   return minimo;
+}
+
+const ORDEN = ["primero", "segundo", "tercero"];
+
+/** Lo que aporta cada hijo al mínimo, con los hijos ya ordenados por edad. */
+function minimosPorHijo(hijos: DatosHijo[], ejercicio: number, v: MinimoHijos): D[] {
+  return hijos.map((hijo, i) => {
+    const porOrden = new D(v.porOrden[Math.min(i, 3)]!);
+    const total = ejercicio - hijo.nacimiento < 3 ? porOrden.plus(v.menorDe3) : porOrden;
+    // Se redondea cada hijo para que la suma cuadre con lo que se ve.
+    return centimos(hijo.reparto === "mitad" ? total.div(2) : total);
+  });
 }
 
 const porcentaje = (parte: D, total: D) =>
@@ -174,8 +219,8 @@ function obligacionDeDeclarar(
 }
 
 /**
- * La renta de un año para una persona con uno o varios pagadores, sin hijos,
- * en declaración individual y sin otras rentas.
+ * La renta de un año para una persona con uno o varios pagadores, con o sin
+ * hijos, en declaración individual y sin otras rentas.
  */
 export function calcularRenta(
   datos: DatosRenta,
@@ -188,6 +233,14 @@ export function calcularRenta(
   const edad = estado.ejercicio - datos.nacimiento;
   if (!Number.isInteger(edad) || edad < 16 || edad > 120) {
     throw new RangeError(`Año de nacimiento no válido: ${datos.nacimiento}`);
+  }
+
+  const hijos = [...datos.hijos].sort((a, b) => a.nacimiento - b.nacimiento);
+  for (const { nacimiento } of hijos) {
+    const edadHijo = estado.ejercicio - nacimiento;
+    if (!Number.isInteger(edadHijo) || edadHijo < 0 || edadHijo >= estado.requisitosHijos.menorDe) {
+      throw new RangeError(`Un hijo nacido en ${nacimiento} no da derecho al mínimo`);
+    }
   }
 
   const pagadores = leerPagadores(datos.pagadores);
@@ -272,8 +325,12 @@ export function calcularRenta(
     destino: "estado" | "comunidad",
     escala: Escala,
     minimos: MinimoContribuyente,
+    minimosHijos: MinimoHijos,
   ) => {
-    const minimo = minimoPorEdad(edad, minimos);
+    const personal = minimoPorEdad(edad, minimos);
+    const porHijo = minimosPorHijo(hijos, estado.ejercicio, minimosHijos);
+    const deHijos = porHijo.reduce((a, b) => a.plus(b), cero);
+    const minimo = personal.plus(deHijos);
     const sobreBase = aplicarEscala(base, escala);
     const sobreMinimo = aplicarEscala(D.min(base, minimo), escala);
     const importe = sobreBase.minus(sobreMinimo);
@@ -284,19 +341,31 @@ export function calcularRenta(
       queEs:
         "Tu IRPF se calcula dos veces, con dos escalas: una es del Estado y otra de tu comunidad. Esta es una de las dos partes.",
       importe,
-      operacion: `Escala sobre ${e(base)}: ${e(sobreBase)}. Escala sobre tu mínimo personal de ${e(minimo)}: ${e(sobreMinimo)}. Diferencia: ${e(importe)}`,
+      operacion: `Escala sobre ${e(base)}: ${e(sobreBase)}. ${hijos.length > 0 ? `Escala sobre tu mínimo personal y familiar, ${e(personal)} por ti + ${e(deHijos)} por tus hijos = ${e(minimo)}` : `Escala sobre tu mínimo personal de ${e(minimo)}`}: ${e(sobreMinimo)}. Diferencia: ${e(importe)}`,
       motivo:
-        "El mínimo personal no se resta de tus ingresos: se calcula cuánto impuesto le tocaría y eso es lo que te ahorras.",
+        minimo.gt(base)
+          ? "El mínimo no se resta de tus ingresos: se calcula cuánto impuesto le tocaría y eso es lo que te ahorras. El tuyo es mayor que lo que tributa, así que esta parte es cero."
+          : "El mínimo no se resta de tus ingresos: se calcula cuánto impuesto le tocaría y eso es lo que te ahorras.",
       destino: `Lo pagas tú y lo recibe ${nombre}.`,
-      fuentes: [escala.fuente, minimos.fuente],
+      fuentes: [
+        escala.fuente,
+        minimos.fuente,
+        ...(hijos.length > 0 ? [minimosHijos.fuente] : []),
+      ],
     });
-    return { minimo, importe };
+    return { minimo, importe, porHijo, deHijos };
   };
-  const cuotaEstado = cuota("estado", estado.escalaGeneral, estado.minimoContribuyente);
+  const cuotaEstado = cuota(
+    "estado",
+    estado.escalaGeneral,
+    estado.minimoContribuyente,
+    estado.minimoHijos,
+  );
   const cuotaComunidad = cuota(
     "comunidad",
     comunidad.escalaGeneral,
     comunidad.minimoContribuyente,
+    comunidad.minimoHijos,
   );
   const suma = cuotaEstado.importe.plus(cuotaComunidad.importe);
 
@@ -354,6 +423,34 @@ export function calcularRenta(
     fuentes: [ley("art. 79")],
   });
 
+  let ahorroHijos: AhorroHijos | null = null;
+  if (hijos.length > 0) {
+    const sin = calcularRenta({ ...datos, hijos: [] }, estado, comunidad);
+    ahorroHijos = {
+      hijos: hijos.map((hijo, i) => ({
+        nombre: `Nacido en ${hijo.nacimiento}`,
+        detalle: [
+          ORDEN[i] ?? "cuarto o siguiente",
+          ...(estado.ejercicio - hijo.nacimiento < 3 ? ["menor de 3 años"] : []),
+          hijo.reparto === "mitad" ? "a medias" : "entero",
+        ].join(", "),
+        estado: texto(cuotaEstado.porHijo[i]!),
+        comunidad: texto(cuotaComunidad.porHijo[i]!),
+      })),
+      minimoEstado: texto(cuotaEstado.deHijos),
+      minimoComunidad: texto(cuotaComunidad.deHijos),
+      ahorroEstado: texto(new D(sin.cuotaEstatal).minus(cuotaEstado.importe)),
+      ahorroComunidad: texto(new D(sin.cuotaAutonomica).minus(cuotaComunidad.importe)),
+      deduccionPerdida: texto(new D(sin.deduccionSalarioMinimo).minus(deduccion)),
+      ahorro: texto(new D(sin.impuesto).minus(impuesto)),
+      fuentes: [
+        estado.minimoHijos.fuente,
+        comunidad.minimoHijos.fuente,
+        estado.requisitosHijos.fuente,
+      ],
+    };
+  }
+
   return {
     ejercicio: estado.ejercicio,
     haySimuladorOficial: estado.haySimuladorOficial,
@@ -380,6 +477,7 @@ export function calcularRenta(
     porcentajeImpuesto: porcentaje(impuesto, ingresos),
     fuenteRetenciones: estado.retenciones.fuente,
     obligacion: obligacionDeDeclarar(pagadores, estado.obligacionDeclarar),
+    ahorroHijos,
     pasos,
   };
 }

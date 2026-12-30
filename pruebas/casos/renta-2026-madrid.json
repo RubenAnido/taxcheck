@@ -6,6 +6,7 @@
       "id": "salario-minimo",
       "datos": {
         "nacimiento": 1990,
+        "hijos": [],
         "pagadores": [
           {
             "tipo": "empresa",
@@ -31,6 +32,7 @@
       "id": "un-centimo-sobre-el-minimo",
       "datos": {
         "nacimiento": 1990,
+        "hijos": [],
         "pagadores": [
           {
             "tipo": "empresa",
@@ -56,6 +58,7 @@
       "id": "deduccion-a-medias",
       "datos": {
         "nacimiento": 1990,
+        "hijos": [],
         "pagadores": [
           {
             "tipo": "empresa",
@@ -81,6 +84,7 @@
       "id": "un-centimo-bajo-el-limite",
       "datos": {
         "nacimiento": 1990,
+        "hijos": [],
         "pagadores": [
           {
             "tipo": "empresa",
@@ -106,6 +110,7 @@
       "id": "en-el-limite",
       "datos": {
         "nacimiento": 1990,
+        "hijos": [],
         "pagadores": [
           {
             "tipo": "empresa",
@@ -131,6 +136,7 @@
       "id": "sueldo-medio",
       "datos": {
         "nacimiento": 1985,
+        "hijos": [],
         "pagadores": [
           {
             "tipo": "empresa",
@@ -156,6 +162,7 @@
       "id": "sueldo-alto",
       "datos": {
         "nacimiento": 1980,
+        "hijos": [],
         "pagadores": [
           {
             "tipo": "empresa",
@@ -181,6 +188,7 @@
       "id": "cumple-65",
       "datos": {
         "nacimiento": 1961,
+        "hijos": [],
         "pagadores": [
           {
             "tipo": "empresa",
@@ -206,6 +214,7 @@
       "id": "cumple-75",
       "datos": {
         "nacimiento": 1951,
+        "hijos": [],
         "pagadores": [
           {
             "tipo": "empresa",
@@ -231,6 +240,7 @@
       "id": "tramo-maximo",
       "datos": {
         "nacimiento": 1975,
+        "hijos": [],
         "pagadores": [
           {
             "tipo": "empresa",

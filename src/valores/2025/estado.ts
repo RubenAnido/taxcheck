@@ -29,6 +29,17 @@ export const estado2025: ValoresEstado = {
     masDe75: "1400",
     fuente: fuente("art. 57"),
   },
+  minimoHijos: {
+    porOrden: ["2400", "2700", "4000", "4500"],
+    menorDe3: "2800",
+    fuente: fuente("art. 58"),
+  },
+  requisitosHijos: {
+    menorDe: 25,
+    rentasMaximas: "8000",
+    rentasMaximasSiDeclara: "1800",
+    fuente: fuente("arts. 58 y 61"),
+  },
   otrosGastosTrabajo: { importe: "2000", fuente: fuente("art. 19.2.f") },
   reduccionTrabajo: {
     maxima: "7302",

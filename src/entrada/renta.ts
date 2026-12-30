@@ -1,4 +1,4 @@
-import type { DatosPagador, DatosRenta } from "@/motor/renta";
+import type { DatosHijo, DatosPagador, DatosRenta } from "@/motor/renta";
 
 export type TipoPagador = DatosPagador["tipo"];
 
@@ -15,17 +15,26 @@ export interface PagadorEscrito {
   ingresoACuentaRepercutido: string;
 }
 
+export interface HijoEscrito {
+  clave: number;
+  nacimiento: string;
+  reparto: DatosHijo["reparto"];
+}
+
 export interface Formulario {
   nacimiento: string;
+  hijos: HijoEscrito[];
   pagadores: PagadorEscrito[];
 }
 
 export type Importe = Exclude<keyof PagadorEscrito, "clave" | "tipo">;
 
-/** Errores por identificador de campo: "nacimiento" o el de `idCampo`. */
+/** Errores por identificador de campo: "nacimiento", `idCampo` o `idHijo`. */
 export type Errores = Record<string, string>;
 
 export const idCampo = (clave: number, campo: Importe) => `pagador-${clave}-${campo}`;
+
+export const idHijo = (clave: number) => `hijo-${clave}-nacimiento`;
 
 export const pagadorVacio = (clave: number, tipo: TipoPagador = "empresa"): PagadorEscrito => ({
   clave,
@@ -38,7 +47,11 @@ export const pagadorVacio = (clave: number, tipo: TipoPagador = "empresa"): Paga
   ingresoACuentaRepercutido: "",
 });
 
-export const FORMULARIO_VACIO: Formulario = { nacimiento: "", pagadores: [pagadorVacio(0)] };
+export const FORMULARIO_VACIO: Formulario = {
+  nacimiento: "",
+  hijos: [],
+  pagadores: [pagadorVacio(0)],
+};
 
 /**
  * Lee un importe escrito a la española y lo pasa a la forma del motor:
@@ -110,10 +123,25 @@ function leerPagador(p: PagadorEscrito, errores: Errores): DatosPagador {
   return datos;
 }
 
+function leerHijo(h: HijoEscrito, ejercicio: number, menorDe: number, errores: Errores): DatosHijo {
+  const escrito = h.nacimiento.trim();
+  const edad = ejercicio - Number(escrito);
+  if (escrito === "") {
+    errores[idHijo(h.clave)] = "Escribe su año de nacimiento, o quítalo.";
+  } else if (!/^\d{4}$/.test(escrito) || edad < 0) {
+    errores[idHijo(h.clave)] = `Escribe un año de cuatro cifras, hasta ${ejercicio}.`;
+  } else if (edad >= menorDe) {
+    errores[idHijo(h.clave)] =
+      `Con ${menorDe} años o más ya no da derecho, salvo por discapacidad, que aún no calculamos. Quítalo.`;
+  }
+  return { nacimiento: Number(escrito), reparto: h.reparto };
+}
+
 /** Comprueba el formulario. Devuelve los datos listos para el motor o los errores. */
 export function leerFormulario(
   f: Formulario,
   ejercicio: number,
+  hijoMenorDe: number,
 ): { datos: DatosRenta } | { errores: Errores } {
   const errores: Errores = {};
 
@@ -125,8 +153,9 @@ export function leerFormulario(
     errores.nacimiento = `Escribe un año de cuatro cifras, entre ${ejercicio - 120} y ${ejercicio - 16}.`;
   }
 
+  const hijos = f.hijos.map((h) => leerHijo(h, ejercicio, hijoMenorDe, errores));
   const pagadores = f.pagadores.map((p) => leerPagador(p, errores));
   return Object.keys(errores).length > 0
     ? { errores }
-    : { datos: { nacimiento: Number(nacimiento), pagadores } };
+    : { datos: { nacimiento: Number(nacimiento), hijos, pagadores } };
 }

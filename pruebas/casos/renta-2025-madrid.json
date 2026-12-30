@@ -1,13 +1,14 @@
 {
   "origen": "Renta WEB Open, ejercicio 2025, versión 1.21",
   "comparado": "2026-12-30",
-  "nota": "Personas inventadas. Los números de «simulador» son las casillas del modelo 100.",
+  "nota": "Personas inventadas. Los números de «simulador» son las casillas del modelo 100. En los casos con hijos solo se guardaron las casillas del impuesto.",
   "comunidad": "madrid",
   "casos": [
     {
       "id": "salario-minimo-16576",
       "datos": {
         "nacimiento": 1985,
+        "hijos": [],
         "pagadores": [
           {
             "tipo": "empresa",
@@ -35,6 +36,7 @@
       "id": "sueldo-14000",
       "datos": {
         "nacimiento": 1985,
+        "hijos": [],
         "pagadores": [
           {
             "tipo": "empresa",
@@ -62,6 +64,7 @@
       "id": "sueldo-17500",
       "datos": {
         "nacimiento": 1985,
+        "hijos": [],
         "pagadores": [
           {
             "tipo": "empresa",
@@ -89,6 +92,7 @@
       "id": "sueldo-19000",
       "datos": {
         "nacimiento": 1985,
+        "hijos": [],
         "pagadores": [
           {
             "tipo": "empresa",
@@ -116,6 +120,7 @@
       "id": "sueldo-20500",
       "datos": {
         "nacimiento": 1985,
+        "hijos": [],
         "pagadores": [
           {
             "tipo": "empresa",
@@ -143,6 +148,7 @@
       "id": "sueldo-24000",
       "datos": {
         "nacimiento": 1985,
+        "hijos": [],
         "pagadores": [
           {
             "tipo": "empresa",
@@ -170,6 +176,7 @@
       "id": "sueldo-36000",
       "datos": {
         "nacimiento": 1985,
+        "hijos": [],
         "pagadores": [
           {
             "tipo": "empresa",
@@ -197,6 +204,7 @@
       "id": "sueldo-75000",
       "datos": {
         "nacimiento": 1985,
+        "hijos": [],
         "pagadores": [
           {
             "tipo": "empresa",
@@ -224,6 +232,7 @@
       "id": "sueldo-340000",
       "datos": {
         "nacimiento": 1985,
+        "hijos": [],
         "pagadores": [
           {
             "tipo": "empresa",
@@ -251,6 +260,7 @@
       "id": "especie-30000",
       "datos": {
         "nacimiento": 1985,
+        "hijos": [],
         "pagadores": [
           {
             "tipo": "empresa",
@@ -278,6 +288,7 @@
       "id": "especie-repercutida",
       "datos": {
         "nacimiento": 1985,
+        "hijos": [],
         "pagadores": [
           {
             "tipo": "empresa",
@@ -305,6 +316,7 @@
       "id": "base-20200",
       "datos": {
         "nacimiento": 1985,
+        "hijos": [],
         "pagadores": [
           {
             "tipo": "empresa",
@@ -332,6 +344,7 @@
       "id": "limite-deduccion-18275-99",
       "datos": {
         "nacimiento": 1985,
+        "hijos": [],
         "pagadores": [
           {
             "tipo": "empresa",
@@ -359,6 +372,7 @@
       "id": "limite-deduccion-18276",
       "datos": {
         "nacimiento": 1985,
+        "hijos": [],
         "pagadores": [
           {
             "tipo": "empresa",
@@ -386,6 +400,7 @@
       "id": "limite-reduccion-19747-49",
       "datos": {
         "nacimiento": 1985,
+        "hijos": [],
         "pagadores": [
           {
             "tipo": "empresa",
@@ -413,6 +428,7 @@
       "id": "limite-reduccion-19747-50",
       "datos": {
         "nacimiento": 1985,
+        "hijos": [],
         "pagadores": [
           {
             "tipo": "empresa",
@@ -440,6 +456,7 @@
       "id": "base-19004-63",
       "datos": {
         "nacimiento": 1985,
+        "hijos": [],
         "pagadores": [
           {
             "tipo": "empresa",
@@ -467,6 +484,7 @@
       "id": "base-35425-68",
       "datos": {
         "nacimiento": 1985,
+        "hijos": [],
         "pagadores": [
           {
             "tipo": "empresa",
@@ -494,6 +512,7 @@
       "id": "base-57320-40",
       "datos": {
         "nacimiento": 1985,
+        "hijos": [],
         "pagadores": [
           {
             "tipo": "empresa",
@@ -521,6 +540,7 @@
       "id": "cumple-75",
       "datos": {
         "nacimiento": 1950,
+        "hijos": [],
         "pagadores": [
           {
             "tipo": "empresa",
@@ -548,6 +568,7 @@
       "id": "cumple-65",
       "datos": {
         "nacimiento": 1960,
+        "hijos": [],
         "pagadores": [
           {
             "tipo": "empresa",
@@ -575,6 +596,7 @@
       "id": "paro-poco",
       "datos": {
         "nacimiento": 1985,
+        "hijos": [],
         "pagadores": [
           {
             "tipo": "empresa",
@@ -611,6 +633,7 @@
       "id": "paro-mas-sueldo",
       "datos": {
         "nacimiento": 1985,
+        "hijos": [],
         "pagadores": [
           {
             "tipo": "empresa",
@@ -647,6 +670,7 @@
       "id": "paro-sin-reduccion",
       "datos": {
         "nacimiento": 1985,
+        "hijos": [],
         "pagadores": [
           {
             "tipo": "empresa",
@@ -683,6 +707,7 @@
       "id": "paro-pasa-de-6500",
       "datos": {
         "nacimiento": 1985,
+        "hijos": [],
         "pagadores": [
           {
             "tipo": "empresa",
@@ -719,6 +744,7 @@
       "id": "paro-la-mayor-parte",
       "datos": {
         "nacimiento": 1985,
+        "hijos": [],
         "pagadores": [
           {
             "tipo": "empresa",
@@ -755,6 +781,7 @@
       "id": "solo-paro",
       "datos": {
         "nacimiento": 1985,
+        "hijos": [],
         "pagadores": [
           {
             "tipo": "paro",
@@ -782,6 +809,7 @@
       "id": "paro-6860-bruto",
       "datos": {
         "nacimiento": 1985,
+        "hijos": [],
         "pagadores": [
           {
             "tipo": "empresa",
@@ -818,6 +846,7 @@
       "id": "limite-proporcional-1",
       "datos": {
         "nacimiento": 1985,
+        "hijos": [],
         "pagadores": [
           {
             "tipo": "empresa",
@@ -854,6 +883,7 @@
       "id": "limite-proporcional-tope",
       "datos": {
         "nacimiento": 1985,
+        "hijos": [],
         "pagadores": [
           {
             "tipo": "empresa",
@@ -890,6 +920,7 @@
       "id": "limite-proporcional-2",
       "datos": {
         "nacimiento": 1985,
+        "hijos": [],
         "pagadores": [
           {
             "tipo": "empresa",
@@ -920,6 +951,315 @@
         "0546": "112.14",
         "0414": "268.66",
         "0595": "7.45"
+      }
+    },
+    {
+      "id": "hijo-entero",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [
+          {
+            "nacimiento": 2010,
+            "reparto": "entero"
+          }
+        ],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "30000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "1944.00",
+            "retencion": "4000.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "2235.90",
+        "0546": "1916.85",
+        "0414": "0.00",
+        "0595": "4152.75"
+      }
+    },
+    {
+      "id": "hijo-a-medias",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [
+          {
+            "nacimiento": 2010,
+            "reparto": "mitad"
+          }
+        ],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "30000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "1944.00",
+            "retencion": "4000.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "2349.90",
+        "0546": "2026.32",
+        "0414": "0.00",
+        "0595": "4376.22"
+      }
+    },
+    {
+      "id": "bebe-entero",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [
+          {
+            "nacimiento": 2023,
+            "reparto": "entero"
+          }
+        ],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "30000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "1944.00",
+            "retencion": "4000.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "1969.90",
+        "0546": "1661.41",
+        "0414": "0.00",
+        "0595": "3631.31"
+      }
+    },
+    {
+      "id": "tres-anos-y-bebe-a-medias",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [
+          {
+            "nacimiento": 2022,
+            "reparto": "mitad"
+          },
+          {
+            "nacimiento": 2024,
+            "reparto": "mitad"
+          }
+        ],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "30000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "1944.00",
+            "retencion": "4000.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "2088.65",
+        "0546": "1775.44",
+        "0414": "0.00",
+        "0595": "3864.09"
+      }
+    },
+    {
+      "id": "hijos-enteros-y-a-medias",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [
+          {
+            "nacimiento": 2010,
+            "reparto": "entero"
+          },
+          {
+            "nacimiento": 2014,
+            "reparto": "mitad"
+          },
+          {
+            "nacimiento": 2024,
+            "reparto": "mitad"
+          }
+        ],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "36000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "2332.80",
+            "retencion": "6000.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "2620.08",
+        "0546": "2190.12",
+        "0414": "0.00",
+        "0595": "4810.20"
+      }
+    },
+    {
+      "id": "sueldo-bajo-dos-hijos",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [
+          {
+            "nacimiento": 2015,
+            "reparto": "mitad"
+          },
+          {
+            "nacimiento": 2018,
+            "reparto": "mitad"
+          }
+        ],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "17500.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "1134.00",
+            "retencion": "200.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "153.28",
+        "0546": "86.70",
+        "0414": "155.20",
+        "0595": "84.78"
+      }
+    },
+    {
+      "id": "cuatro-enteros",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [
+          {
+            "nacimiento": 2008,
+            "reparto": "entero"
+          },
+          {
+            "nacimiento": 2012,
+            "reparto": "entero"
+          },
+          {
+            "nacimiento": 2016,
+            "reparto": "entero"
+          },
+          {
+            "nacimiento": 2023,
+            "reparto": "entero"
+          }
+        ],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "26000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "1684.80",
+            "retencion": "1500.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "54.78",
+        "0546": "0.00",
+        "0414": "0.00",
+        "0595": "54.78"
+      }
+    },
+    {
+      "id": "tres-hijos-a-medias",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [
+          {
+            "nacimiento": 2012,
+            "reparto": "mitad"
+          },
+          {
+            "nacimiento": 2015,
+            "reparto": "mitad"
+          },
+          {
+            "nacimiento": 2024,
+            "reparto": "mitad"
+          }
+        ],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "30000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "1944.00",
+            "retencion": "4000.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "1898.65",
+        "0546": "1588.44",
+        "0414": "0.00",
+        "0595": "3487.09"
+      }
+    },
+    {
+      "id": "cuatro-a-medias",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [
+          {
+            "nacimiento": 2008,
+            "reparto": "mitad"
+          },
+          {
+            "nacimiento": 2012,
+            "reparto": "mitad"
+          },
+          {
+            "nacimiento": 2016,
+            "reparto": "mitad"
+          },
+          {
+            "nacimiento": 2023,
+            "reparto": "mitad"
+          }
+        ],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "45000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "2916.00",
+            "retencion": "8000.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "3927.54",
+        "0546": "3354.73",
+        "0414": "0.00",
+        "0595": "7282.27"
       }
     }
   ]

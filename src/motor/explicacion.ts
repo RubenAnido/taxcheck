@@ -22,5 +22,5 @@ export interface Paso {
 export function euros(importe: string): string {
   const [entero = "0", decimales = "00"] = importe.replace("-", "").split(".");
   const signo = importe.startsWith("-") ? "−" : "";
-  return `${signo}${entero.replace(/\B(?=(\d{3})+(?!\d))/g, ".")},${decimales.padEnd(2, "0")} €`;
+  return `${signo}${entero.replace(/\B(?=(\d{3})+(?!\d))/g, ".")},${decimales.padEnd(2, "0")}\u00a0€`;
 }

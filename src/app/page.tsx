@@ -13,8 +13,10 @@ export default function Inicio() {
           declara en 2027, solo en la <strong>Comunidad de Madrid</strong>.
         </p>
         <p className="mt-2">
-          Aún no sirve si tienes hijos, discapacidad, una pensión, otros ingresos, plan de pensiones
-          o deducciones, ni para la declaración conjunta.
+          Aún no sirve para la declaración conjunta ni si tienes discapacidad, padres a cargo, plan de
+          pensiones, deducciones u otros ingresos. Tampoco si cobraste una pensión o una prestación
+          pública que no sea el paro, como una baja pagada por la Seguridad Social, o si pagas
+          pensión de alimentos a tus hijos.
         </p>
       </div>
 
