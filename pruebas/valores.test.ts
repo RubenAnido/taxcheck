@@ -22,11 +22,14 @@ function bloques(valor: object): object[] {
 describe.each(Object.entries(TODOS))("valores de %s", (_, valores) => {
   it("cada bloque tiene norma, enlace oficial, fecha y estado", () => {
     for (const bloque of bloques(valores)) {
-      const fuente = (bloque as { fuente?: Fuente }).fuente;
-      expect(fuente?.norma).toBeTruthy();
-      expect(fuente?.enlace).toMatch(/^https:\/\/(www\.boe\.es|sede\.agenciatributaria\.gob\.es)\//);
-      expect(fuente?.comprobado).toMatch(/^\d{4}-\d{2}-\d{2}$/);
-      expect(["definitivo", "provisional"]).toContain(fuente?.estado);
+      const { fuente = null, fuentes = [fuente] } = bloque as { fuente?: Fuente; fuentes?: Fuente[] };
+      expect(fuentes.length).toBeGreaterThan(0);
+      for (const fuente of fuentes) {
+        expect(fuente?.norma).toBeTruthy();
+        expect(fuente?.enlace).toMatch(/^https:\/\/(www\.boe\.es|sede\.agenciatributaria\.gob\.es)\//);
+        expect(fuente?.comprobado).toMatch(/^\d{4}-\d{2}-\d{2}$/);
+        expect(["definitivo", "provisional"]).toContain(fuente?.estado);
+      }
     }
   });
 

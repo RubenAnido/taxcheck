@@ -20,11 +20,11 @@
 
 ## Maternidad (art. 81)
 
-- **Hasta 1.200 al año por hijo menor de 3 años**, por meses (100 al mes).
+- **Hasta 1.200 al año por hijo menor de 3 años**, por meses (100 al mes). Cuenta entero el mes del nacimiento y no cuenta el del tercer cumpleaños ([manual de Hacienda](https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c18-cuota-liquida-resultante-autoliquidacion/resultado-declaracion/deduccion-maternidad-incremento-adicional-gastos-custodia/deduccion-maternidad/cuantia-limite-deduccion.html)).
 - **Quién:** la madre que cobraba paro al nacer el hijo, o que está o ha estado después de alta con al menos 30 días cotizados. El padre o tutor, solo si la madre falta o tiene la custodia exclusiva.
 - Si el derecho nace por un alta posterior al nacimiento: +150 el mes en que cumple los 30 días.
 - No cuentan los meses en que se cobre el complemento para la infancia del ingreso mínimo vital.
-- **Guardería autorizada: hasta 1.000 más**, por meses completos y sin pasar de lo pagado.
+- **Guardería autorizada: hasta 1.000 más**, por meses completos y sin pasar de lo pagado. El año del tercer cumpleaños cuenta de enero a agosto, sea cual sea el mes en que los cumpla: así lo hace el simulador de 2025.
 - Puede cobrarse por adelantado; entonces no se resta en la declaración.
 - **Se resta al final** (cuota diferencial), así que Hacienda la paga aunque no quede impuesto.
 

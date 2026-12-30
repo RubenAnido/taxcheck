@@ -88,8 +88,7 @@ describe("el alquiler en el formulario", () => {
     const pagador = { ...pagadorVacio(0), dinerario: "25000", seguridadSocial: "1625", retencion: "0" };
     return leerFormulario(
       { comunidad: "madrid", nacimiento: "1990", hijos: [], pagadores: [pagador], alquiler: { ...ALQUILER_VACIO, ...alquiler } },
-      2026,
-      25,
+      estado2026
     );
   };
 

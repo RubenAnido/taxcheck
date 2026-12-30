@@ -9,6 +9,7 @@ import type {
 import { D, centimos, leerImporte, texto } from "./dinero";
 import { aplicarEscala } from "./escala";
 import { euros, type Paso } from "./explicacion";
+import { maternidadPorHijo, type DatosMaternidad } from "./maternidad";
 
 /** Totales del certificado de retenciones, como texto: "30000" o "30000.50". */
 export interface DatosPagador {
@@ -28,6 +29,8 @@ export interface DatosHijo {
   nacimiento: number;
   /** "mitad" si el otro progenitor también tiene derecho al mínimo. */
   reparto: "entero" | "mitad";
+  /** Si la persona tiene derecho a la deducción por maternidad por este hijo. */
+  maternidad?: DatosMaternidad | null;
 }
 
 export interface DatosRenta {
@@ -69,6 +72,8 @@ export interface AhorroHijos {
 
 export interface ObligacionDeclarar {
   obligado: boolean;
+  /** Con un solo pagador y los mismos ingresos no habría que declarar. */
+  soloPorVariosPagadores: boolean;
   motivo: string;
   fuente: Fuente;
 }
@@ -87,13 +92,21 @@ export interface ResultadoRenta {
   minimoEstatal: string;
   minimoAutonomico: string;
   cuotaEstatal: string;
+  /** Antes de la deducción de la comunidad. */
   cuotaAutonomica: string;
+  deduccionComunidad: string;
+  /** Lo que recibe la comunidad: su cuota menos su deducción. */
+  cuotaLiquidaAutonomica: string;
   deduccionSalarioMinimo: string;
   /** Impuesto del año, después de deducciones. */
   impuesto: string;
   pagosACuenta: string;
+  /** Deducción por maternidad y guardería. `null` si no se pidió. */
+  maternidad: { deduccion: string; guarderia: string; anticipado: string; ahorro: string } | null;
   /** Positivo: a pagar. Negativo: a devolver. */
   resultado: string;
+  /** Hay un hijo en edad de dar maternidad y no se ha indicado. */
+  puedeFaltarMaternidad: boolean;
   retenciones: RetencionPagador[];
   /** Impuesto entre ingresos, para compararlo con lo que retuvo cada uno. */
   porcentajeImpuesto: string;
@@ -216,6 +229,7 @@ function obligacionDeDeclarar(
         : `Tienes varios pagadores, pero sin contar al que más te dio cobraste ${e(otros)}: no pasa de ${e(new D(v.otrosPagadores))}. Se mantiene el límite de ${e(limite)}.`;
   return {
     obligado,
+    soloPorVariosPagadores: obligado && varios && total.lte(v.limiteGeneral),
     motivo: `${regla} Cobraste ${e(total)}: ${obligado ? "lo superas" : "no lo superas"}.`,
     fuente: v.fuente,
   };
@@ -370,7 +384,29 @@ export function calcularRenta(
     comunidad.minimoContribuyente,
     comunidad.minimoHijos,
   );
+  const obligacion = obligacionDeDeclarar(pagadores, estado.obligacionDeclarar);
+  let deduccionComunidad = cero;
+  if (comunidad.deduccionVariosPagadores && varios) {
+    const exceso = cuotaComunidad.importe.minus(cuotaEstado.importe);
+    if (obligacion.soloPorVariosPagadores) deduccionComunidad = D.max(cero, exceso);
+    const limites = `${e(new D(estado.obligacionDeclarar.limiteVariosPagadores))} y ${e(new D(estado.obligacionDeclarar.limiteGeneral))}`;
+    anotar({
+      id: "deduccion-comunidad",
+      nombre: "Deducción por tener varios pagadores",
+      queEs: `Una rebaja de ${comunidad.enFrase} para quien solo tiene que declarar porque tuvo varios pagadores.`,
+      importe: deduccionComunidad,
+      operacion: `${e(cuotaComunidad.importe)} de la comunidad − ${e(cuotaEstado.importe)} del Estado = ${e(exceso)}`,
+      motivo: !obligacion.soloPorVariosPagadores
+        ? `No se aplica: es para quien cobró entre ${limites}, con más de ${e(new D(estado.obligacionDeclarar.otrosPagadores))} de los pagadores más pequeños.`
+        : exceso.gt(0)
+          ? `Con un solo pagador no tendrías que declarar. Por eso ${comunidad.enFrase} te descuenta lo que su parte pasa de la del Estado. Al hacer la declaración, comprueba que aparece: el simulador oficial de 2025 no la aplica sola.`
+          : "No te rebaja nada: la parte de la comunidad no es mayor que la del Estado.",
+      fuentes: [comunidad.deduccionVariosPagadores.fuente],
+    });
+  }
+  const liquidaComunidad = cuotaComunidad.importe.minus(deduccionComunidad);
   const suma = cuotaEstado.importe.plus(cuotaComunidad.importe);
+  const sumaLiquida = suma.minus(deduccionComunidad);
 
   // 4. La deducción ligada al salario mínimo
   const vd = estado.deduccionSalarioMinimo;
@@ -389,14 +425,14 @@ export function calcularRenta(
   const cuotaDelSueldo = base.isZero()
     ? cero
     : centimos(suma.times(D.min(1, netoDe(previoSueldo).div(base))));
-  const deduccion = D.min(cuotaDelSueldo, deduccionTeorica);
-  const impuesto = suma.minus(deduccion);
+  const deduccion = D.min(cuotaDelSueldo, deduccionTeorica, sumaLiquida);
+  const impuesto = sumaLiquida.minus(deduccion);
   anotar({
     id: "deduccion-salario-minimo",
     nombre: "Deducción ligada al salario mínimo",
     queEs: "Una rebaja directa del impuesto para quien gana el salario mínimo o poco más.",
     importe: deduccion,
-    operacion: `${e(suma)} − ${e(deduccion)} = ${e(impuesto)}`,
+    operacion: `${e(sumaLiquida)} − ${e(deduccion)} = ${e(impuesto)}`,
     motivo: sueldo.isZero()
       ? "No se aplica: es solo para sueldos, y el paro no cuenta como sueldo."
       : sueldo.gte(vd.limite)
@@ -411,14 +447,57 @@ export function calcularRenta(
 
   // 5. Lo ya pagado
   const pagado = sumar(pagadores, (p) => p.retenido);
-  const resultado = impuesto.minus(pagado);
+  const conMaternidad = hijos.flatMap((h) =>
+    h.maternidad
+      ? [
+          {
+            nombre: `Nacido en ${h.nacimiento}`,
+            anticipado: leerImporte("Maternidad cobrada por adelantado", h.maternidad.anticipado),
+            ...maternidadPorHijo(h.nacimiento, h.maternidad, estado.ejercicio, estado.maternidad),
+          },
+        ]
+      : [],
+  );
+  const totalDe = (campo: "deduccion" | "guarderia" | "anticipado") =>
+    conMaternidad.reduce((total, h) => total.plus(h[campo]), cero);
+  const maternidad = {
+    deduccion: totalDe("deduccion"),
+    guarderia: totalDe("guarderia"),
+    anticipado: totalDe("anticipado"),
+  };
+  const ahorroMaternidad = maternidad.deduccion.plus(maternidad.guarderia).minus(maternidad.anticipado);
+  if (conMaternidad.length > 0) {
+    const cuentas = conMaternidad.map((h) => `${h.nombre}: ${h.operacion}`).join(". ");
+    anotar({
+      id: "maternidad",
+      nombre: ahorroMaternidad.lt(0) ? "Maternidad cobrada de más" : "Deducción por maternidad",
+      queEs: "Una ayuda del Estado a madres que trabajan, o cobraban el paro, con hijos menores de 3 años.",
+      importe: ahorroMaternidad.abs(),
+      operacion: maternidad.anticipado.gt(0)
+        ? `${cuentas}. Menos ${e(maternidad.anticipado)} que ya cobraste = ${e(ahorroMaternidad)}`
+        : cuentas,
+      motivo: ahorroMaternidad.lt(0)
+        ? "Te adelantaron más de lo que te correspondía. La diferencia se devuelve en la declaración."
+        : "Son 100 € al mes. Cuenta el mes del nacimiento y no cuenta el mes en que cumple 3 años. Se resta al final: te la pagan aunque tu impuesto sea cero.",
+      fuentes: estado.maternidad.fuentes,
+    });
+  }
+  const resultado = impuesto.minus(pagado).minus(ahorroMaternidad);
   anotar({
     id: "resultado",
     nombre: resultado.gt(0) ? "A pagar" : resultado.lt(0) ? "A devolver" : "Ni a pagar ni a devolver",
     queEs: "La diferencia entre el impuesto del año y lo que ya pagaste por adelantado.",
     importe: resultado.abs(),
-    operacion: `${e(impuesto)} de impuesto − ${e(pagado)} ya pagados`,
-    motivo: resultado.gt(0)
+    operacion: `${e(impuesto)} de impuesto − ${e(pagado)} ya pagados${
+      ahorroMaternidad.isZero()
+        ? ""
+        : ahorroMaternidad.gt(0)
+          ? ` − ${e(ahorroMaternidad)} por maternidad`
+          : ` + ${e(ahorroMaternidad.abs())} de maternidad que devuelves`
+    }`,
+    motivo: !ahorroMaternidad.isZero()
+      ? "Se comparan tu impuesto y lo que te retuvieron, y se suma la maternidad."
+      : resultado.gt(0)
       ? "Durante el año te retuvieron menos de lo que te correspondía."
       : resultado.lt(0)
         ? "Durante el año te retuvieron más de lo que te correspondía."
@@ -443,7 +522,7 @@ export function calcularRenta(
       minimoEstado: texto(cuotaEstado.deHijos),
       minimoComunidad: texto(cuotaComunidad.deHijos),
       ahorroEstado: texto(new D(sin.cuotaEstatal).minus(cuotaEstado.importe)),
-      ahorroComunidad: texto(new D(sin.cuotaAutonomica).minus(cuotaComunidad.importe)),
+      ahorroComunidad: texto(new D(sin.cuotaLiquidaAutonomica).minus(liquidaComunidad)),
       deduccionPerdida: texto(new D(sin.deduccionSalarioMinimo).minus(deduccion)),
       ahorro: texto(new D(sin.impuesto).minus(impuesto)),
       fuentes: [
@@ -468,10 +547,24 @@ export function calcularRenta(
     minimoAutonomico: texto(cuotaComunidad.minimo),
     cuotaEstatal: texto(cuotaEstado.importe),
     cuotaAutonomica: texto(cuotaComunidad.importe),
+    deduccionComunidad: texto(deduccionComunidad),
+    cuotaLiquidaAutonomica: texto(liquidaComunidad),
     deduccionSalarioMinimo: texto(deduccion),
     impuesto: texto(impuesto),
     pagosACuenta: texto(pagado),
+    maternidad:
+      conMaternidad.length > 0
+        ? {
+            deduccion: texto(maternidad.deduccion),
+            guarderia: texto(maternidad.guarderia),
+            anticipado: texto(maternidad.anticipado),
+            ahorro: texto(ahorroMaternidad),
+          }
+        : null,
     resultado: texto(resultado),
+    puedeFaltarMaternidad: hijos.some(
+      (h) => !h.maternidad && estado.ejercicio - h.nacimiento <= estado.maternidad.menorDe,
+    ),
     retenciones: pagadores.map((p) => ({
       nombre: p.nombre,
       ingresos: texto(p.ingresos),
@@ -481,7 +574,7 @@ export function calcularRenta(
     porcentajeImpuesto: porcentaje(impuesto, ingresos),
     fuenteRetenciones: estado.retenciones.fuente,
     fuenteRepartoIrpf: estado.repartoIrpf.fuente,
-    obligacion: obligacionDeDeclarar(pagadores, estado.obligacionDeclarar),
+    obligacion,
     ahorroHijos,
     pasos,
   };

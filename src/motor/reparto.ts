@@ -165,7 +165,7 @@ export function calcularReparto(
   const previo = new D(r.rendimientoPrevio);
   const impuesto = new D(r.impuesto);
   const estado = new D(r.cuotaEstatal);
-  const comunidad = new D(r.cuotaAutonomica);
+  const comunidad = new D(r.cuotaLiquidaAutonomica);
   const deduccion = new D(r.deduccionSalarioMinimo);
 
   const lista: { id: Destino; importe: D; exactitud: Parte["exactitud"] }[] = [

@@ -1,4 +1,6 @@
 import type { DatosAlquiler } from "@/motor/alquiler";
+import { mesesDeMaternidad, type DatosMaternidad } from "@/motor/maternidad";
+import type { ValoresEstado } from "@/valores/tipos";
 import type { DatosHijo, DatosPagador, DatosRenta } from "@/motor/renta";
 
 export type TipoPagador = DatosPagador["tipo"];
@@ -16,11 +18,33 @@ export interface PagadorEscrito {
   ingresoACuentaRepercutido: string;
 }
 
+export interface MaternidadEscrita {
+  /** La persona dice que cumple las condiciones. */
+  aplica: boolean;
+  /** Meses como "1" a "12"; vacío hasta que se elige. */
+  mesNacimiento: string;
+  /** Vacío si ya tenía derecho al nacer o antes de este año. */
+  altaPosterior: string;
+  anticipado: string;
+  mesesGuarderia: string;
+  gastoGuarderia: string;
+}
+
 export interface HijoEscrito {
   clave: number;
   nacimiento: string;
   reparto: DatosHijo["reparto"];
+  maternidad: MaternidadEscrita;
 }
+
+export const MATERNIDAD_VACIA: MaternidadEscrita = {
+  aplica: false,
+  mesNacimiento: "",
+  altaPosterior: "",
+  anticipado: "",
+  mesesGuarderia: "",
+  gastoGuarderia: "",
+};
 
 /** Vacío si la persona no vive de alquiler. */
 export type AlquilerEscrito = DatosAlquiler;
@@ -44,6 +68,16 @@ export type Errores = Record<string, string>;
 export const idCampo = (clave: number, campo: Importe) => `pagador-${clave}-${campo}`;
 
 export const idHijo = (clave: number) => `hijo-${clave}-nacimiento`;
+
+export const idMaternidad = (clave: number, campo: keyof MaternidadEscrita) =>
+  `hijo-${clave}-${campo}`;
+
+/** Si por el año de nacimiento puede haber deducción por maternidad. */
+export function edadDeMaternidad(nacimiento: string, ejercicio: number, menorDe: number): boolean {
+  const escrito = nacimiento.trim();
+  const edad = ejercicio - Number(escrito);
+  return /^\d{4}$/.test(escrito) && edad >= 0 && edad <= menorDe;
+}
 
 export const idAlquiler = { anual: "alquiler-anual", desdeVigor: "alquiler-desde" };
 
@@ -139,7 +173,61 @@ function leerPagador(p: PagadorEscrito, errores: Errores): DatosPagador {
   return datos;
 }
 
-function leerHijo(h: HijoEscrito, ejercicio: number, menorDe: number, errores: Errores): DatosHijo {
+const NO_ENTIENDO = "No entiendo este importe. Escríbelo así: 1.234,56.";
+
+function leerMaternidad(
+  h: HijoEscrito,
+  { ejercicio, maternidad: v }: ReglasHijos,
+  errores: Errores,
+): DatosMaternidad | null {
+  const m = h.maternidad;
+  if (!m.aplica || !edadDeMaternidad(h.nacimiento, ejercicio, v.menorDe)) return null;
+  const error = (campo: keyof MaternidadEscrita, mensaje: string) => {
+    errores[idMaternidad(h.clave, campo)] = mensaje;
+  };
+  const nacimiento = Number(h.nacimiento);
+  const mesNacimiento = Number(m.mesNacimiento);
+  const altaPosterior = m.altaPosterior === "" ? null : Number(m.altaPosterior);
+  if (mesNacimiento === 0) {
+    error("mesNacimiento", "Elige el mes en que nació.");
+  } else if (altaPosterior !== null && nacimiento === ejercicio && altaPosterior < mesNacimiento) {
+    error("altaPosterior", "No puede ser antes de que naciera.");
+  }
+
+  const anticipado = m.anticipado.trim() === "" ? "0" : leerImporteEscrito(m.anticipado);
+  const maximo = 12 * Number(v.porMes) + Number(v.altaPosterior);
+  if (anticipado === null) error("anticipado", NO_ENTIENDO);
+  else if (Number(anticipado) > maximo) {
+    error("anticipado", `No puede pasar de ${maximo} € por hijo. Escribe solo lo de este hijo.`);
+  }
+
+  let guarderia: DatosMaternidad["guarderia"] = null;
+  const escritoMeses = m.mesesGuarderia.trim();
+  if (escritoMeses !== "" || m.gastoGuarderia.trim() !== "") {
+    const meses = Number(escritoMeses);
+    const gasto = leerImporteEscrito(m.gastoGuarderia);
+    if (!/^\d{1,2}$/.test(escritoMeses)) {
+      error("mesesGuarderia", "Escribe cuántos meses enteros, de 0 a 12.");
+    } else if (mesNacimiento > 0) {
+      const caben = mesesDeMaternidad(nacimiento, { mesNacimiento, altaPosterior }, ejercicio, v).guarderia;
+      if (meses > caben) {
+        error("mesesGuarderia", `Como mucho pueden contar ${caben}: solo valen los meses con derecho.`);
+      }
+    }
+    if (gasto === null) {
+      error("gastoGuarderia", m.gastoGuarderia.trim() === "" ? "Falta este importe." : NO_ENTIENDO);
+    } else {
+      guarderia = { meses, gasto };
+    }
+  }
+  return { mesNacimiento, altaPosterior, anticipado: anticipado ?? "0", guarderia };
+}
+
+/** Lo que hace falta de los valores del año para leer a los hijos. */
+export type ReglasHijos = Pick<ValoresEstado, "ejercicio" | "requisitosHijos" | "maternidad">;
+
+function leerHijo(h: HijoEscrito, reglas: ReglasHijos, errores: Errores): DatosHijo {
+  const { ejercicio, requisitosHijos: { menorDe } } = reglas;
   const escrito = h.nacimiento.trim();
   const edad = ejercicio - Number(escrito);
   if (escrito === "") {
@@ -150,7 +238,8 @@ function leerHijo(h: HijoEscrito, ejercicio: number, menorDe: number, errores: E
     errores[idHijo(h.clave)] =
       `Con ${menorDe} años o más ya no da derecho, salvo por discapacidad, que aún no calculamos. Quítalo.`;
   }
-  return { nacimiento: Number(escrito), reparto: h.reparto };
+  const maternidad = leerMaternidad(h, reglas, errores);
+  return { nacimiento: Number(escrito), reparto: h.reparto, ...(maternidad && { maternidad }) };
 }
 
 function leerAlquiler(a: AlquilerEscrito, errores: Errores): DatosAlquiler | null {
@@ -177,9 +266,9 @@ function leerAlquiler(a: AlquilerEscrito, errores: Errores): DatosAlquiler | nul
 /** Comprueba el formulario. Devuelve los datos listos para el motor o los errores. */
 export function leerFormulario(
   f: Omit<Formulario, "situaciones">,
-  ejercicio: number,
-  hijoMenorDe: number,
+  reglas: ReglasHijos,
 ): { comunidad: string; datos: DatosRenta; alquiler: DatosAlquiler | null } | { errores: Errores } {
+  const { ejercicio } = reglas;
   const errores: Errores = {};
   if (f.comunidad === "") errores.comunidad = "Elige tu comunidad.";
 
@@ -191,7 +280,7 @@ export function leerFormulario(
     errores.nacimiento = `Escribe un año de cuatro cifras, entre ${ejercicio - 120} y ${ejercicio - 16}.`;
   }
 
-  const hijos = f.hijos.map((h) => leerHijo(h, ejercicio, hijoMenorDe, errores));
+  const hijos = f.hijos.map((h) => leerHijo(h, reglas, errores));
   const pagadores = f.pagadores.map((p) => leerPagador(p, errores));
   const alquiler = leerAlquiler(f.alquiler, errores);
   return Object.keys(errores).length > 0

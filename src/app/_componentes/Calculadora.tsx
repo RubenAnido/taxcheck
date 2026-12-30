@@ -7,6 +7,7 @@ import {
   FORMULARIO_VACIO,
   idCampo,
   idHijo,
+  MATERNIDAD_VACIA,
   leerFormulario,
   pagadorVacio,
   type Errores,
@@ -48,8 +49,13 @@ const EJEMPLO: Formulario = {
 const EJEMPLO_CON_HIJOS: Formulario = {
   ...EJEMPLO,
   hijos: [
-    { clave: 0, nacimiento: "2017", reparto: "mitad" },
-    { clave: 1, nacimiento: "2025", reparto: "mitad" },
+    { clave: 0, nacimiento: "2017", reparto: "mitad", maternidad: MATERNIDAD_VACIA },
+    {
+      clave: 1,
+      nacimiento: "2025",
+      reparto: "mitad",
+      maternidad: { ...MATERNIDAD_VACIA, aplica: true, mesNacimiento: "5" },
+    },
   ],
 };
 
@@ -123,7 +129,12 @@ export function Calculadora() {
 
   const anadirHijo = () => {
     const clave = Math.max(-1, ...formulario.hijos.map((h) => h.clave)) + 1;
-    const nuevo: HijoEscrito = { clave, nacimiento: "", reparto: "mitad" };
+    const nuevo: HijoEscrito = {
+      clave,
+      nacimiento: "",
+      reparto: "mitad",
+      maternidad: MATERNIDAD_VACIA,
+    };
     flushSync(() => cambiar({ ...formulario, hijos: [...formulario.hijos, nuevo] }));
     document.getElementById(idHijo(clave))?.focus();
   };
@@ -146,11 +157,7 @@ export function Calculadora() {
 
   const calcular = (evento: FormEvent) => {
     evento.preventDefault();
-    const leido = leerFormulario(
-      formulario,
-      estado2026.ejercicio,
-      estado2026.requisitosHijos.menorDe,
-    );
+    const leido = leerFormulario(formulario, estado2026);
     if ("errores" in leido) {
       flushSync(() => {
         setErrores(leido.errores);
@@ -207,6 +214,8 @@ export function Calculadora() {
 
         <Hijos
           hijos={formulario.hijos}
+          ejercicio={estado2026.ejercicio}
+          maternidadHasta={estado2026.maternidad.menorDe}
           requisitos={estado2026.requisitosHijos}
           errores={errores}
           ref={botonHijo}

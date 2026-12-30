@@ -1,11 +1,15 @@
 import type { Ref } from "react";
-import { idHijo, type Errores, type HijoEscrito } from "@/entrada/renta";
+import { edadDeMaternidad, idHijo, type Errores, type HijoEscrito } from "@/entrada/renta";
 import { euros } from "@/motor/explicacion";
 import type { ValoresEstado } from "@/valores/tipos";
 import { Campo } from "./Campo";
+import { Maternidad } from "./Maternidad";
 
 interface Props {
   hijos: HijoEscrito[];
+  ejercicio: number;
+  /** Edad a la que se acaba la deducción por maternidad. */
+  maternidadHasta: number;
   requisitos: ValoresEstado["requisitosHijos"];
   errores: Errores;
   /** Botón de añadir, para devolverle el foco. */
@@ -18,6 +22,8 @@ interface Props {
 
 export function Hijos({
   hijos,
+  ejercicio,
+  maternidadHasta,
   requisitos,
   errores,
   ref,
@@ -77,6 +83,17 @@ export function Hijos({
               </label>
             ))}
           </div>
+          {edadDeMaternidad(h.nacimiento, ejercicio, maternidadHasta) && (
+            <Maternidad
+              clave={h.clave}
+              ejercicio={ejercicio}
+              maternidad={h.maternidad}
+              errores={errores}
+              alCambiar={(cambios, campo) =>
+                alCambiar(h.clave, { maternidad: { ...h.maternidad, ...cambios } }, campo)
+              }
+            />
+          )}
           <button
             type="button"
             onClick={() => alQuitar(h.clave)}

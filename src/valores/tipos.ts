@@ -88,6 +88,19 @@ export interface ValoresEstado {
     otrasRentas: Decimal;
     fuente: Fuente;
   };
+  /** Deducción por maternidad y guardería (LIRPF, art. 81). */
+  maternidad: {
+    porMes: Decimal;
+    /** Extra, una vez, si el derecho nace de un alta posterior al parto. */
+    altaPosterior: Decimal;
+    /** Máximo por guardería de un año entero. */
+    guarderiaAnual: Decimal;
+    /** Se acaba al cumplir esta edad. */
+    menorDe: number;
+    /** Año del tercer cumpleaños: último mes de guardería que cuenta. */
+    ultimoMesGuarderia: number;
+    fuentes: Fuente[];
+  };
   /** Hasta qué ingresos del trabajo no hay que declarar (LIRPF, art. 96). */
   obligacionDeclarar: {
     limiteGeneral: Decimal;
@@ -111,6 +124,11 @@ export interface ValoresComunidad {
   escalaGeneral: Escala;
   minimoContribuyente: MinimoContribuyente;
   minimoHijos: MinimoHijos;
+  /**
+   * Cataluña: a quien solo declara por tener varios pagadores le descuenta lo
+   * que su cuota pase de la del Estado.
+   */
+  deduccionVariosPagadores?: { fuente: Fuente };
 }
 
 /** Tipos de cotización: "23.6" es el 23,6 %. */

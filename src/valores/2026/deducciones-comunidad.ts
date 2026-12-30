@@ -98,7 +98,6 @@ export const deduccionesSinCalcular2026: Record<string, DeduccionesSinCalcular> 
   },
   cataluna: {
     ejemplos: [
-      "tener que declarar por haber tenido varios pagadores",
       "nacimiento o adopción",
       "viudedad",
       "alquiler de la vivienda habitual",

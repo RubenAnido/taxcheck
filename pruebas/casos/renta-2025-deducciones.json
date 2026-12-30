@@ -1,0 +1,488 @@
+{
+  "origen": "Renta WEB Open, ejercicio 2025, versión 1.21",
+  "comparado": "2026-12-30",
+  "nota": "Personas inventadas. Los números de «simulador» son las casillas del modelo 100.",
+  "casos": [
+    {
+      "id": "maternidad-entera",
+      "comunidad": "madrid",
+      "datos": {
+        "nacimiento": 1990,
+        "hijos": [
+          {
+            "nacimiento": 2024,
+            "reparto": "mitad",
+            "maternidad": {
+              "mesNacimiento": 3,
+              "altaPosterior": null,
+              "anticipado": "0.00",
+              "guarderia": null
+            }
+          }
+        ],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "30000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "1944.00",
+            "retencion": "6000.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0595": "4115.50",
+        "0611": "1200.00",
+        "0610": "-1884.50"
+      }
+    },
+    {
+      "id": "maternidad-cumple3",
+      "comunidad": "madrid",
+      "datos": {
+        "nacimiento": 1990,
+        "hijos": [
+          {
+            "nacimiento": 2022,
+            "reparto": "mitad",
+            "maternidad": {
+              "mesNacimiento": 3,
+              "altaPosterior": null,
+              "anticipado": "0.00",
+              "guarderia": {
+                "meses": 7,
+                "gasto": "2100.00"
+              }
+            }
+          }
+        ],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "30000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "1944.00",
+            "retencion": "6000.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0595": "4376.22",
+        "0611": "200.00",
+        "0613": "583.33",
+        "0610": "-1623.78"
+      }
+    },
+    {
+      "id": "maternidad-nace",
+      "comunidad": "madrid",
+      "datos": {
+        "nacimiento": 1990,
+        "hijos": [
+          {
+            "nacimiento": 2025,
+            "reparto": "mitad",
+            "maternidad": {
+              "mesNacimiento": 9,
+              "altaPosterior": null,
+              "anticipado": "200.00",
+              "guarderia": null
+            }
+          }
+        ],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "30000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "1944.00",
+            "retencion": "6000.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0595": "4115.50",
+        "0611": "400.00",
+        "0610": "-1884.50"
+      }
+    },
+    {
+      "id": "maternidad-alta",
+      "comunidad": "madrid",
+      "datos": {
+        "nacimiento": 1990,
+        "hijos": [
+          {
+            "nacimiento": 2024,
+            "reparto": "mitad",
+            "maternidad": {
+              "mesNacimiento": 3,
+              "altaPosterior": 5,
+              "anticipado": "0.00",
+              "guarderia": {
+                "meses": 4,
+                "gasto": "150.00"
+              }
+            }
+          }
+        ],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "30000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "1944.00",
+            "retencion": "6000.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0595": "4115.50",
+        "0611": "950.00",
+        "0613": "150.00",
+        "0610": "-1884.50"
+      }
+    },
+    {
+      "id": "maternidad-nov10",
+      "comunidad": "madrid",
+      "datos": {
+        "nacimiento": 1990,
+        "hijos": [
+          {
+            "nacimiento": 2022,
+            "reparto": "mitad",
+            "maternidad": {
+              "mesNacimiento": 11,
+              "altaPosterior": null,
+              "anticipado": "0.00",
+              "guarderia": {
+                "meses": 8,
+                "gasto": "5000.00"
+              }
+            }
+          }
+        ],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "30000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "1944.00",
+            "retencion": "6000.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0595": "4376.22",
+        "0611": "1000.00",
+        "0613": "666.67",
+        "0610": "-1623.78"
+      },
+      "nota": "En el simulador se marcaron diez meses de guardería y solo contó ocho, hasta agosto."
+    },
+    {
+      "id": "maternidad-enero",
+      "comunidad": "madrid",
+      "datos": {
+        "nacimiento": 1990,
+        "hijos": [
+          {
+            "nacimiento": 2022,
+            "reparto": "mitad",
+            "maternidad": {
+              "mesNacimiento": 1,
+              "altaPosterior": null,
+              "anticipado": "0.00",
+              "guarderia": {
+                "meses": 8,
+                "gasto": "2000.00"
+              }
+            }
+          }
+        ],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "30000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "1944.00",
+            "retencion": "6000.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0595": "4376.22",
+        "0613": "666.67",
+        "0610": "-1623.78"
+      }
+    },
+    {
+      "id": "maternidad-bajo",
+      "comunidad": "madrid",
+      "datos": {
+        "nacimiento": 1990,
+        "hijos": [
+          {
+            "nacimiento": 2024,
+            "reparto": "mitad",
+            "maternidad": {
+              "mesNacimiento": 3,
+              "altaPosterior": null,
+              "anticipado": "0.00",
+              "guarderia": {
+                "meses": 11,
+                "gasto": "1500.00"
+              }
+            }
+          }
+        ],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "16500.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "1069.20",
+            "retencion": "3300.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0595": "0.00",
+        "0611": "1200.00",
+        "0613": "916.67",
+        "0610": "-3300.00"
+      }
+    },
+    {
+      "id": "cataluna-varios-pagadores-16500",
+      "comunidad": "cataluna",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "13500.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "869.20",
+            "retencion": "100.00"
+          },
+          {
+            "tipo": "empresa",
+            "dinerario": "3000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "200.00",
+            "retencion": "0.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "151.21",
+        "0546": "151.21",
+        "0564": "0.00",
+        "0571": "151.21",
+        "0414": "302.42",
+        "0595": "0.00"
+      }
+    },
+    {
+      "id": "cataluna-varios-pagadores-17000",
+      "comunidad": "cataluna",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "14000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "907.20",
+            "retencion": "200.00"
+          },
+          {
+            "tipo": "paro",
+            "dinerario": "3000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "92.80",
+            "retencion": "0.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "299.92",
+        "0546": "299.92",
+        "0564": "0.00",
+        "0571": "299.92",
+        "0414": "340.00",
+        "0595": "259.84"
+      }
+    },
+    {
+      "id": "cataluna-varios-pagadores-18000",
+      "comunidad": "cataluna",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "15000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "966.40",
+            "retencion": "300.00"
+          },
+          {
+            "tipo": "empresa",
+            "dinerario": "3000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "200.00",
+            "retencion": "0.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "517.69",
+        "0546": "517.69",
+        "0564": "0.00",
+        "0571": "517.69",
+        "0414": "55.20",
+        "0595": "980.18"
+      }
+    },
+    {
+      "id": "cataluna-varios-pagadores-18200",
+      "comunidad": "cataluna",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "15000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "972.00",
+            "retencion": "900.00"
+          },
+          {
+            "tipo": "paro",
+            "dinerario": "3200.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "178.00",
+            "retencion": "0.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "574.23",
+        "0546": "574.23",
+        "0564": "0.00",
+        "0571": "574.23",
+        "0414": "340.00",
+        "0595": "808.46"
+      }
+    },
+    {
+      "id": "cataluna-varios-pagadores-20000",
+      "comunidad": "cataluna",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "17000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "1000.00",
+            "retencion": "1000.00"
+          },
+          {
+            "tipo": "empresa",
+            "dinerario": "3000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "200.00",
+            "retencion": "0.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "1047.88",
+        "0546": "1062.73",
+        "0564": "14.85",
+        "0571": "1047.88",
+        "0414": "0.00",
+        "0595": "2095.76"
+      }
+    },
+    {
+      "id": "cataluna-varios-pagadores-21999.5",
+      "comunidad": "cataluna",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "15000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "972.00",
+            "retencion": "1500.00"
+          },
+          {
+            "tipo": "paro",
+            "dinerario": "6999.50",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "328.00",
+            "retencion": "0.00"
+          }
+        ]
+      },
+      "simulador": {
+        "0545": "1405.44",
+        "0546": "1435.19",
+        "0564": "29.75",
+        "0571": "1405.44",
+        "0414": "340.00",
+        "0595": "2470.88"
+      }
+    }
+  ]
+}

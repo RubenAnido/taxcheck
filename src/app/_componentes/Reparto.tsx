@@ -133,6 +133,12 @@ export function Reparto({ r, reparto }: { r: ResultadoRenta; reparto: DatosRepar
             " La deducción ligada al salario mínimo se resta después, de la suma de las dos."}
         </p>
       )}
+      {r.maternidad && Number(r.maternidad.ahorro) > 0 && (
+        <p className="mt-3">
+          Los {euros(r.maternidad.ahorro)} de maternidad no están en la tabla: es una ayuda que recibes
+          aparte de lo que ganas.
+        </p>
+      )}
       <p className="mt-3">
         Lo que te retuvieron no va a uno u otro: es un único adelanto a Hacienda. El reparto se conoce
         al hacer la declaración.

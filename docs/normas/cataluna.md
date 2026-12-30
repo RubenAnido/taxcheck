@@ -45,7 +45,7 @@ Mínimo del contribuyente: 5.550 (art. 611-2), igual que el estatal. Los demás,
 
 ## Lo que afecta a la calculadora
 
-- **612-10** se aplica con los datos que ya pedimos (varios pagadores). Hay que incluirla al añadir Cataluña y contrastarla con el simulador.
+- **612-10** está incluida. Se aplica con ingresos del trabajo de más de 15.876 € y hasta 22.000 €, y más de 1.500 € del segundo pagador y siguientes. Por encima de 22.000 € se declara siempre, así que la obligación ya no nace de tener varios pagadores ([manual de Hacienda](https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-cataluna/presentar-declaracion-irpf-razon-tener-pagador.html)). El simulador no la aplica sola.
 
 ## Dudas
 

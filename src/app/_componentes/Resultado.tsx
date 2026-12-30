@@ -12,9 +12,9 @@ const GRUPOS: { titulo: string; pasos: string[] }[] = [
   },
   {
     titulo: "Cuánto impuesto te corresponde",
-    pasos: ["cuota-estado", "cuota-comunidad", "deduccion-salario-minimo"],
+    pasos: ["cuota-estado", "cuota-comunidad", "deduccion-comunidad", "deduccion-salario-minimo"],
   },
-  { titulo: "Lo que falta o sobra", pasos: ["resultado"] },
+  { titulo: "Lo que falta o sobra", pasos: ["maternidad", "resultado"] },
 ];
 
 const fecha = (iso: string) => {
@@ -74,7 +74,7 @@ function Retenciones({ r }: { r: ResultadoRenta }) {
   );
 }
 
-function AhorroPorHijos({ a }: { a: AhorroHijos }) {
+function AhorroPorHijos({ a, faltaMaternidad }: { a: AhorroHijos; faltaMaternidad: boolean }) {
   const celda = "py-2 pl-3 text-right tabular-nums";
   return (
     <section aria-labelledby="hijos" className="mt-10">
@@ -139,7 +139,11 @@ function AhorroPorHijos({ a }: { a: AhorroHijos }) {
           <strong>Puede salirte mejor.</strong> Aún no calculamos:
         </p>
         <ul className="mt-2 list-disc space-y-1 pl-5">
-          <li>la deducción por maternidad, con hijos menores de 3 años;</li>
+          {faltaMaternidad && (
+            <li>
+              la deducción por maternidad: si la madre eres tú, rellénala arriba, en los datos del hijo;
+            </li>
+          )}
           <li>la de familia numerosa, o la de quien cría solo a dos hijos;</li>
           <li>las deducciones por hijos de tu comunidad;</li>
           <li>la declaración conjunta, que puede convenir si crías a tus hijos sin pareja.</li>
@@ -250,6 +254,16 @@ export function Resultado({ r, reparto, ref, children }: Props) {
         <p className="mt-3">
           Ya pagaste por adelantado <strong className="tabular-nums">{euros(r.pagosACuenta)}</strong> y
           te correspondía pagar <strong className="tabular-nums">{euros(r.impuesto)}</strong>.
+          {r.maternidad && Number(r.maternidad.ahorro) !== 0 && (
+            <>
+              {" "}
+              {Number(r.maternidad.ahorro) > 0
+                ? "Además, el resultado cuenta a tu favor "
+                : "Además, tienes que devolver "}
+              <strong className="tabular-nums">{euros(r.maternidad.ahorro.replace("-", ""))}</strong> por
+              maternidad.
+            </>
+          )}
         </p>
         <p className="mt-3 text-sm text-stone-700">
           Resultado orientativo: renta de {r.ejercicio}, {r.comunidad}, declaración individual. No es
@@ -275,7 +289,7 @@ export function Resultado({ r, reparto, ref, children }: Props) {
 
       {children}
       {r.retenciones.length > 1 && <Retenciones r={r} />}
-      {r.ahorroHijos && <AhorroPorHijos a={r.ahorroHijos} />}
+      {r.ahorroHijos && <AhorroPorHijos a={r.ahorroHijos} faltaMaternidad={r.puedeFaltarMaternidad} />}
       <Obligacion r={r} />
 
       <h2 className="mt-10 text-2xl font-bold">De dónde sale</h2>

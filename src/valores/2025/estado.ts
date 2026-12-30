@@ -65,6 +65,22 @@ export const estado2025: ValoresEstado = {
       estado: "definitivo",
     },
   },
+  maternidad: {
+    porMes: "100",
+    altaPosterior: "150",
+    guarderiaAnual: "1000",
+    menorDe: 3,
+    ultimoMesGuarderia: 8,
+    fuentes: [
+      fuente("art. 81"),
+      {
+        norma: "Real Decreto 439/2007, reglamento del IRPF, art. 60",
+        enlace: "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6820",
+        comprobado: "2026-12-30",
+        estado: "definitivo",
+      },
+    ],
+  },
   // El reglamento aún dice 15.000 € para varios pagadores: manda la ley.
   obligacionDeclarar: {
     limiteGeneral: "22000",

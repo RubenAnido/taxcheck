@@ -11,6 +11,7 @@ export const cataluna2025: ValoresComunidad = {
   id: "cataluna",
   nombre: "Cataluña",
   enFrase: "Cataluña",
+  deduccionVariosPagadores: { fuente: fuente("art. 612-10") },
   escalaGeneral: {
     tramos: [
       { hasta: "12500", cuotaPrevia: "0", tipo: "9.5" },

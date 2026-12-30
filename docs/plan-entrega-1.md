@@ -71,7 +71,13 @@ Los pasos 1 a 10 no publican nada.
 - **Baleares.** Desde los 65 años sube un 10 % todo el mínimo del contribuyente, también la parte general.
 - **Escalas de 2026.** Solo cambian las de Extremadura y la Comunitat Valenciana. No hay simulador de 2026 para contrastarlas: se han comparado con el BOE.
 - **Deducciones de cada comunidad.** Se avisa de las más comunes, con su norma, y no se suman. El simulador sí resta solo dos por edad: la de Canarias (65 años) y la de Castilla-La Mancha (75).
-- **Cataluña.** Quien declara por tener varios pagadores puede tener una deducción propia (art. 612-10). Es la única que podría calcularse con lo que ya se pregunta.
+- **Cataluña.** Sí se calcula su deducción para quien solo declara por tener varios pagadores (art. 612-10). Seis casos coinciden con el simulador.
+
+### Maternidad
+
+- **Decidido el 30-12-2026:** se incluye en esta entrega, con la guardería y lo cobrado por adelantado.
+- **Contraste.** Siete casos de 2025: año entero, nacimiento, tercer cumpleaños en enero, marzo y noviembre, alta posterior al parto e impuesto cero. No se ha podido ver en el simulador el resultado final cuando se cobró por adelantado: ahí se sigue la ley (art. 81.4).
+- **Sin calcular.** Adopción y acogimiento, muerte de la madre o cambio de custodia a mitad de año, y los meses con el complemento de ayuda para la infancia. El formulario avisa de los dos últimos casos.
 
 ### Privacidad
 
