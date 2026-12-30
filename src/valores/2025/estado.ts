@@ -1,0 +1,55 @@
+import type { Fuente, ValoresEstado } from "../tipos";
+
+const LIRPF = "https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764";
+
+const fuente = (articulo: string): Fuente => ({
+  norma: `Ley 35/2006, del IRPF, ${articulo}`,
+  enlace: LIRPF,
+  comprobado: "2026-12-30",
+  estado: "definitivo",
+});
+
+export const estado2025: ValoresEstado = {
+  ejercicio: 2025,
+  escalaGeneral: {
+    tramos: [
+      { hasta: "12450", cuotaPrevia: "0", tipo: "9.5" },
+      { hasta: "20200", cuotaPrevia: "1182.75", tipo: "12" },
+      { hasta: "35200", cuotaPrevia: "2112.75", tipo: "15" },
+      { hasta: "60000", cuotaPrevia: "4362.75", tipo: "18.5" },
+      { hasta: "300000", cuotaPrevia: "8950.75", tipo: "22.5" },
+      { hasta: null, cuotaPrevia: "62950.75", tipo: "24.5" },
+    ],
+    fuente: fuente("art. 63"),
+  },
+  minimoContribuyente: {
+    general: "5550",
+    masDe65: "1150",
+    masDe75: "1400",
+    fuente: fuente("art. 57"),
+  },
+  otrosGastosTrabajo: { importe: "2000", fuente: fuente("art. 19.2.f") },
+  reduccionTrabajo: {
+    maxima: "7302",
+    hastaMaxima: "14852",
+    coeficiente1: "1.75",
+    hastaIntermedia: "17673.52",
+    intermedia: "2364.34",
+    coeficiente2: "1.14",
+    limite: "19747.5",
+    fuente: fuente("art. 20"),
+  },
+  deduccionSalarioMinimo: {
+    maxima: "340",
+    hastaMaxima: "16576",
+    coeficiente: "0.2",
+    limite: "18276",
+    fuente: {
+      norma:
+        "Ley 35/2006, del IRPF, disp. adic. 61.ª, según la Ley 5/2025, disp. final 3.ª",
+      enlace: "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-15424",
+      comprobado: "2026-12-30",
+      estado: "definitivo",
+    },
+  },
+};

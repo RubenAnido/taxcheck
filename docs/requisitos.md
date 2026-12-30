@@ -221,6 +221,7 @@ Junto a cada importe, una ayuda dice dónde encontrarlo en el certificado de ret
 ### Redondeos (propuesta)
 
 - Los cálculos se hacen con decimales exactos, no con los decimales binarios habituales de los ordenadores.
+- La escala parte de la cuota acumulada que publica la norma en cada tramo y se redondea al céntimo una vez, al final. Comprobado con Renta WEB Open.
 - El tipo de retención se **trunca** a dos decimales y los importes se redondean al céntimo, como manda el algoritmo oficial.
 - Cada cuota de la Seguridad Social se redondea al céntimo por separado. Falta confirmar este punto con una fuente oficial.
 - Los totales suman los importes ya redondeados, para que lo que se ve siempre cuadre.

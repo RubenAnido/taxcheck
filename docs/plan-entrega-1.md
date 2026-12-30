@@ -1,6 +1,6 @@
 # Plan de la entrega 1: renta de 2026 explicada
 
-**Estado:** aprobado el 30-12-2026. Paso 1 terminado. Desarrolla el apartado 5 de [requisitos.md](requisitos.md).
+**Estado:** aprobado el 30-12-2026. Pasos 1 y 2 terminados. Desarrolla el apartado 5 de [requisitos.md](requisitos.md).
 
 ## Resultado
 
@@ -55,6 +55,12 @@ Los pasos 1 a 10 no publican nada.
 - **Privacidad:** una prueba comprueba que calcular no envía nada por la red.
 - **Lo nuevo de 2026** no existe en el simulador de 2025. La deducción por alquiler y los importes de 2026 se comprueban a mano contra la norma y se repiten cuando salga el simulador.
 
+### Lo aprendido al comparar con el simulador
+
+- **Redondeo de la escala.** El cálculo oficial parte de la cuota acumulada que publica la norma en cada tramo, ya redondeada. Sumar los tramos sin redondear puede fallar por un céntimo.
+- **Edad.** El aumento del mínimo se aplica a quien cumple 65 o 75 años en el ejercicio, aunque la ley diga «superior a».
+- **Deducción ligada al salario mínimo.** Renta WEB Open no la aplica sola: hay que rellenar una ventana aparte. La web debe avisar de ello a quien le corresponda.
+
 ## Riesgos
 
 | Riesgo | Qué haremos |
@@ -69,7 +75,7 @@ Los pasos 1 a 10 no publican nada.
 | Cuándo | Qué |
 |---|---|
 | Antes del primer commit | Nada: Git ya usa una dirección `noreply` de GitHub |
-| Pasos 2 y 9 | Pasar los casos por Renta WEB Open, o permitir que se haga desde un navegador en tu equipo |
+| Paso 9 | Nada: los casos se pasan por Renta WEB Open con un navegador automático, siempre con datos inventados |
 | Antes de crear el repositorio | Dar el visto bueno |
 | Paso 11 | Aprobar la publicación y cambiar el DNS en Hostinger |
 

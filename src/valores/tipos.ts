@@ -1,0 +1,76 @@
+/** De dónde sale un valor legal. Ningún valor puede publicarse sin esto. */
+export interface Fuente {
+  /** Norma y artículo, tal como se mostrará al usuario. */
+  norma: string;
+  enlace: string;
+  /** Fecha en que se comprobó contra la fuente, en formato AAAA-MM-DD. */
+  comprobado: string;
+  estado: "definitivo" | "provisional";
+}
+
+/** Los importes y porcentajes van como texto para no perder decimales. */
+export type Decimal = string;
+
+export interface Tramo {
+  /** Hasta qué base llega el tramo. `null` en el último. */
+  hasta: Decimal | null;
+  /**
+   * Cuota de los tramos anteriores, tal como la publica la norma: ya viene
+   * redondeada al céntimo y el cálculo oficial parte de ella.
+   */
+  cuotaPrevia: Decimal;
+  /** Porcentaje: "9.5" es el 9,5 %. */
+  tipo: Decimal;
+}
+
+export interface Escala {
+  tramos: Tramo[];
+  fuente: Fuente;
+}
+
+export interface MinimoContribuyente {
+  general: Decimal;
+  /** Aumento desde el año en que se cumplen 65. */
+  masDe65: Decimal;
+  /** Aumento adicional desde el año en que se cumplen 75. */
+  masDe75: Decimal;
+  fuente: Fuente;
+}
+
+export interface ValoresEstado {
+  ejercicio: number;
+  escalaGeneral: Escala;
+  minimoContribuyente: MinimoContribuyente;
+  otrosGastosTrabajo: { importe: Decimal; fuente: Fuente };
+  /** Reducción por rendimientos del trabajo (LIRPF, art. 20). */
+  reduccionTrabajo: {
+    maxima: Decimal;
+    /** Hasta este rendimiento se aplica la máxima. */
+    hastaMaxima: Decimal;
+    coeficiente1: Decimal;
+    /** Fin del primer descenso. */
+    hastaIntermedia: Decimal;
+    intermedia: Decimal;
+    coeficiente2: Decimal;
+    /** Desde este rendimiento ya no hay reducción. */
+    limite: Decimal;
+    fuente: Fuente;
+  };
+  /** Deducción ligada al salario mínimo (LIRPF, disp. adic. 61.ª). */
+  deduccionSalarioMinimo: {
+    maxima: Decimal;
+    hastaMaxima: Decimal;
+    coeficiente: Decimal;
+    /** Desde este sueldo íntegro ya no hay deducción. */
+    limite: Decimal;
+    fuente: Fuente;
+  };
+}
+
+export interface ValoresComunidad {
+  ejercicio: number;
+  id: string;
+  nombre: string;
+  escalaGeneral: Escala;
+  minimoContribuyente: MinimoContribuyente;
+}

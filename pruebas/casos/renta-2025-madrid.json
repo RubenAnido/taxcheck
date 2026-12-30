@@ -1,0 +1,512 @@
+{
+  "origen": "Renta WEB Open, ejercicio 2025, versión 1.21",
+  "comparado": "2026-12-30",
+  "nota": "Personas inventadas. Los números de «simulador» son las casillas del modelo 100.",
+  "comunidad": "madrid",
+  "casos": [
+    {
+      "id": "salario-minimo-16576",
+      "datos": {
+        "nacimiento": 1985,
+        "pagador": {
+          "dinerario": "16576.00",
+          "especie": "0.00",
+          "ingresoACuenta": "0.00",
+          "ingresoACuentaRepercutido": "0.00",
+          "seguridadSocial": "1074.12",
+          "retencion": "0.00"
+        }
+      },
+      "simulador": {
+        "0012": "16576.00",
+        "0017": "15501.88",
+        "0023": "6164.71",
+        "0025": "7337.17",
+        "0545": "169.78",
+        "0546": "117.34",
+        "0414": "287.12",
+        "0595": "0.00"
+      }
+    },
+    {
+      "id": "sueldo-14000",
+      "datos": {
+        "nacimiento": 1985,
+        "pagador": {
+          "dinerario": "14000.00",
+          "especie": "0.00",
+          "ingresoACuenta": "0.00",
+          "ingresoACuentaRepercutido": "0.00",
+          "seguridadSocial": "907.20",
+          "retencion": "0.00"
+        }
+      },
+      "simulador": {
+        "0012": "14000.00",
+        "0017": "13092.80",
+        "0023": "7302.00",
+        "0025": "3790.80",
+        "0545": "0.00",
+        "0546": "0.00",
+        "0414": "0.00",
+        "0595": "0.00"
+      }
+    },
+    {
+      "id": "sueldo-17500",
+      "datos": {
+        "nacimiento": 1985,
+        "pagador": {
+          "dinerario": "17500.00",
+          "especie": "0.00",
+          "ingresoACuenta": "0.00",
+          "ingresoACuentaRepercutido": "0.00",
+          "seguridadSocial": "1134.00",
+          "retencion": "210.55"
+        }
+      },
+      "simulador": {
+        "0012": "17500.00",
+        "0017": "16366.00",
+        "0023": "4652.50",
+        "0025": "9713.50",
+        "0545": "395.53",
+        "0546": "319.33",
+        "0414": "155.20",
+        "0595": "559.66"
+      }
+    },
+    {
+      "id": "sueldo-19000",
+      "datos": {
+        "nacimiento": 1985,
+        "pagador": {
+          "dinerario": "19000.00",
+          "especie": "0.00",
+          "ingresoACuenta": "0.00",
+          "ingresoACuentaRepercutido": "0.00",
+          "seguridadSocial": "1231.20",
+          "retencion": "980.40"
+        }
+      },
+      "simulador": {
+        "0012": "19000.00",
+        "0017": "17768.80",
+        "0023": "2255.72",
+        "0025": "13513.08",
+        "0545": "783.07",
+        "0546": "645.61",
+        "0414": "0.00",
+        "0595": "1428.68"
+      }
+    },
+    {
+      "id": "sueldo-20500",
+      "datos": {
+        "nacimiento": 1985,
+        "pagador": {
+          "dinerario": "20500.00",
+          "especie": "0.00",
+          "ingresoACuenta": "0.00",
+          "ingresoACuentaRepercutido": "0.00",
+          "seguridadSocial": "1328.40",
+          "retencion": "1850.25"
+        }
+      },
+      "simulador": {
+        "0012": "20500.00",
+        "0017": "19171.60",
+        "0023": "656.53",
+        "0025": "16515.07",
+        "0545": "1143.31",
+        "0546": "966.82",
+        "0414": "0.00",
+        "0595": "2110.13"
+      }
+    },
+    {
+      "id": "sueldo-24000",
+      "datos": {
+        "nacimiento": 1985,
+        "pagador": {
+          "dinerario": "24000.00",
+          "especie": "0.00",
+          "ingresoACuenta": "0.00",
+          "ingresoACuentaRepercutido": "0.00",
+          "seguridadSocial": "1555.20",
+          "retencion": "3012.48"
+        }
+      },
+      "simulador": {
+        "0012": "24000.00",
+        "0017": "22444.80",
+        "0023": "0.00",
+        "0025": "20444.80",
+        "0545": "1622.22",
+        "0546": "1417.55",
+        "0414": "0.00",
+        "0595": "3039.77"
+      }
+    },
+    {
+      "id": "sueldo-36000",
+      "datos": {
+        "nacimiento": 1985,
+        "pagador": {
+          "dinerario": "36000.00",
+          "especie": "0.00",
+          "ingresoACuenta": "0.00",
+          "ingresoACuentaRepercutido": "0.00",
+          "seguridadSocial": "2332.80",
+          "retencion": "6120.00"
+        }
+      },
+      "simulador": {
+        "0012": "36000.00",
+        "0017": "33667.20",
+        "0023": "0.00",
+        "0025": "31667.20",
+        "0545": "3305.58",
+        "0546": "2854.02",
+        "0414": "0.00",
+        "0595": "6159.60"
+      }
+    },
+    {
+      "id": "sueldo-75000",
+      "datos": {
+        "nacimiento": 1985,
+        "pagador": {
+          "dinerario": "75000.00",
+          "especie": "0.00",
+          "ingresoACuenta": "0.00",
+          "ingresoACuentaRepercutido": "0.00",
+          "seguridadSocial": "3841.71",
+          "retencion": "21450.75"
+        }
+      },
+      "simulador": {
+        "0012": "75000.00",
+        "0017": "71158.29",
+        "0023": "0.00",
+        "0025": "69158.29",
+        "0545": "10484.12",
+        "0546": "9571.55",
+        "0414": "0.00",
+        "0595": "20055.67"
+      }
+    },
+    {
+      "id": "sueldo-340000",
+      "datos": {
+        "nacimiento": 1985,
+        "pagador": {
+          "dinerario": "340000.00",
+          "especie": "0.00",
+          "ingresoACuenta": "0.00",
+          "ingresoACuentaRepercutido": "0.00",
+          "seguridadSocial": "4215.33",
+          "retencion": "140500.00"
+        }
+      },
+      "simulador": {
+        "0012": "340000.00",
+        "0017": "335784.67",
+        "0023": "0.00",
+        "0025": "333784.67",
+        "0545": "70700.74",
+        "0546": "63819.96",
+        "0414": "0.00",
+        "0595": "134520.70"
+      }
+    },
+    {
+      "id": "especie-30000",
+      "datos": {
+        "nacimiento": 1985,
+        "pagador": {
+          "dinerario": "30000.00",
+          "especie": "1200.00",
+          "ingresoACuenta": "216.00",
+          "ingresoACuentaRepercutido": "0.00",
+          "seguridadSocial": "2021.76",
+          "retencion": "4500.00"
+        }
+      },
+      "simulador": {
+        "0012": "31416.00",
+        "0017": "29394.24",
+        "0023": "0.00",
+        "0025": "27394.24",
+        "0545": "2664.64",
+        "0546": "2307.08",
+        "0414": "0.00",
+        "0595": "4971.72"
+      }
+    },
+    {
+      "id": "especie-repercutida",
+      "datos": {
+        "nacimiento": 1985,
+        "pagador": {
+          "dinerario": "30000.00",
+          "especie": "1200.00",
+          "ingresoACuenta": "216.00",
+          "ingresoACuentaRepercutido": "216.00",
+          "seguridadSocial": "2021.76",
+          "retencion": "4500.00"
+        }
+      },
+      "simulador": {
+        "0012": "31200.00",
+        "0017": "29178.24",
+        "0023": "0.00",
+        "0025": "27178.24",
+        "0545": "2632.24",
+        "0546": "2279.43",
+        "0414": "0.00",
+        "0595": "4911.67"
+      }
+    },
+    {
+      "id": "base-20200",
+      "datos": {
+        "nacimiento": 1985,
+        "pagador": {
+          "dinerario": "23738.00",
+          "especie": "0.00",
+          "ingresoACuenta": "0.00",
+          "ingresoACuentaRepercutido": "0.00",
+          "seguridadSocial": "1538.00",
+          "retencion": "2900.00"
+        }
+      },
+      "simulador": {
+        "0012": "23738.00",
+        "0017": "22200.00",
+        "0023": "0.00",
+        "0025": "20200.00",
+        "0545": "1585.50",
+        "0546": "1386.22",
+        "0414": "0.00",
+        "0595": "2971.72"
+      }
+    },
+    {
+      "id": "limite-deduccion-18275-99",
+      "datos": {
+        "nacimiento": 1985,
+        "pagador": {
+          "dinerario": "18275.99",
+          "especie": "0.00",
+          "ingresoACuenta": "0.00",
+          "ingresoACuentaRepercutido": "0.00",
+          "seguridadSocial": "1184.28",
+          "retencion": "600.00"
+        }
+      },
+      "simulador": {
+        "0012": "18275.99",
+        "0017": "17091.71",
+        "0023": "3382.51",
+        "0025": "11709.20",
+        "0545": "585.12",
+        "0546": "488.96",
+        "0414": "0.00",
+        "0595": "1074.08"
+      }
+    },
+    {
+      "id": "limite-deduccion-18276",
+      "datos": {
+        "nacimiento": 1985,
+        "pagador": {
+          "dinerario": "18276.00",
+          "especie": "0.00",
+          "ingresoACuenta": "0.00",
+          "ingresoACuentaRepercutido": "0.00",
+          "seguridadSocial": "1184.28",
+          "retencion": "600.00"
+        }
+      },
+      "simulador": {
+        "0012": "18276.00",
+        "0017": "17091.72",
+        "0023": "3382.49",
+        "0025": "11709.23",
+        "0545": "585.13",
+        "0546": "488.96",
+        "0414": "0.00",
+        "0595": "1074.09"
+      }
+    },
+    {
+      "id": "limite-reduccion-19747-49",
+      "datos": {
+        "nacimiento": 1985,
+        "pagador": {
+          "dinerario": "21117.49",
+          "especie": "0.00",
+          "ingresoACuenta": "0.00",
+          "ingresoACuentaRepercutido": "0.00",
+          "seguridadSocial": "1370.00",
+          "retencion": "1900.00"
+        }
+      },
+      "simulador": {
+        "0012": "21117.49",
+        "0017": "19747.49",
+        "0023": "0.01",
+        "0025": "17747.48",
+        "0545": "1291.20",
+        "0546": "1098.69",
+        "0414": "0.00",
+        "0595": "2389.89"
+      }
+    },
+    {
+      "id": "limite-reduccion-19747-50",
+      "datos": {
+        "nacimiento": 1985,
+        "pagador": {
+          "dinerario": "21117.50",
+          "especie": "0.00",
+          "ingresoACuenta": "0.00",
+          "ingresoACuentaRepercutido": "0.00",
+          "seguridadSocial": "1370.00",
+          "retencion": "1900.00"
+        }
+      },
+      "simulador": {
+        "0012": "21117.50",
+        "0017": "19747.50",
+        "0023": "0.00",
+        "0025": "17747.50",
+        "0545": "1291.20",
+        "0546": "1098.69",
+        "0414": "0.00",
+        "0595": "2389.89"
+      }
+    },
+    {
+      "id": "base-19004-63",
+      "datos": {
+        "nacimiento": 1985,
+        "pagador": {
+          "dinerario": "22461.00",
+          "especie": "0.00",
+          "ingresoACuenta": "0.00",
+          "ingresoACuentaRepercutido": "0.00",
+          "seguridadSocial": "1456.37",
+          "retencion": "2400.00"
+        }
+      },
+      "simulador": {
+        "0012": "22461.00",
+        "0017": "21004.63",
+        "0023": "0.00",
+        "0025": "19004.63",
+        "0545": "1442.06",
+        "0546": "1233.21",
+        "0414": "0.00",
+        "0595": "2675.27"
+      }
+    },
+    {
+      "id": "base-35425-68",
+      "datos": {
+        "nacimiento": 1985,
+        "pagador": {
+          "dinerario": "40000.00",
+          "especie": "0.00",
+          "ingresoACuenta": "0.00",
+          "ingresoACuentaRepercutido": "0.00",
+          "seguridadSocial": "2574.32",
+          "retencion": "7400.00"
+        }
+      },
+      "simulador": {
+        "0012": "40000.00",
+        "0017": "37425.68",
+        "0023": "0.00",
+        "0025": "35425.68",
+        "0545": "3877.25",
+        "0546": "3335.10",
+        "0414": "0.00",
+        "0595": "7212.35"
+      }
+    },
+    {
+      "id": "base-57320-40",
+      "datos": {
+        "nacimiento": 1985,
+        "pagador": {
+          "dinerario": "63161.40",
+          "especie": "0.00",
+          "ingresoACuenta": "0.00",
+          "ingresoACuentaRepercutido": "0.00",
+          "seguridadSocial": "3841.00",
+          "retencion": "16500.00"
+        }
+      },
+      "simulador": {
+        "0012": "63161.40",
+        "0017": "59320.40",
+        "0023": "0.00",
+        "0025": "57320.40",
+        "0545": "7927.77",
+        "0546": "7144.78",
+        "0414": "0.00",
+        "0595": "15072.55"
+      }
+    },
+    {
+      "id": "cumple-75",
+      "datos": {
+        "nacimiento": 1950,
+        "pagador": {
+          "dinerario": "24000.00",
+          "especie": "0.00",
+          "ingresoACuenta": "0.00",
+          "ingresoACuentaRepercutido": "0.00",
+          "seguridadSocial": "1555.20",
+          "retencion": "3012.48"
+        }
+      },
+      "simulador": {
+        "0012": "24000.00",
+        "0017": "22444.80",
+        "0023": "0.00",
+        "0025": "20444.80",
+        "0545": "1379.97",
+        "0546": "1184.92",
+        "0414": "0.00",
+        "0595": "2564.89"
+      }
+    },
+    {
+      "id": "cumple-65",
+      "datos": {
+        "nacimiento": 1960,
+        "pagador": {
+          "dinerario": "24000.00",
+          "especie": "0.00",
+          "ingresoACuenta": "0.00",
+          "ingresoACuentaRepercutido": "0.00",
+          "seguridadSocial": "1555.20",
+          "retencion": "3012.48"
+        }
+      },
+      "simulador": {
+        "0012": "24000.00",
+        "0017": "22444.80",
+        "0023": "0.00",
+        "0025": "20444.80",
+        "0545": "1512.97",
+        "0546": "1312.64",
+        "0414": "0.00",
+        "0595": "2825.61"
+      }
+    }
+  ]
+}
