@@ -3,7 +3,9 @@ import {
   FORMULARIO_VACIO,
   leerFormulario,
   leerImporteEscrito,
-  type Formulario,
+  idCampo,
+  pagadorVacio,
+  type PagadorEscrito,
 } from "@/entrada/renta";
 
 describe("importes escritos a mano", () => {
@@ -27,49 +29,65 @@ describe("importes escritos a mano", () => {
 });
 
 describe("formulario", () => {
-  const bueno: Formulario = {
-    ...FORMULARIO_VACIO,
-    nacimiento: "1985",
+  const empresa: PagadorEscrito = {
+    ...pagadorVacio(0),
     dinerario: "30.000",
     seguridadSocial: "1.944",
     retencion: "4.900,10",
   };
-  const errores = (cambios: Partial<Formulario>) => {
-    const leido = leerFormulario({ ...bueno, ...cambios }, 2025);
+  const leer = (nacimiento: string, ...pagadores: PagadorEscrito[]) =>
+    leerFormulario({ nacimiento, pagadores }, 2026);
+  const errores = (cambios: Partial<PagadorEscrito>) => {
+    const leido = leer("1985", { ...empresa, ...cambios });
     return "errores" in leido ? Object.keys(leido.errores) : [];
   };
 
   it("pasa los datos al motor; la especie vacía es cero", () => {
-    expect(leerFormulario(bueno, 2025)).toEqual({
+    expect(leer("1985", empresa)).toEqual({
       datos: {
         nacimiento: 1985,
-        pagador: {
-          dinerario: "30000",
-          seguridadSocial: "1944",
-          retencion: "4900.10",
-          especie: "0",
-          ingresoACuenta: "0",
-          ingresoACuentaRepercutido: "0",
-        },
+        pagadores: [
+          {
+            tipo: "empresa",
+            dinerario: "30000",
+            seguridadSocial: "1944",
+            retencion: "4900.10",
+            especie: "0",
+            ingresoACuenta: "0",
+            ingresoACuentaRepercutido: "0",
+          },
+        ],
       },
     });
   });
 
   it("señala cada campo que falta", () => {
-    const leido = leerFormulario(FORMULARIO_VACIO, 2025);
+    const leido = leerFormulario(FORMULARIO_VACIO, 2026);
     expect("errores" in leido && Object.keys(leido.errores)).toEqual([
       "nacimiento",
-      "dinerario",
-      "retencion",
-      "seguridadSocial",
+      idCampo(0, "dinerario"),
+      idCampo(0, "seguridadSocial"),
+      idCampo(0, "retencion"),
     ]);
   });
 
+  it("señala el pagador que tiene el error", () => {
+    const leido = leer("1985", empresa, { ...empresa, clave: 7, retencion: "x" });
+    expect("errores" in leido && Object.keys(leido.errores)).toEqual([idCampo(7, "retencion")]);
+  });
+
   it("detecta datos imposibles antes de llegar al motor", () => {
-    expect(errores({ nacimiento: "2020" })).toEqual(["nacimiento"]);
-    expect(errores({ dinerario: "0" })).toContain("dinerario");
-    expect(errores({ seguridadSocial: "30.000,01" })).toEqual(["seguridadSocial"]);
-    expect(errores({ retencion: "30.001" })).toEqual(["retencion"]);
-    expect(errores({ ingresoACuentaRepercutido: "1" })).toEqual(["ingresoACuentaRepercutido"]);
+    expect("errores" in leer("2020", empresa)).toBe(true);
+    expect(errores({ dinerario: "0" })).toContain(idCampo(0, "dinerario"));
+    expect(errores({ seguridadSocial: "30.000,01" })).toEqual([idCampo(0, "seguridadSocial")]);
+    expect(errores({ retencion: "30.001" })).toEqual([idCampo(0, "retencion")]);
+    expect(errores({ ingresoACuentaRepercutido: "1" })).toEqual([
+      idCampo(0, "ingresoACuentaRepercutido"),
+    ]);
+  });
+
+  it("si se cambia a paro, la especie que quedó escrita no cuenta", () => {
+    const leido = leer("1985", { ...empresa, tipo: "paro", especie: "500" });
+    expect("datos" in leido && leido.datos.pagadores[0]?.especie).toBe("0");
   });
 });

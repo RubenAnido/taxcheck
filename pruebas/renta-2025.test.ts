@@ -1,10 +1,11 @@
 import { describe, expect, it } from "vitest";
-import { calcularRenta, type DatosPagador } from "@/motor/renta";
+import { calcularRenta, type DatosPagador, type DatosRenta } from "@/motor/renta";
 import { estado2025 } from "@/valores/2025/estado";
 import { madrid2025 } from "@/valores/2025/madrid";
 import contraste from "./casos/renta-2025-madrid.json";
 
 const pagador = (cambios: Partial<DatosPagador> = {}): DatosPagador => ({
+  tipo: "empresa",
   dinerario: "30000",
   especie: "0",
   ingresoACuenta: "0",
@@ -14,11 +15,11 @@ const pagador = (cambios: Partial<DatosPagador> = {}): DatosPagador => ({
   ...cambios,
 });
 const calcular = (cambios: Partial<DatosPagador> = {}, nacimiento = 1985) =>
-  calcularRenta({ nacimiento, pagador: pagador(cambios) }, estado2025, madrid2025);
+  calcularRenta({ nacimiento, pagadores: [pagador(cambios)] }, estado2025, madrid2025);
 
 describe(`coincide al céntimo con ${contraste.origen}`, () => {
   it.each(contraste.casos)("$id", ({ datos, simulador }) => {
-    const r = calcularRenta(datos, estado2025, madrid2025);
+    const r = calcularRenta(datos as DatosRenta, estado2025, madrid2025);
     expect({
       "0012": r.ingresosIntegros,
       "0017": r.rendimientoPrevio,

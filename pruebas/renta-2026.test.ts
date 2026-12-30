@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { calcularRenta } from "@/motor/renta";
+import { calcularRenta, type DatosRenta } from "@/motor/renta";
 import { estado2026 } from "@/valores/2026/estado";
 import { madrid2026 } from "@/valores/2026/madrid";
 import contraste from "./casos/renta-2026-madrid.json";
@@ -8,14 +8,17 @@ const calcular = (dinerario: string, seguridadSocial: string) =>
   calcularRenta(
     {
       nacimiento: 1985,
-      pagador: {
-        dinerario,
-        seguridadSocial,
-        especie: "0",
-        ingresoACuenta: "0",
-        ingresoACuentaRepercutido: "0",
-        retencion: "0",
-      },
+      pagadores: [
+        {
+          tipo: "empresa",
+          dinerario,
+          seguridadSocial,
+          especie: "0",
+          ingresoACuenta: "0",
+          ingresoACuentaRepercutido: "0",
+          retencion: "0",
+        },
+      ],
     },
     estado2026,
     madrid2026,
@@ -24,7 +27,7 @@ const calcular = (dinerario: string, seguridadSocial: string) =>
 // Aún no hay simulador oficial de 2026. Estos casos se repetirán con él.
 describe(`coincide con ${contraste.origen}`, () => {
   it.each(contraste.casos)("$id", ({ datos, esperado }) => {
-    expect(calcularRenta(datos, estado2026, madrid2026)).toMatchObject(esperado);
+    expect(calcularRenta(datos as DatosRenta, estado2026, madrid2026)).toMatchObject(esperado);
   });
 });
 

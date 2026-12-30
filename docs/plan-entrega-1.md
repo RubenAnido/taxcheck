@@ -1,6 +1,6 @@
 # Plan de la entrega 1: renta de 2026 explicada
 
-**Estado:** aprobado el 30-12-2026. Pasos 1 a 4 terminados. Desarrolla el apartado 5 de [requisitos.md](requisitos.md).
+**Estado:** aprobado el 30-12-2026. Pasos 1 a 5 terminados. Desarrolla el apartado 5 de [requisitos.md](requisitos.md).
 
 ## Resultado
 
@@ -58,6 +58,8 @@ Los pasos 1 a 10 no publican nada.
 
 ### Lo aprendido al comparar con el simulador
 
+- **Paro y deducción por salario mínimo.** El paro cuenta como «otras rentas», con un máximo de 6.500 €. Ni la ley ni el manual dicen si es bruto o neto. El simulador de 2025 compara el neto: le resta sus cotizaciones y su parte de los 2.000 € de gastos. El corte medido está entre 7.428,57 € y 7.429,72 €, y la fórmula da 7.428,57 €.
+- **Límite de esa deducción.** No puede superar la cuota que corresponde al sueldo: la cuota total por el sueldo neto, calculado igual, y dividida entre la base liquidable.
 - **Redondeo de la escala.** El cálculo oficial parte de la cuota acumulada que publica la norma en cada tramo, ya redondeada. Sumar los tramos sin redondear puede fallar por un céntimo.
 - **Edad.** El aumento del mínimo se aplica a quien cumple 65 o 75 años en el ejercicio, aunque la ley diga «superior a».
 - **Deducción ligada al salario mínimo.** Renta WEB Open no la aplica sola: hay que rellenar una ventana aparte. La web debe avisar de ello a quien le corresponda.

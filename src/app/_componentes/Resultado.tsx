@@ -1,6 +1,7 @@
 import type { Ref } from "react";
 import { euros, type Paso } from "@/motor/explicacion";
 import type { ResultadoRenta } from "@/motor/renta";
+import type { Fuente } from "@/valores/tipos";
 
 const GRUPOS: { titulo: string; pasos: string[] }[] = [
   {
@@ -14,7 +15,102 @@ const GRUPOS: { titulo: string; pasos: string[] }[] = [
   { titulo: "Lo que falta o sobra", pasos: ["resultado"] },
 ];
 
+const porcentaje = (p: string) => `${p.replace(".", ",")} %`;
 const fecha = (iso: string) => iso.split("-").reverse().join("-");
+
+function Norma({ fuente }: { fuente: Fuente }) {
+  return (
+    <>
+      <a href={fuente.enlace} rel="noreferrer" className="text-teal-900 underline">
+        {fuente.norma}
+      </a>{" "}
+      <span className="text-stone-600">
+        (comprobado el <span className="whitespace-nowrap">{fecha(fuente.comprobado)}</span>)
+      </span>
+    </>
+  );
+}
+
+function Retenciones({ r }: { r: ResultadoRenta }) {
+  const celda = "py-2 pl-3 text-right tabular-nums";
+  return (
+    <section aria-labelledby="retenciones" className="mt-10">
+      <h2 id="retenciones" className="text-2xl font-bold">
+        Qué te retuvo cada pagador
+      </h2>
+      <p className="mt-2">
+        Cada pagador calcula la retención solo con lo que te paga él, como si no hubiera otro. Si es
+        poco, puede no retenerte nada. En la declaración se suma todo y el porcentaje que te
+        corresponde suele ser mayor: por eso es frecuente que salga a pagar.
+      </p>
+      <table className="mt-4 w-full text-[0.95rem]">
+        <thead>
+          <tr className="border-b-2 border-stone-800 align-bottom">
+            <th scope="col" className="py-2 text-left">Pagador</th>
+            <th scope="col" className="py-2 pl-3 text-right">Cobraste</th>
+            <th scope="col" className="py-2 pl-3 text-right">Te retuvo</th>
+          </tr>
+        </thead>
+        <tbody>
+          {r.retenciones.map((p) => (
+            <tr key={p.nombre} className="border-b border-stone-300 align-top">
+              <th scope="row" className="py-2 text-left font-normal">{p.nombre}</th>
+              <td className={celda}>{euros(p.ingresos)}</td>
+              <td className={celda}>
+                {euros(p.retenido)}
+                <span className="block text-stone-700">{porcentaje(p.porcentaje)}</span>
+              </td>
+            </tr>
+          ))}
+        </tbody>
+        <tfoot>
+          <tr className="align-top font-bold">
+            <th scope="row" className="py-2 text-left">Te correspondía</th>
+            <td className={celda}>{euros(r.ingresosIntegros)}</td>
+            <td className={celda}>
+              {euros(r.impuesto)}
+              <span className="block">{porcentaje(r.porcentajeImpuesto)}</span>
+            </td>
+          </tr>
+        </tfoot>
+      </table>
+      <p className="mt-3 text-sm">
+        La norma: <Norma fuente={r.fuenteRetenciones} />
+      </p>
+    </section>
+  );
+}
+
+function Obligacion({ r }: { r: ResultadoRenta }) {
+  const { obligado, motivo, fuente } = r.obligacion;
+  return (
+    <section aria-labelledby="obligacion" className="mt-10">
+      <h2 id="obligacion" className="text-2xl font-bold">
+        {obligado ? "Tienes que declarar" : "Por ingresos, no tienes que declarar"}
+      </h2>
+      <p className="mt-2">{motivo}</p>
+      {!obligado && (
+        <p className="mt-2">
+          {r.resultado.startsWith("-")
+            ? "Aun así, te interesa: si no la presentas, no te devuelven el dinero."
+            : Number(r.resultado) > 0
+              ? "Si no estás obligado y no la presentas, no tienes que pagar esa diferencia."
+              : "Presentarla no cambiaría nada: no te sale ni a pagar ni a devolver."}
+        </p>
+      )}
+      {!obligado && (
+        <p className="mt-2">
+          <strong>Ojo:</strong> hay quien debe declarar aunque cobre poco. Por ejemplo, si en algún
+          momento del año tuviste alta de autónomo, si recibes el ingreso mínimo vital o si restas
+          aportaciones a un plan de pensiones.
+        </p>
+      )}
+      <p className="mt-3 text-sm">
+        La norma: <Norma fuente={fuente} />
+      </p>
+    </section>
+  );
+}
 
 function Desplegable({ paso }: { paso: Paso }) {
   return (
@@ -53,13 +149,7 @@ function Desplegable({ paso }: { paso: Paso }) {
             <ul>
               {paso.fuentes.map((f) => (
                 <li key={f.norma}>
-                  <a href={f.enlace} rel="noreferrer" className="text-teal-900 underline">
-                    {f.norma}
-                  </a>{" "}
-                  <span className="text-stone-600">
-                    (comprobado el{" "}
-                    <span className="whitespace-nowrap">{fecha(f.comprobado)}</span>)
-                  </span>
+                  <Norma fuente={f} />
                 </li>
               ))}
             </ul>
@@ -105,6 +195,9 @@ export function Resultado({ r, ref }: { r: ResultadoRenta; ref: Ref<HTMLHeadingE
           que aparece en tu declaración de {r.ejercicio}.
         </p>
       )}
+
+      {r.retenciones.length > 1 && <Retenciones r={r} />}
+      <Obligacion r={r} />
 
       <h2 className="mt-10 text-2xl font-bold">De dónde sale</h2>
       <p className="mt-1 text-stone-700">Pulsa cualquier línea para ver la cuenta, el motivo y la norma.</p>

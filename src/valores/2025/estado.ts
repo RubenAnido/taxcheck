@@ -45,10 +45,26 @@ export const estado2025: ValoresEstado = {
     hastaMaxima: "16576",
     coeficiente: "0.2",
     limite: "18276",
+    otrasRentas: "6500",
     fuente: {
       norma:
         "Ley 35/2006, del IRPF, disp. adic. 61.ª, según la Ley 5/2025, disp. final 3.ª",
       enlace: "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-15424",
+      comprobado: "2026-12-30",
+      estado: "definitivo",
+    },
+  },
+  // El reglamento aún dice 15.000 € para varios pagadores: manda la ley.
+  obligacionDeclarar: {
+    limiteGeneral: "22000",
+    limiteVariosPagadores: "15876",
+    otrosPagadores: "1500",
+    fuente: fuente("art. 96"),
+  },
+  retenciones: {
+    fuente: {
+      norma: "Real Decreto 439/2007, reglamento del IRPF, arts. 81 y 83",
+      enlace: "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6820",
       comprobado: "2026-12-30",
       estado: "definitivo",
     },

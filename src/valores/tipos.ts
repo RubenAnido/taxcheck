@@ -65,8 +65,20 @@ export interface ValoresEstado {
     coeficiente: Decimal;
     /** Desde este sueldo íntegro ya no hay deducción. */
     limite: Decimal;
+    /** Con más que esto en otras rentas, como el paro, no hay deducción. */
+    otrasRentas: Decimal;
     fuente: Fuente;
   };
+  /** Hasta qué ingresos del trabajo no hay que declarar (LIRPF, art. 96). */
+  obligacionDeclarar: {
+    limiteGeneral: Decimal;
+    /** Límite si el segundo pagador y los siguientes superan `otrosPagadores`. */
+    limiteVariosPagadores: Decimal;
+    otrosPagadores: Decimal;
+    fuente: Fuente;
+  };
+  /** Norma que dice cómo calcula cada pagador su retención. */
+  retenciones: { fuente: Fuente };
 }
 
 export interface ValoresComunidad {

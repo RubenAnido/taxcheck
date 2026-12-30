@@ -1,28 +1,44 @@
-import type { DatosRenta } from "@/motor/renta";
+import type { DatosPagador, DatosRenta } from "@/motor/renta";
+
+export type TipoPagador = DatosPagador["tipo"];
 
 /** Lo que la persona escribe, tal cual. */
-export interface Formulario {
-  nacimiento: string;
+export interface PagadorEscrito {
+  /** Identifica al pagador en la pantalla aunque se quite otro. */
+  clave: number;
+  tipo: TipoPagador;
   dinerario: string;
-  retencion: string;
   seguridadSocial: string;
+  retencion: string;
   especie: string;
   ingresoACuenta: string;
   ingresoACuentaRepercutido: string;
 }
 
-export type Campo = keyof Formulario;
-export type Errores = Partial<Record<Campo, string>>;
+export interface Formulario {
+  nacimiento: string;
+  pagadores: PagadorEscrito[];
+}
 
-export const FORMULARIO_VACIO: Formulario = {
-  nacimiento: "",
+export type Importe = Exclude<keyof PagadorEscrito, "clave" | "tipo">;
+
+/** Errores por identificador de campo: "nacimiento" o el de `idCampo`. */
+export type Errores = Record<string, string>;
+
+export const idCampo = (clave: number, campo: Importe) => `pagador-${clave}-${campo}`;
+
+export const pagadorVacio = (clave: number, tipo: TipoPagador = "empresa"): PagadorEscrito => ({
+  clave,
+  tipo,
   dinerario: "",
-  retencion: "",
   seguridadSocial: "",
+  retencion: "",
   especie: "",
   ingresoACuenta: "",
   ingresoACuentaRepercutido: "",
-};
+});
+
+export const FORMULARIO_VACIO: Formulario = { nacimiento: "", pagadores: [pagadorVacio(0)] };
 
 /**
  * Lee un importe escrito a la española y lo pasa a la forma del motor:
@@ -44,6 +60,56 @@ export function leerImporteEscrito(escrito: string): string | null {
 
 const centimos = (importe: string) => Math.round(Number(importe) * 100);
 
+function leerPagador(p: PagadorEscrito, errores: Errores): DatosPagador {
+  const propios: Partial<Record<Importe, string>> = {};
+  const importe = (campo: Importe, opcional = false): string => {
+    const escrito = p[campo].trim();
+    if (escrito === "" && opcional) return "0";
+    const leido = leerImporteEscrito(escrito);
+    if (leido === null) {
+      propios[campo] =
+        escrito === ""
+          ? "Falta este importe. Si no hay, escribe 0."
+          : "No entiendo este importe. Escríbelo así: 1.234,56.";
+    }
+    return leido ?? "0";
+  };
+  // El SEPE no paga en especie: lo que quedara escrito de antes no cuenta.
+  const especie = (campo: Importe) => (p.tipo === "empresa" ? importe(campo, true) : "0");
+
+  const datos: DatosPagador = {
+    tipo: p.tipo,
+    dinerario: importe("dinerario"),
+    seguridadSocial: importe("seguridadSocial"),
+    retencion: importe("retencion"),
+    especie: especie("especie"),
+    ingresoACuenta: especie("ingresoACuenta"),
+    ingresoACuentaRepercutido: especie("ingresoACuentaRepercutido"),
+  };
+
+  if (Object.keys(propios).length === 0) {
+    const dinerario = centimos(datos.dinerario);
+    const bruto = dinerario + centimos(datos.especie);
+    const aCuenta = centimos(datos.ingresoACuenta);
+    const repercutido = centimos(datos.ingresoACuentaRepercutido);
+    if (bruto === 0) {
+      propios.dinerario = "Escribe lo que cobraste en el año.";
+    } else if (centimos(datos.seguridadSocial) > bruto + aCuenta - repercutido) {
+      propios.seguridadSocial = "No puede ser mayor que lo que cobraste. Revisa los dos importes.";
+    }
+    if (centimos(datos.retencion) > dinerario) {
+      propios.retencion = "No puede ser mayor que lo que cobraste en dinero.";
+    }
+    if (repercutido > aCuenta) {
+      propios.ingresoACuentaRepercutido = "No puede ser mayor que el ingreso a cuenta efectuado.";
+    }
+  }
+  for (const [campo, mensaje] of Object.entries(propios)) {
+    errores[idCampo(p.clave, campo as Importe)] = mensaje;
+  }
+  return datos;
+}
+
 /** Comprueba el formulario. Devuelve los datos listos para el motor o los errores. */
 export function leerFormulario(
   f: Formulario,
@@ -59,51 +125,8 @@ export function leerFormulario(
     errores.nacimiento = `Escribe un año de cuatro cifras, entre ${ejercicio - 120} y ${ejercicio - 16}.`;
   }
 
-  const importe = (campo: Campo, siVacio: string | null): string => {
-    if (f[campo].trim() === "" && siVacio !== null) return siVacio;
-    const leido = leerImporteEscrito(f[campo]);
-    if (leido === null) {
-      errores[campo] =
-        f[campo].trim() === ""
-          ? "Falta este importe. Si no hay, escribe 0."
-          : "No entiendo este importe. Escríbelo así: 1.234,56.";
-    }
-    return leido ?? "0";
-  };
-
-  const pagador = {
-    dinerario: importe("dinerario", null),
-    retencion: importe("retencion", null),
-    seguridadSocial: importe("seguridadSocial", null),
-    especie: importe("especie", "0"),
-    ingresoACuenta: importe("ingresoACuenta", "0"),
-    ingresoACuentaRepercutido: importe("ingresoACuentaRepercutido", "0"),
-  };
-
-  if (Object.keys(errores).length === 0) {
-    const c = {
-      dinerario: centimos(pagador.dinerario),
-      retencion: centimos(pagador.retencion),
-      seguridadSocial: centimos(pagador.seguridadSocial),
-      especie: centimos(pagador.especie),
-      aCuenta: centimos(pagador.ingresoACuenta),
-      repercutido: centimos(pagador.ingresoACuentaRepercutido),
-    };
-    if (c.dinerario + c.especie === 0) {
-      errores.dinerario = "Escribe lo que cobraste en el año.";
-    } else if (c.seguridadSocial > c.dinerario + c.especie + c.aCuenta - c.repercutido) {
-      errores.seguridadSocial = "No puede ser mayor que lo que cobraste. Revisa los dos importes.";
-    }
-    if (c.retencion > c.dinerario) {
-      errores.retencion = "No puede ser mayor que lo que cobraste en dinero.";
-    }
-    if (c.repercutido > c.aCuenta) {
-      errores.ingresoACuentaRepercutido =
-        "No puede ser mayor que el ingreso a cuenta efectuado.";
-    }
-  }
-
+  const pagadores = f.pagadores.map((p) => leerPagador(p, errores));
   return Object.keys(errores).length > 0
     ? { errores }
-    : { datos: { nacimiento: Number(nacimiento), pagador } };
+    : { datos: { nacimiento: Number(nacimiento), pagadores } };
 }

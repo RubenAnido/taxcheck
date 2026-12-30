@@ -11,6 +11,8 @@ import { euros, type Paso } from "./explicacion";
 
 /** Totales del certificado de retenciones, como texto: "30000" o "30000.50". */
 export interface DatosPagador {
+  /** El paro cuenta como ingreso del trabajo, pero no como trabajo efectivo. */
+  tipo: "empresa" | "paro";
   dinerario: string;
   especie: string;
   /** Lo que la empresa ingresó en Hacienda por la especie. */
@@ -23,7 +25,21 @@ export interface DatosPagador {
 
 export interface DatosRenta {
   nacimiento: number;
-  pagador: DatosPagador;
+  pagadores: DatosPagador[];
+}
+
+export interface RetencionPagador {
+  nombre: string;
+  ingresos: string;
+  retenido: string;
+  /** Retenido entre ingresos: "15.32" es el 15,32 %. */
+  porcentaje: string;
+}
+
+export interface ObligacionDeclarar {
+  obligado: boolean;
+  motivo: string;
+  fuente: Fuente;
 }
 
 export interface ResultadoRenta {
@@ -45,6 +61,11 @@ export interface ResultadoRenta {
   pagosACuenta: string;
   /** Positivo: a pagar. Negativo: a devolver. */
   resultado: string;
+  retenciones: RetencionPagador[];
+  /** Impuesto entre ingresos, para compararlo con lo que retuvo cada uno. */
+  porcentajeImpuesto: string;
+  fuenteRetenciones: Fuente;
+  obligacion: ObligacionDeclarar;
   pasos: Paso[];
 }
 
@@ -81,9 +102,80 @@ function minimoPorEdad(edad: number, v: MinimoContribuyente): D {
   return minimo;
 }
 
+const porcentaje = (parte: D, total: D) =>
+  total.isZero() ? "0.00" : texto(centimos(parte.div(total).times(100)));
+
+interface Pagador {
+  nombre: string;
+  tipo: DatosPagador["tipo"];
+  dinerario: D;
+  especie: D;
+  aCuenta: D;
+  repercutido: D;
+  seguridadSocial: D;
+  retenido: D;
+  ingresos: D;
+}
+
+function leerPagadores(datos: DatosPagador[]): Pagador[] {
+  if (datos.length === 0) throw new RangeError("Falta el pagador");
+  const cuantos = { empresa: 0, paro: 0 };
+  for (const p of datos) cuantos[p.tipo]++;
+  const visto = { empresa: 0, paro: 0 };
+  return datos.map((p) => {
+    visto[p.tipo]++;
+    const base = p.tipo === "empresa" ? "Empresa" : "Paro";
+    const nombre = cuantos[p.tipo] > 1 ? `${base} ${visto[p.tipo]}` : base;
+    const dinerario = leerImporte("Retribución en dinero", p.dinerario);
+    const especie = leerImporte("Retribución en especie", p.especie);
+    const aCuenta = leerImporte("Ingreso a cuenta", p.ingresoACuenta);
+    const repercutido = leerImporte("Ingreso a cuenta repercutido", p.ingresoACuentaRepercutido);
+    const seguridadSocial = leerImporte("Seguridad Social", p.seguridadSocial);
+    const retenido = leerImporte("IRPF retenido", p.retencion).plus(aCuenta);
+    if (repercutido.gt(aCuenta)) {
+      throw new RangeError("El ingreso a cuenta repercutido no puede superar al ingreso a cuenta");
+    }
+    const ingresos = dinerario.plus(especie).plus(aCuenta).minus(repercutido);
+    // Con cotizaciones mayores que los ingresos el rendimiento sería negativo:
+    // es un caso real pero raro, y aún no se calcula.
+    if (seguridadSocial.gt(ingresos)) {
+      throw new RangeError("La Seguridad Social no puede superar a los ingresos");
+    }
+    return {
+      nombre, tipo: p.tipo, dinerario, especie, aCuenta, repercutido, seguridadSocial, retenido, ingresos,
+    };
+  });
+}
+
+const sumar = (pagadores: Pagador[], valor: (p: Pagador) => D) =>
+  pagadores.reduce((total, p) => total.plus(valor(p)), cero);
+
+function obligacionDeDeclarar(
+  pagadores: Pagador[],
+  v: ValoresEstado["obligacionDeclarar"],
+): ObligacionDeclarar {
+  const total = sumar(pagadores, (p) => p.ingresos);
+  const mayor = pagadores.reduce((m, p) => D.max(m, p.ingresos), cero);
+  const otros = total.minus(mayor);
+  const varios = otros.gt(v.otrosPagadores);
+  const limite = new D(varios ? v.limiteVariosPagadores : v.limiteGeneral);
+  const obligado = total.gt(limite);
+  const regla =
+    pagadores.length === 1
+      ? `Con un solo pagador, el límite es de ${e(limite)}.`
+      : varios
+        ? `El límite baja a ${e(limite)} porque, sin contar al pagador que más te dio, cobraste ${e(otros)}: más de ${e(new D(v.otrosPagadores))}.`
+        : `Tienes varios pagadores, pero sin contar al que más te dio cobraste ${e(otros)}: no pasa de ${e(new D(v.otrosPagadores))}. Se mantiene el límite de ${e(limite)}.`;
+  return {
+    obligado,
+    motivo: `${regla} Cobraste ${e(total)}: ${obligado ? "lo superas" : "no lo superas"}.`,
+    fuente: v.fuente,
+  };
+}
+
 /**
- * La renta de un año para una persona con un solo pagador, sin hijos, en
- * declaración individual y sin otras rentas.
+ * La renta de un año para una persona con uno o varios pagadores, sin hijos,
+ * en declaración individual y sin otras rentas.
  */
 export function calcularRenta(
   datos: DatosRenta,
@@ -98,16 +190,9 @@ export function calcularRenta(
     throw new RangeError(`Año de nacimiento no válido: ${datos.nacimiento}`);
   }
 
-  const p = datos.pagador;
-  const dinerario = leerImporte("Retribución en dinero", p.dinerario);
-  const especie = leerImporte("Retribución en especie", p.especie);
-  const aCuenta = leerImporte("Ingreso a cuenta", p.ingresoACuenta);
-  const repercutido = leerImporte("Ingreso a cuenta repercutido", p.ingresoACuentaRepercutido);
-  const seguridadSocial = leerImporte("Seguridad Social", p.seguridadSocial);
-  const retencion = leerImporte("IRPF retenido", p.retencion);
-  if (repercutido.gt(aCuenta)) {
-    throw new RangeError("El ingreso a cuenta repercutido no puede superar al ingreso a cuenta");
-  }
+  const pagadores = leerPagadores(datos.pagadores);
+  const varios = pagadores.length > 1;
+  const seguridadSocial = sumar(pagadores, (p) => p.seguridadSocial);
 
   const pasos: Paso[] = [];
   const anotar = (
@@ -119,28 +204,29 @@ export function calcularRenta(
   });
 
   // 1. Lo cobrado
-  const ingresos = dinerario.plus(especie).plus(aCuenta).minus(repercutido);
-  const hayEspecie = especie.gt(0) || aCuenta.gt(0);
+  const ingresos = sumar(pagadores, (p) => p.ingresos);
+  const hayEspecie = pagadores.some((p) => p.especie.gt(0) || p.aCuenta.gt(0));
+  const desglose = (p: Pagador) =>
+    p.especie.gt(0) || p.aCuenta.gt(0)
+      ? `${e(p.dinerario)} en dinero + ${e(p.especie)} en especie + ${e(p.aCuenta)} que tu empresa adelantó a Hacienda por la especie − ${e(p.repercutido)} que te descontó = ${e(p.ingresos)}`
+      : `${e(p.ingresos)}, todo en dinero`;
   anotar({
     id: "ingresos",
     nombre: "Ingresos del trabajo",
     queEs: "Todo lo que ganaste con tu trabajo en el año, antes de descuentos.",
     importe: ingresos,
-    operacion: hayEspecie
-      ? `${e(dinerario)} en dinero + ${e(especie)} en especie + ${e(aCuenta)} que tu empresa adelantó a Hacienda por la especie − ${e(repercutido)} que te descontó = ${e(ingresos)}`
-      : `${e(dinerario)}, todo en dinero`,
+    operacion: varios
+      ? `${pagadores.map((p) => `${p.nombre}: ${desglose(p)}`).join(". ")}. Suma: ${e(ingresos)}`
+      : pagadores.map(desglose).join(""),
     motivo: hayEspecie
       ? "Lo que se cobra en especie, como un seguro o un coche, también es sueldo y tributa."
-      : "El IRPF parte del sueldo bruto, no de lo que llega a tu cuenta.",
+      : varios
+        ? "El IRPF es anual: suma todo lo que cobraste, venga de quien venga. El paro también cuenta."
+        : "El IRPF parte del importe bruto, no de lo que llega a tu cuenta.",
     fuentes: [ley("arts. 17 y 43")],
   });
 
   // 2. Lo que se resta antes de aplicar la escala
-  // Con cotizaciones mayores que los ingresos el rendimiento sería negativo:
-  // es un caso real pero raro, y aún no se calcula.
-  if (seguridadSocial.gt(ingresos)) {
-    throw new RangeError("La Seguridad Social no puede superar a los ingresos");
-  }
   const previo = ingresos.minus(seguridadSocial);
   anotar({
     id: "seguridad-social",
@@ -149,7 +235,7 @@ export function calcularRenta(
     importe: seguridadSocial,
     operacion: `${e(ingresos)} − ${e(seguridadSocial)} = ${e(previo)}`,
     motivo: "Lo que cotizas no tributa: se resta de los ingresos.",
-    destino: "La pagas tú, descontada en la nómina, y la recibe la Seguridad Social.",
+    destino: "La pagas tú, descontada de lo que cobras, y la recibe la Seguridad Social.",
     fuentes: [ley("art. 19.2.a")],
   });
 
@@ -216,8 +302,22 @@ export function calcularRenta(
 
   // 4. La deducción ligada al salario mínimo
   const vd = estado.deduccionSalarioMinimo;
-  const deduccionTeorica = deduccionPorSalarioMinimo(ingresos, vd);
-  const deduccion = D.min(suma, deduccionTeorica);
+  const empresas = pagadores.filter((p) => p.tipo === "empresa");
+  const sueldo = sumar(empresas, (p) => p.ingresos);
+  // La ley no dice cómo medir las otras rentas ni repartir la cuota. Se sigue al
+  // simulador: importes netos, con los otros gastos repartidos en proporción.
+  // Comprobado con Renta WEB Open de 2025 el 30-12-2026.
+  const netoDe = (previoParcial: D) =>
+    previo.isZero() ? cero : previoParcial.minus(otrosGastos.times(previoParcial).div(previo));
+  const previoSueldo = sueldo.minus(sumar(empresas, (p) => p.seguridadSocial));
+  const otrasRentas = centimos(netoDe(previo.minus(previoSueldo)));
+  const excesoOtras = otrasRentas.gt(vd.otrasRentas);
+  const deduccionTeorica =
+    sueldo.isZero() || excesoOtras ? cero : deduccionPorSalarioMinimo(sueldo, vd);
+  const cuotaDelSueldo = base.isZero()
+    ? cero
+    : centimos(suma.times(D.min(1, netoDe(previoSueldo).div(base))));
+  const deduccion = D.min(cuotaDelSueldo, deduccionTeorica);
   const impuesto = suma.minus(deduccion);
   anotar({
     id: "deduccion-salario-minimo",
@@ -225,16 +325,20 @@ export function calcularRenta(
     queEs: "Una rebaja directa del impuesto para quien gana el salario mínimo o poco más.",
     importe: deduccion,
     operacion: `${e(suma)} − ${e(deduccion)} = ${e(impuesto)}`,
-    motivo: ingresos.gte(vd.limite)
-      ? `No se aplica: tus ingresos son ${e(ingresos)}, y tendrían que ser menos de ${e(new D(vd.limite))}.`
-      : deduccionTeorica.gt(suma)
-        ? `Te corresponderían ${e(deduccionTeorica)}, pero no puede superar a tu impuesto, que es de ${e(suma)}.`
-        : `Tus ingresos son ${e(ingresos)}, por debajo del límite de ${e(new D(vd.limite))}. Se resta del total, no de la parte del Estado o de la comunidad.`,
+    motivo: sueldo.isZero()
+      ? "No se aplica: es solo para sueldos, y el paro no cuenta como sueldo."
+      : sueldo.gte(vd.limite)
+        ? `No se aplica: tu sueldo es de ${e(sueldo)}, y tendría que ser de menos de ${e(new D(vd.limite))}.`
+        : excesoOtras
+          ? `No se aplica: además del sueldo cobraste paro. Sin gastos son ${e(otrasRentas)}, y el máximo es ${e(new D(vd.otrasRentas))}.`
+          : deduccionTeorica.gt(cuotaDelSueldo)
+            ? `Te corresponderían ${e(deduccionTeorica)}, pero no puede superar al impuesto de tu sueldo, que es de ${e(cuotaDelSueldo)}.`
+            : `Tu sueldo es de ${e(sueldo)}, por debajo del límite de ${e(new D(vd.limite))}. Se resta del total, no de la parte del Estado o de la comunidad.`,
     fuentes: [vd.fuente],
   });
 
   // 5. Lo ya pagado
-  const pagado = retencion.plus(aCuenta);
+  const pagado = sumar(pagadores, (p) => p.retenido);
   const resultado = impuesto.minus(pagado);
   anotar({
     id: "resultado",
@@ -267,6 +371,15 @@ export function calcularRenta(
     impuesto: texto(impuesto),
     pagosACuenta: texto(pagado),
     resultado: texto(resultado),
+    retenciones: pagadores.map((p) => ({
+      nombre: p.nombre,
+      ingresos: texto(p.ingresos),
+      retenido: texto(p.retenido),
+      porcentaje: porcentaje(p.retenido, p.ingresos),
+    })),
+    porcentajeImpuesto: porcentaje(impuesto, ingresos),
+    fuenteRetenciones: estado.retenciones.fuente,
+    obligacion: obligacionDeDeclarar(pagadores, estado.obligacionDeclarar),
     pasos,
   };
 }

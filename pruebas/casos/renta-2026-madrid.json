@@ -6,14 +6,17 @@
       "id": "salario-minimo",
       "datos": {
         "nacimiento": 1990,
-        "pagador": {
-          "dinerario": "17094",
-          "especie": "0",
-          "ingresoACuenta": "0",
-          "ingresoACuentaRepercutido": "0",
-          "seguridadSocial": "1111.11",
-          "retencion": "0"
-        }
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "17094",
+            "especie": "0",
+            "ingresoACuenta": "0",
+            "ingresoACuentaRepercutido": "0",
+            "seguridadSocial": "1111.11",
+            "retencion": "0"
+          }
+        ]
       },
       "esperado": {
         "baseLiquidable": "8659.95",
@@ -28,14 +31,17 @@
       "id": "un-centimo-sobre-el-minimo",
       "datos": {
         "nacimiento": 1990,
-        "pagador": {
-          "dinerario": "17094.01",
-          "especie": "0",
-          "ingresoACuenta": "0",
-          "ingresoACuentaRepercutido": "0",
-          "seguridadSocial": "1111.11",
-          "retencion": "0"
-        }
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "17094.01",
+            "especie": "0",
+            "ingresoACuenta": "0",
+            "ingresoACuentaRepercutido": "0",
+            "seguridadSocial": "1111.11",
+            "retencion": "0"
+          }
+        ]
       },
       "esperado": {
         "baseLiquidable": "8659.97",
@@ -50,14 +56,17 @@
       "id": "deduccion-a-medias",
       "datos": {
         "nacimiento": 1990,
-        "pagador": {
-          "dinerario": "18500",
-          "especie": "0",
-          "ingresoACuenta": "0",
-          "ingresoACuentaRepercutido": "0",
-          "seguridadSocial": "1202.5",
-          "retencion": "600"
-        }
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "18500",
+            "especie": "0",
+            "ingresoACuenta": "0",
+            "ingresoACuentaRepercutido": "0",
+            "seguridadSocial": "1202.5",
+            "retencion": "600"
+          }
+        ]
       },
       "esperado": {
         "baseLiquidable": "12275.12",
@@ -72,14 +81,17 @@
       "id": "un-centimo-bajo-el-limite",
       "datos": {
         "nacimiento": 1990,
-        "pagador": {
-          "dinerario": "20048.44",
-          "especie": "0",
-          "ingresoACuenta": "0",
-          "ingresoACuentaRepercutido": "0",
-          "seguridadSocial": "1303.15",
-          "retencion": "900"
-        }
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "20048.44",
+            "especie": "0",
+            "ingresoACuenta": "0",
+            "ingresoACuentaRepercutido": "0",
+            "seguridadSocial": "1303.15",
+            "retencion": "900"
+          }
+        ]
       },
       "esperado": {
         "baseLiquidable": "15602.77",
@@ -94,14 +106,17 @@
       "id": "en-el-limite",
       "datos": {
         "nacimiento": 1990,
-        "pagador": {
-          "dinerario": "20048.45",
-          "especie": "0",
-          "ingresoACuenta": "0",
-          "ingresoACuentaRepercutido": "0",
-          "seguridadSocial": "1303.15",
-          "retencion": "900"
-        }
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "20048.45",
+            "especie": "0",
+            "ingresoACuenta": "0",
+            "ingresoACuentaRepercutido": "0",
+            "seguridadSocial": "1303.15",
+            "retencion": "900"
+          }
+        ]
       },
       "esperado": {
         "baseLiquidable": "15602.79",
@@ -116,14 +131,17 @@
       "id": "sueldo-medio",
       "datos": {
         "nacimiento": 1985,
-        "pagador": {
-          "dinerario": "30000",
-          "especie": "0",
-          "ingresoACuenta": "0",
-          "ingresoACuentaRepercutido": "0",
-          "seguridadSocial": "1950",
-          "retencion": "4900"
-        }
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "30000",
+            "especie": "0",
+            "ingresoACuenta": "0",
+            "ingresoACuentaRepercutido": "0",
+            "seguridadSocial": "1950",
+            "retencion": "4900"
+          }
+        ]
       },
       "esperado": {
         "baseLiquidable": "26050.00",
@@ -138,14 +156,17 @@
       "id": "sueldo-alto",
       "datos": {
         "nacimiento": 1980,
-        "pagador": {
-          "dinerario": "75000",
-          "especie": "0",
-          "ingresoACuenta": "0",
-          "ingresoACuentaRepercutido": "0",
-          "seguridadSocial": "3978.94",
-          "retencion": "20000"
-        }
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "75000",
+            "especie": "0",
+            "ingresoACuenta": "0",
+            "ingresoACuentaRepercutido": "0",
+            "seguridadSocial": "3978.94",
+            "retencion": "20000"
+          }
+        ]
       },
       "esperado": {
         "baseLiquidable": "69021.06",
@@ -160,14 +181,17 @@
       "id": "cumple-65",
       "datos": {
         "nacimiento": 1961,
-        "pagador": {
-          "dinerario": "24000",
-          "especie": "0",
-          "ingresoACuenta": "0",
-          "ingresoACuentaRepercutido": "0",
-          "seguridadSocial": "1560",
-          "retencion": "3000"
-        }
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "24000",
+            "especie": "0",
+            "ingresoACuenta": "0",
+            "ingresoACuentaRepercutido": "0",
+            "seguridadSocial": "1560",
+            "retencion": "3000"
+          }
+        ]
       },
       "esperado": {
         "baseLiquidable": "20440.00",
@@ -182,14 +206,17 @@
       "id": "cumple-75",
       "datos": {
         "nacimiento": 1951,
-        "pagador": {
-          "dinerario": "24000",
-          "especie": "0",
-          "ingresoACuenta": "0",
-          "ingresoACuentaRepercutido": "0",
-          "seguridadSocial": "1560",
-          "retencion": "3000"
-        }
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "24000",
+            "especie": "0",
+            "ingresoACuenta": "0",
+            "ingresoACuentaRepercutido": "0",
+            "seguridadSocial": "1560",
+            "retencion": "3000"
+          }
+        ]
       },
       "esperado": {
         "baseLiquidable": "20440.00",
@@ -204,14 +231,17 @@
       "id": "tramo-maximo",
       "datos": {
         "nacimiento": 1975,
-        "pagador": {
-          "dinerario": "350000",
-          "especie": "0",
-          "ingresoACuenta": "0",
-          "ingresoACuentaRepercutido": "0",
-          "seguridadSocial": "4500",
-          "retencion": "140000"
-        }
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "350000",
+            "especie": "0",
+            "ingresoACuenta": "0",
+            "ingresoACuentaRepercutido": "0",
+            "seguridadSocial": "4500",
+            "retencion": "140000"
+          }
+        ]
       },
       "esperado": {
         "baseLiquidable": "343500.00",

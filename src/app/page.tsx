@@ -13,8 +13,8 @@ export default function Inicio() {
           declara en 2027, solo en la <strong>Comunidad de Madrid</strong>.
         </p>
         <p className="mt-2">
-          Aún no sirve si tienes hijos, más de un pagador, discapacidad, otros ingresos, plan de
-          pensiones o deducciones, ni para la declaración conjunta.
+          Aún no sirve si tienes hijos, discapacidad, una pensión, otros ingresos, plan de pensiones
+          o deducciones, ni para la declaración conjunta.
         </p>
       </div>
 
