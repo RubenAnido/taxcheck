@@ -1,0 +1,24 @@
+# TaxCheck
+
+Web gratuita que explica la nómina y la renta en España. Está en construcción: todavía no calcula nada.
+
+- [Requisitos de la fase 1](docs/requisitos.md)
+- [Plan de la primera entrega](docs/plan-entrega-1.md)
+
+## Trabajar en el proyecto
+
+Hace falta Node.js 22 o posterior.
+
+| Orden | Qué hace |
+|---|---|
+| `npm install` | Instala lo necesario |
+| `npm run dev` | Abre la web en `http://localhost:3000` |
+| `npm test` | Pasa las pruebas |
+| `npm run lint` | Revisa el código |
+| `npm run build` | Genera la web en la carpeta `out` |
+
+Todos los datos de ejemplo y de prueba son inventados. No añadas datos de personas reales.
+
+## Licencia
+
+[MIT](LICENSE). El resultado de TaxCheck es orientativo y no es una web oficial.

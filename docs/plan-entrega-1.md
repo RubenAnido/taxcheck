@@ -1,0 +1,76 @@
+# Plan de la entrega 1: renta de 2026 explicada
+
+**Estado:** aprobado el 30-12-2026. Paso 1 terminado. Desarrolla el apartado 5 de [requisitos.md](requisitos.md).
+
+## Resultado
+
+Una web pública donde una persona asalariada escribe los datos de su certificado de retenciones y ve si su renta de 2026 saldrá a pagar o a devolver, por qué, y a dónde va cada euro.
+
+## Decisiones técnicas
+
+| Decisión | Por qué |
+|---|---|
+| **Next.js con exportación estática, TypeScript, Tailwind y Vitest** | Ya lo conoces de otra web. Astro sería algo más ligero, pero no compensa aprenderlo |
+| **Motor sin dependencias de la web** | Se prueba solo y se puede reutilizar |
+| **decimal.js para los importes** | Los decimales normales de JavaScript fallan en los céntimos: 0,1 + 0,2 no da 0,3 exacto |
+| **Valores legales en ficheros por año y comunidad** | Cambiar un tipo no obliga a tocar el código, y se ve qué cambió y cuándo |
+| **Una prueba que rechaza valores sin norma, fecha o estado** | Evita publicar un importe sin fuente |
+
+### Cómo se organiza
+
+| Carpeta | Contenido |
+|---|---|
+| `src/motor/` | Las cuentas. Recibe datos y devuelve resultado y explicación |
+| `src/valores/` | Escalas, mínimos y límites, con su fuente |
+| `src/app/` | Las pantallas |
+| `pruebas/casos/` | Casos inventados, con lo que dio el simulador oficial y la fecha |
+
+Cada paso del motor devuelve: nombre, importe, operación, motivo, quién lo paga, quién lo recibe, norma y si es exacto o estimado. **Las pantallas solo muestran esos pasos; no calculan nada.** Así la explicación nunca contradice al resultado.
+
+## Pasos
+
+Cada paso es pequeño, lleva sus pruebas y se te enseña antes de seguir.
+
+| N.º | Paso | Qué podrás ver |
+|---|---|---|
+| 1 | Preparar el proyecto en tu equipo, con `contexto/` en `.gitignore` | Una página vacía que funciona |
+| 2 | Motor con Madrid y 2025, un pagador y sin hijos | Casos que coinciden con Renta WEB Open |
+| 3 | Pantalla de datos y resultado, con cada número desplegable | La primera versión usable, en tu equipo |
+| 4 | Valores de 2026 de Madrid y deducción ligada al salario mínimo | La renta de 2026 |
+| 5 | Varios pagadores, paro cobrado y obligación de declarar | Por qué sale a pagar con dos pagadores |
+| 6 | Hijos | Cuánto baja la declaración |
+| 7 | A dónde va cada euro: Estado, comunidad, Seguridad Social y empresa | El gráfico y la tabla del reparto |
+| 8 | Deducción estatal por alquiler | Si corresponde y cuánto |
+| 9 | Las otras 14 comunidades, en grupos de 3 o 4 | Cada grupo, con sus fuentes y casos |
+| 10 | Avisos, privacidad, accesibilidad y móvil | La web completa |
+| 11 | Repaso final y publicación en `taxcheck.es` | La web pública |
+
+Los pasos 1 a 10 no publican nada.
+
+## Pruebas
+
+- **Por comunidad:** al menos cinco casos de 2025 contrastados con Renta WEB Open: sueldo bajo, medio y alto, con hijos y con dos pagadores.
+- **Límites:** un céntimo antes y después de cada tramo y de cada límite.
+- **Reparto:** las partes suman siempre el total.
+- **Privacidad:** una prueba comprueba que calcular no envía nada por la red.
+- **Lo nuevo de 2026** no existe en el simulador de 2025. La deducción por alquiler y los importes de 2026 se comprueban a mano contra la norma y se repiten cuando salga el simulador.
+
+## Riesgos
+
+| Riesgo | Qué haremos |
+|---|---|
+| Una comunidad cambia su escala de 2026 a última hora | Revisar los boletines antes de publicar y de nuevo antes de la campaña |
+| Duda sobre si la deducción por alquiler cubre todo 2026 | Buscar el criterio de la Agencia Tributaria. Si no está claro, mostrarla aparte, sin sumarla al resultado |
+| La gente toma el resultado como definitivo | Aviso junto al resultado, no solo al pie |
+| La estimación de la parte de la empresa se lee como exacta | Etiqueta «estimado» y explicación |
+
+## Lo que hará falta de ti
+
+| Cuándo | Qué |
+|---|---|
+| Antes del primer commit | Nada: Git ya usa una dirección `noreply` de GitHub |
+| Pasos 2 y 9 | Pasar los casos por Renta WEB Open, o permitir que se haga desde un navegador en tu equipo |
+| Antes de crear el repositorio | Dar el visto bueno |
+| Paso 11 | Aprobar la publicación y cambiar el DNS en Hostinger |
+
+**Licencia: MIT**, decidida el 30-12-2026.

@@ -1,0 +1,19 @@
+# Material de trabajo: nunca se publica
+/contexto/
+
+# Dependencias y resultados generados
+/node_modules/
+/.next/
+/out/
+/coverage/
+*.tsbuildinfo
+next-env.d.ts
+
+# Configuración local y secretos
+.env*
+.claude/settings.local.json
+
+# Sistema
+.DS_Store
+Thumbs.db
+*.log
