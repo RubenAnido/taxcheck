@@ -109,7 +109,7 @@ export function Maternidad({ clave, ejercicio, maternidad: m, errores, alCambiar
             id={id("altaPosterior")}
             etiqueta="Desde cuándo tienes derecho"
             ayuda="Si te diste de alta después del parto, el mes en que llegaste a 30 días cotizados."
-            vacio={`Desde que nació, o antes de ${ejercicio}`}
+            vacio={`Al nacer o antes de ${ejercicio}`}
             sufijo={` de ${ejercicio}`}
             valor={m.altaPosterior}
             error={errores[id("altaPosterior")]}
