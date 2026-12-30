@@ -1,4 +1,4 @@
-import type { Ref } from "react";
+import type { ReactNode, Ref } from "react";
 import { euros, type Paso } from "@/motor/explicacion";
 import type { AhorroHijos, ResultadoRenta } from "@/motor/renta";
 import type { Reparto as DatosReparto } from "@/motor/reparto";
@@ -227,9 +227,11 @@ interface Props {
   r: ResultadoRenta;
   reparto: DatosReparto;
   ref: Ref<HTMLHeadingElement>;
+  /** Avisos que van justo después del resultado. */
+  children?: ReactNode;
 }
 
-export function Resultado({ r, reparto, ref }: Props) {
+export function Resultado({ r, reparto, ref, children }: Props) {
   const importe = euros(r.resultado.replace("-", ""));
   const aDevolver = r.resultado.startsWith("-");
   const cero = Number(r.resultado) === 0;
@@ -265,6 +267,7 @@ export function Resultado({ r, reparto, ref }: Props) {
         </p>
       )}
 
+      {children}
       {r.retenciones.length > 1 && <Retenciones r={r} />}
       {r.ahorroHijos && <AhorroPorHijos a={r.ahorroHijos} />}
       <Obligacion r={r} />

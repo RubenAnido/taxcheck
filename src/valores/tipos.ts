@@ -134,3 +134,18 @@ export interface ValoresCotizacion {
     fuente: Fuente;
   };
 }
+
+/** Deducción estatal por alquiler de vivienda habitual (LIRPF, art. 68.6). */
+export interface ValoresAlquiler {
+  ejercicio: number;
+  porcentaje: Decimal;
+  baseMaxima: Decimal;
+  /** Hasta esta base imponible, la base máxima va entera. */
+  hastaMaxima: Decimal;
+  coeficiente: Decimal;
+  /** Desde esta base imponible ya no hay deducción. */
+  limite: Decimal;
+  /** Día en que entró en vigor, si la norma no aclara qué pagos cuentan. */
+  dudaDesde: string | null;
+  fuentes: Fuente[];
+}

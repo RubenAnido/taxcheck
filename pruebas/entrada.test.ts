@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import {
+  ALQUILER_VACIO,
   FORMULARIO_VACIO,
   leerFormulario,
   leerImporteEscrito,
@@ -37,7 +38,7 @@ describe("formulario", () => {
     retencion: "4.900,10",
   };
   const leer = (nacimiento: string, ...pagadores: PagadorEscrito[]) =>
-    leerFormulario({ nacimiento, hijos: [], pagadores }, 2026, 25);
+    leerFormulario({ nacimiento, hijos: [], pagadores, alquiler: ALQUILER_VACIO }, 2026, 25);
   const errores = (cambios: Partial<PagadorEscrito>) => {
     const leido = leer("1985", { ...empresa, ...cambios });
     return "errores" in leido ? Object.keys(leido.errores) : [];
@@ -60,6 +61,7 @@ describe("formulario", () => {
           },
         ],
       },
+      alquiler: null,
     });
   });
 
@@ -91,7 +93,7 @@ describe("formulario", () => {
   it("comprueba la edad de los hijos", () => {
     const con = (nacimiento: string) => {
       const hijos = [{ clave: 3, nacimiento, reparto: "mitad" as const }];
-      return leerFormulario({ nacimiento: "1975", hijos, pagadores: [empresa] }, 2026, 25);
+      return leerFormulario({ nacimiento: "1975", hijos, pagadores: [empresa], alquiler: ALQUILER_VACIO }, 2026, 25);
     };
     for (const malo of ["", "15", "2027", "2001"]) {
       const leido = con(malo);

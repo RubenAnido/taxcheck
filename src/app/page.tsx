@@ -14,7 +14,7 @@ export default function Inicio() {
         </p>
         <p className="mt-2">
           Aún no sirve para la declaración conjunta ni si tienes discapacidad, padres a cargo, plan de
-          pensiones, deducciones u otros ingresos. Tampoco si cobraste una pensión o una prestación
+          pensiones, deducciones de tu comunidad u otros ingresos. Tampoco si cobraste una pensión o una prestación
           pública que no sea el paro, como una baja pagada por la Seguridad Social, o si pagas
           pensión de alimentos a tus hijos.
         </p>

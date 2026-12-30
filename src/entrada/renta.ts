@@ -1,3 +1,4 @@
+import type { DatosAlquiler } from "@/motor/alquiler";
 import type { DatosHijo, DatosPagador, DatosRenta } from "@/motor/renta";
 
 export type TipoPagador = DatosPagador["tipo"];
@@ -21,20 +22,28 @@ export interface HijoEscrito {
   reparto: DatosHijo["reparto"];
 }
 
+/** Vacío si la persona no vive de alquiler. */
+export type AlquilerEscrito = DatosAlquiler;
+
 export interface Formulario {
   nacimiento: string;
   hijos: HijoEscrito[];
   pagadores: PagadorEscrito[];
+  alquiler: AlquilerEscrito;
 }
 
 export type Importe = Exclude<keyof PagadorEscrito, "clave" | "tipo">;
 
-/** Errores por identificador de campo: "nacimiento", `idCampo` o `idHijo`. */
+/** Errores por identificador de campo: "nacimiento", `idCampo`, `idHijo` o `idAlquiler`. */
 export type Errores = Record<string, string>;
 
 export const idCampo = (clave: number, campo: Importe) => `pagador-${clave}-${campo}`;
 
 export const idHijo = (clave: number) => `hijo-${clave}-nacimiento`;
+
+export const idAlquiler = { anual: "alquiler-anual", desdeVigor: "alquiler-desde" };
+
+export const ALQUILER_VACIO: AlquilerEscrito = { anual: "", desdeVigor: "", otraVivienda: false };
 
 export const pagadorVacio = (clave: number, tipo: TipoPagador = "empresa"): PagadorEscrito => ({
   clave,
@@ -51,6 +60,7 @@ export const FORMULARIO_VACIO: Formulario = {
   nacimiento: "",
   hijos: [],
   pagadores: [pagadorVacio(0)],
+  alquiler: ALQUILER_VACIO,
 };
 
 /**
@@ -137,12 +147,33 @@ function leerHijo(h: HijoEscrito, ejercicio: number, menorDe: number, errores: E
   return { nacimiento: Number(escrito), reparto: h.reparto };
 }
 
+function leerAlquiler(a: AlquilerEscrito, errores: Errores): DatosAlquiler | null {
+  if (a.anual.trim() === "" && a.desdeVigor.trim() === "") return null;
+  const importe = (campo: "anual" | "desdeVigor") => {
+    const leido = leerImporteEscrito(a[campo]);
+    if (leido === null) {
+      errores[idAlquiler[campo]] =
+        a[campo].trim() === ""
+          ? "Falta este importe. Si no hay, escribe 0."
+          : "No entiendo este importe. Escríbelo así: 1.234,56.";
+    }
+    return leido;
+  };
+  const anual = importe("anual");
+  const desdeVigor = importe("desdeVigor");
+  if (anual === null || desdeVigor === null) return null;
+  if (centimos(desdeVigor) > centimos(anual)) {
+    errores[idAlquiler.desdeVigor] = "No puede ser mayor que lo que pagaste en todo el año.";
+  }
+  return Number(anual) === 0 ? null : { anual, desdeVigor, otraVivienda: a.otraVivienda };
+}
+
 /** Comprueba el formulario. Devuelve los datos listos para el motor o los errores. */
 export function leerFormulario(
   f: Formulario,
   ejercicio: number,
   hijoMenorDe: number,
-): { datos: DatosRenta } | { errores: Errores } {
+): { datos: DatosRenta; alquiler: DatosAlquiler | null } | { errores: Errores } {
   const errores: Errores = {};
 
   const nacimiento = f.nacimiento.trim();
@@ -155,7 +186,8 @@ export function leerFormulario(
 
   const hijos = f.hijos.map((h) => leerHijo(h, ejercicio, hijoMenorDe, errores));
   const pagadores = f.pagadores.map((p) => leerPagador(p, errores));
+  const alquiler = leerAlquiler(f.alquiler, errores);
   return Object.keys(errores).length > 0
     ? { errores }
-    : { datos: { nacimiento: Number(nacimiento), hijos, pagadores } };
+    : { datos: { nacimiento: Number(nacimiento), hijos, pagadores }, alquiler };
 }

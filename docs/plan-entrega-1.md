@@ -1,6 +1,6 @@
 # Plan de la entrega 1: renta de 2026 explicada
 
-**Estado:** aprobado el 30-12-2026. Pasos 1 a 7 terminados. Desarrolla el apartado 5 de [requisitos.md](requisitos.md).
+**Estado:** aprobado el 30-12-2026. Pasos 1 a 8 terminados. Desarrolla el apartado 5 de [requisitos.md](requisitos.md).
 
 ## Resultado
 
@@ -68,6 +68,12 @@ Los pasos 1 a 10 no publican nada.
 
 - **Deducción ligada al salario mínimo.** Se enseña aparte. La Ley 22/2009, art. 26, da a la comunidad su cuota completa y no le descuenta esta deducción, así que parece que la asume el Estado. Es una lectura del texto, sin confirmar: la web no lo afirma.
 - **Parte de la empresa.** Se deduce de lo que cotizó la persona, con contrato indefinido. Por encima del tope se supone el mismo sueldo todos los meses.
+
+### Deducción estatal por alquiler
+
+- **Qué pagos cuentan.** El 30-12-2026 seguía sin aclararse si valen los anteriores al 8 de octubre. La web enseña los dos casos y no suma ninguno al resultado.
+- **Con la deducción por salario mínimo.** La ley no dice cómo se combinan si el impuesto se agota. La web no deja que el alquiler baje el impuesto de cero.
+- **Ayudas al alquiler.** La ley no dice si hay que restarlas de lo pagado. Hay que revisarlo cuando salga el manual de 2026.
 
 ## Riesgos
 

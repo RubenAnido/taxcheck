@@ -3,6 +3,7 @@
 import { useRef, useState, type FormEvent } from "react";
 import { flushSync } from "react-dom";
 import {
+  ALQUILER_VACIO,
   FORMULARIO_VACIO,
   idCampo,
   idHijo,
@@ -13,17 +14,21 @@ import {
   type HijoEscrito,
   type PagadorEscrito,
 } from "@/entrada/renta";
+import { calcularAlquiler, type ResultadoAlquiler } from "@/motor/alquiler";
 import { calcularRenta, type ResultadoRenta } from "@/motor/renta";
 import { calcularReparto, type Reparto } from "@/motor/reparto";
+import { alquiler2026 } from "@/valores/2026/alquiler";
 import { cotizacion2026 } from "@/valores/2026/cotizacion";
 import { estado2026 } from "@/valores/2026/estado";
 import { madrid2026 } from "@/valores/2026/madrid";
+import { AhorroPorAlquiler, Alquiler } from "./Alquiler";
 import { Campo } from "./Campo";
 import { Hijos } from "./Hijos";
 import { Pagador } from "./Pagador";
 import { Resultado } from "./Resultado";
 
 const EJEMPLO: Formulario = {
+  alquiler: ALQUILER_VACIO,
   nacimiento: "1985",
   hijos: [],
   pagadores: [
@@ -45,6 +50,7 @@ const EJEMPLO_CON_HIJOS: Formulario = {
 };
 
 const EJEMPLO_CON_PARO: Formulario = {
+  alquiler: ALQUILER_VACIO,
   nacimiento: "1985",
   hijos: [],
   pagadores: [
@@ -58,10 +64,18 @@ const EJEMPLO_CON_PARO: Formulario = {
   ],
 };
 
+interface Calculado {
+  renta: ResultadoRenta;
+  reparto: Reparto;
+  alquiler: ResultadoAlquiler | null;
+}
+
+const DUDA_ALQUILER = alquiler2026.dudaDesde ?? "";
+
 export function Calculadora() {
   const [formulario, setFormulario] = useState(FORMULARIO_VACIO);
   const [errores, setErrores] = useState<Errores>({});
-  const [resultado, setResultado] = useState<{ renta: ResultadoRenta; reparto: Reparto } | null>(null);
+  const [resultado, setResultado] = useState<Calculado | null>(null);
   const tituloResultado = useRef<HTMLHeadingElement>(null);
   const botonHijo = useRef<HTMLButtonElement>(null);
   const botonAnadir = useRef<HTMLButtonElement>(null);
@@ -147,7 +161,11 @@ export function Calculadora() {
     flushSync(() => {
       setErrores({});
       const renta = calcularRenta(leido.datos, estado2026, madrid2026);
-      setResultado({ renta, reparto: calcularReparto(leido.datos, renta, cotizacion2026) });
+      setResultado({
+        renta,
+        reparto: calcularReparto(leido.datos, renta, cotizacion2026),
+        alquiler: leido.alquiler && calcularAlquiler(leido.alquiler, renta, alquiler2026),
+      });
     });
     tituloResultado.current?.focus();
   };
@@ -208,6 +226,15 @@ export function Calculadora() {
           + Añadir otra empresa o el paro
         </button>
 
+        <Alquiler
+          alquiler={formulario.alquiler}
+          dudaDesde={DUDA_ALQUILER}
+          errores={errores}
+          alCambiar={(cambios, campo) =>
+            cambiar({ ...formulario, alquiler: { ...formulario.alquiler, ...cambios } }, campo)
+          }
+        />
+
         <div className="mt-10 flex flex-wrap items-center gap-3">
           <button type="submit" className={`${boton} bg-teal-800 text-white hover:bg-teal-900`}>
             Calcular mi renta
@@ -236,7 +263,13 @@ export function Calculadora() {
           </button>
         </div>
       </form>
-      {resultado && <Resultado r={resultado.renta} reparto={resultado.reparto} ref={tituloResultado} />}
+      {resultado && (
+        <Resultado r={resultado.renta} reparto={resultado.reparto} ref={tituloResultado}>
+          {resultado.alquiler && (
+            <AhorroPorAlquiler a={resultado.alquiler} dudaDesde={DUDA_ALQUILER} />
+          )}
+        </Resultado>
+      )}
     </>
   );
 }
