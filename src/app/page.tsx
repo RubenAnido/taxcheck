@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { Calculadora } from "./_componentes/Calculadora";
 
 export default function Inicio() {
@@ -13,17 +14,20 @@ export default function Inicio() {
           declara en 2027, si vivías en España y fuera del País Vasco, Navarra, Ceuta y Melilla.
         </p>
         <p className="mt-2">
-          Aún no sirve para la declaración conjunta ni si tienes discapacidad, padres a cargo, plan de
-          pensiones, deducciones de tu comunidad u otros ingresos. Tampoco si cobraste una pensión o una prestación
-          pública que no sea el paro, como una baja pagada por la Seguridad Social, o si pagas
-          pensión de alimentos a tus hijos.
+          Aún no sirve para la declaración conjunta ni si eres autónomo. Tampoco si cobraste una
+          pensión o una prestación pública que no sea el paro, como una baja pagada por la Seguridad
+          Social, o si pagas pensión de alimentos a tus hijos.
         </p>
       </div>
 
       <Calculadora />
 
       <footer className="mt-16 border-t border-stone-300 pt-4 text-sm text-stone-700">
-        TaxCheck no es una web oficial ni tiene relación con la Agencia Tributaria.
+        TaxCheck no es una web oficial ni tiene relación con la Agencia Tributaria. Es gratuita y sin
+        publicidad.{" "}
+        <Link href="/privacidad" prefetch={false} className="underline">
+          Privacidad
+        </Link>
       </footer>
     </main>
   );

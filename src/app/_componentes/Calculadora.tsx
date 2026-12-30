@@ -2,8 +2,8 @@
 
 import { useRef, useState, type FormEvent } from "react";
 import { flushSync } from "react-dom";
+import Link from "next/link";
 import {
-  ALQUILER_VACIO,
   FORMULARIO_VACIO,
   idCampo,
   idHijo,
@@ -29,12 +29,12 @@ import { Comunidad, DeduccionesComunidad } from "./Comunidad";
 import { Hijos } from "./Hijos";
 import { Pagador } from "./Pagador";
 import { Resultado } from "./Resultado";
+import { AvisoSituaciones, Situaciones } from "./Situaciones";
 
 const EJEMPLO: Formulario = {
+  ...FORMULARIO_VACIO,
   comunidad: "madrid",
-  alquiler: ALQUILER_VACIO,
   nacimiento: "1985",
-  hijos: [],
   pagadores: [
     {
       ...pagadorVacio(0),
@@ -247,6 +247,12 @@ export function Calculadora() {
           }
         />
 
+        <Situaciones
+          ejercicio={estado2026.ejercicio}
+          marcadas={formulario.situaciones}
+          alCambiar={(situaciones) => cambiar({ ...formulario, situaciones })}
+        />
+
         <div className="mt-10 flex flex-wrap items-center gap-3">
           <button type="submit" className={`${boton} bg-teal-800 text-white hover:bg-teal-900`}>
             Calcular mi renta
@@ -260,7 +266,10 @@ export function Calculadora() {
           </button>
         </div>
         <p className="mt-4 text-sm text-stone-700">
-          Tus datos no salen de este navegador ni se guardan.
+          Tus datos no salen de este navegador ni se guardan.{" "}
+          <Link href="/privacidad" prefetch={false} className="underline">
+            Privacidad
+          </Link>
         </p>
         <p className="mt-6">¿Solo quieres ver cómo funciona? Usa un ejemplo inventado:</p>
         <div className="mt-2 flex flex-wrap gap-3">
@@ -277,6 +286,7 @@ export function Calculadora() {
       </form>
       {resultado && (
         <Resultado r={resultado.renta} reparto={resultado.reparto} ref={tituloResultado}>
+          <AvisoSituaciones marcadas={formulario.situaciones} />
           <DeduccionesComunidad
             enFrase={resultado.comunidad.enFrase}
             deducciones={deduccionesSinCalcular2026[resultado.comunidad.id]!}

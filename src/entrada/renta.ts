@@ -32,6 +32,8 @@ export interface Formulario {
   hijos: HijoEscrito[];
   pagadores: PagadorEscrito[];
   alquiler: AlquilerEscrito;
+  /** Lo marcado de `SITUACIONES`: solo sirve para avisar. */
+  situaciones: string[];
 }
 
 export type Importe = Exclude<keyof PagadorEscrito, "clave" | "tipo">;
@@ -64,6 +66,7 @@ export const FORMULARIO_VACIO: Formulario = {
   hijos: [],
   pagadores: [pagadorVacio(0)],
   alquiler: ALQUILER_VACIO,
+  situaciones: [],
 };
 
 /**
@@ -173,7 +176,7 @@ function leerAlquiler(a: AlquilerEscrito, errores: Errores): DatosAlquiler | nul
 
 /** Comprueba el formulario. Devuelve los datos listos para el motor o los errores. */
 export function leerFormulario(
-  f: Formulario,
+  f: Omit<Formulario, "situaciones">,
   ejercicio: number,
   hijoMenorDe: number,
 ): { comunidad: string; datos: DatosRenta; alquiler: DatosAlquiler | null } | { errores: Errores } {

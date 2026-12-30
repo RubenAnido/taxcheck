@@ -27,3 +27,22 @@ describe("el motor es independiente", () => {
     }
   });
 });
+
+describe("los datos no salen del navegador", () => {
+  const ENVIA_O_GUARDA =
+    /\bfetch\(|XMLHttpRequest|sendBeacon|WebSocket|EventSource|localStorage|sessionStorage|indexedDB|document\.cookie|location\.(href|search|hash)|history\.(push|replace)State|<script|<iframe|<img/;
+
+  it("la comprobación detecta lo prohibido", () => {
+    expect("navigator.sendBeacon(url)").toMatch(ENVIA_O_GUARDA);
+    expect('localStorage.setItem("a", "b")').toMatch(ENVIA_O_GUARDA);
+  });
+
+  it("nada en src envía ni guarda datos", () => {
+    const ficheros = readdirSync("src", { recursive: true, encoding: "utf8" });
+    for (const fichero of ficheros.filter((f) => /\.(tsx?|css)$/.test(f))) {
+      const codigo = readFileSync(join("src", fichero), "utf8");
+      expect(codigo, fichero).not.toMatch(ENVIA_O_GUARDA);
+      if (fichero.endsWith(".css")) expect(codigo, fichero).not.toMatch(/https?:/);
+    }
+  });
+});

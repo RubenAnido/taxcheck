@@ -1,6 +1,6 @@
 # Plan de la entrega 1: renta de 2026 explicada
 
-**Estado:** aprobado el 30-12-2026. Pasos 1 a 9 terminados. Desarrolla el apartado 5 de [requisitos.md](requisitos.md).
+**Estado:** aprobado el 30-12-2026. Pasos 1 a 10 terminados. El 11 espera tu visto bueno. Desarrolla el apartado 5 de [requisitos.md](requisitos.md).
 
 ## Resultado
 
@@ -72,6 +72,11 @@ Los pasos 1 a 10 no publican nada.
 - **Escalas de 2026.** Solo cambian las de Extremadura y la Comunitat Valenciana. No hay simulador de 2026 para contrastarlas: se han comparado con el BOE.
 - **Deducciones de cada comunidad.** Se avisa de las más comunes, con su norma, y no se suman. El simulador sí resta solo dos por edad: la de Canarias (65 años) y la de Castilla-La Mancha (75).
 - **Cataluña.** Quien declara por tener varios pagadores puede tener una deducción propia (art. 612-10). Es la única que podría calcularse con lo que ya se pregunta.
+
+### Privacidad
+
+- **El navegador bloquea los envíos.** La web publicada lleva una política de seguridad (CSP) que impide enviar datos a otras webs o cargar algo de ellas. No se aplica con `npm run dev`.
+- **Comprobado en Chrome,** en escritorio y móvil: después de cargar la página, calcular no hace ninguna petición ni guarda nada. Esa comprobación se hizo a mano; en `npm test` queda una que rechaza el código que envíe o guarde datos.
 
 ### Reparto del IRPF
 

@@ -17,6 +17,11 @@ const GRUPOS: { titulo: string; pasos: string[] }[] = [
   { titulo: "Lo que falta o sobra", pasos: ["resultado"] },
 ];
 
+const fecha = (iso: string) => {
+  const [ano, mes, dia] = iso.split("-").map(Number);
+  return `${dia}/${mes}/${ano}`;
+};
+
 const porcentaje = (p: string) => `${p.replace(".", ",")} %`;
 
 function Retenciones({ r }: { r: ResultadoRenta }) {
@@ -247,8 +252,9 @@ export function Resultado({ r, reparto, ref, children }: Props) {
           te correspondía pagar <strong className="tabular-nums">{euros(r.impuesto)}</strong>.
         </p>
         <p className="mt-3 text-sm text-stone-700">
-          Resultado orientativo: renta de {r.ejercicio}, {r.comunidad}, declaración individual. No
-          sustituye a la Agencia Tributaria ni a un asesor.
+          Resultado orientativo: renta de {r.ejercicio}, {r.comunidad}, declaración individual. No es
+          una web oficial ni sustituye a la Agencia Tributaria o a un asesor. Valores legales
+          revisados el {fecha(r.valoresComprobados)}.
         </p>
         {!r.haySimuladorOficial && (
           <p className="mt-2 text-sm text-stone-700">

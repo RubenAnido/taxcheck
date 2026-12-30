@@ -77,6 +77,8 @@ export interface ResultadoRenta {
   ejercicio: number;
   haySimuladorOficial: boolean;
   comunidad: string;
+  /** La revisión más antigua de las normas usadas: "2026-12-30". */
+  valoresComprobados: string;
   ingresosIntegros: string;
   rendimientoPrevio: string;
   otrosGastos: string;
@@ -456,6 +458,7 @@ export function calcularRenta(
     ejercicio: estado.ejercicio,
     haySimuladorOficial: estado.haySimuladorOficial,
     comunidad: comunidad.nombre,
+    valoresComprobados: pasos.flatMap((p) => p.fuentes.map((f) => f.comprobado)).sort()[0]!,
     ingresosIntegros: texto(ingresos),
     rendimientoPrevio: texto(previo),
     otrosGastos: texto(otrosGastos),
