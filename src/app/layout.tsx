@@ -3,8 +3,11 @@ import type { ReactNode } from "react";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "TaxCheck: tu nómina y tu renta, explicadas",
-  description: "Web gratuita que explica la nómina y la renta en España.",
+  metadataBase: new URL("https://taxcheck.es"),
+  title: "TaxCheck: tu renta de 2026, explicada",
+  description:
+    "Calcula gratis si tu renta de 2026 sale a pagar o a devolver y mira de dónde sale cada número. Tus datos no salen del navegador.",
+  openGraph: { siteName: "TaxCheck", locale: "es_ES", type: "website" },
 };
 
 /**

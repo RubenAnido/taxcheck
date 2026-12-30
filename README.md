@@ -21,6 +21,10 @@ Hace falta Node.js 22 o posterior.
 
 Todos los datos de ejemplo y de prueba son inventados. No añadas datos de personas reales.
 
+## Publicar
+
+Cada cambio que llega a `main` pasa las pruebas en GitHub. Solo se publica si está activado: ver [cómo publicar](docs/publicar.md).
+
 ## Licencia
 
 [MIT](LICENSE). El resultado de TaxCheck es orientativo y no es una web oficial.
