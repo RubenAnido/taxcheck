@@ -44,6 +44,7 @@ describe("explicación", () => {
 
   it("cada paso dice la cuenta, el motivo y la norma", () => {
     for (const paso of calcular().pasos) {
+      expect(paso.queEs, paso.id).not.toBe("");
       expect(paso.operacion, paso.id).not.toBe("");
       expect(paso.motivo, paso.id).not.toBe("");
       expect(paso.fuentes.length, paso.id).toBeGreaterThan(0);

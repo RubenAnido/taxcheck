@@ -1,6 +1,6 @@
 # Plan de la entrega 1: renta de 2026 explicada
 
-**Estado:** aprobado el 30-12-2026. Pasos 1 y 2 terminados. Desarrolla el apartado 5 de [requisitos.md](requisitos.md).
+**Estado:** aprobado el 30-12-2026. Pasos 1 a 3 terminados. Desarrolla el apartado 5 de [requisitos.md](requisitos.md).
 
 ## Resultado
 
@@ -22,6 +22,7 @@ Una web pública donde una persona asalariada escribe los datos de su certificad
 |---|---|
 | `src/motor/` | Las cuentas. Recibe datos y devuelve resultado y explicación |
 | `src/valores/` | Escalas, mínimos y límites, con su fuente |
+| `src/entrada/` | Lee y comprueba lo que se escribe en el formulario |
 | `src/app/` | Las pantallas |
 | `pruebas/casos/` | Casos inventados, con lo que dio el simulador oficial y la fecha |
 

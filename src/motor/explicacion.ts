@@ -4,14 +4,16 @@ import type { Fuente } from "@/valores/tipos";
 export interface Paso {
   id: string;
   nombre: string;
+  /** Qué es, en una frase y sin tecnicismos. */
+  queEs: string;
   /** Importe con dos decimales, por ejemplo "1234.50". */
   importe: string;
   /** La cuenta, con los datos de la persona. */
   operacion: string;
   /** Por qué se aplica en este caso, o por qué no. */
   motivo: string;
-  /** A quién corresponde el importe, si es un impuesto. */
-  destino?: "estado" | "comunidad";
+  /** Quién lo paga y quién lo recibe, si es un pago. */
+  destino?: string;
   fuentes: Fuente[];
   exactitud: "exacto" | "estimado";
 }

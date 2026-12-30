@@ -119,12 +119,18 @@ export function calcularRenta(
 
   // 1. Lo cobrado
   const ingresos = dinerario.plus(especie).plus(aCuenta).minus(repercutido);
+  const hayEspecie = especie.gt(0) || aCuenta.gt(0);
   anotar({
     id: "ingresos",
     nombre: "Ingresos del trabajo",
+    queEs: "Todo lo que ganaste con tu trabajo en el año, antes de descuentos.",
     importe: ingresos,
-    operacion: `${e(dinerario)} en dinero + ${e(especie)} en especie + ${e(aCuenta)} ingresados por la especie − ${e(repercutido)} que te descontaron`,
-    motivo: "Cuenta lo cobrado en dinero y en especie, antes de cualquier descuento.",
+    operacion: hayEspecie
+      ? `${e(dinerario)} en dinero + ${e(especie)} en especie + ${e(aCuenta)} que tu empresa adelantó a Hacienda por la especie − ${e(repercutido)} que te descontó = ${e(ingresos)}`
+      : `${e(dinerario)}, todo en dinero`,
+    motivo: hayEspecie
+      ? "Lo que se cobra en especie, como un seguro o un coche, también es sueldo y tributa."
+      : "El IRPF parte del sueldo bruto, no de lo que llega a tu cuenta.",
     fuentes: [ley("arts. 17 y 43")],
   });
 
@@ -138,9 +144,11 @@ export function calcularRenta(
   anotar({
     id: "seguridad-social",
     nombre: "Seguridad Social que pagaste",
+    queEs: "Tus cotizaciones para pensiones, paro, bajas y formación.",
     importe: seguridadSocial,
     operacion: `${e(ingresos)} − ${e(seguridadSocial)} = ${e(previo)}`,
     motivo: "Lo que cotizas no tributa: se resta de los ingresos.",
+    destino: "La pagas tú, descontada en la nómina, y la recibe la Seguridad Social.",
     fuentes: [ley("art. 19.2.a")],
   });
 
@@ -149,6 +157,7 @@ export function calcularRenta(
   anotar({
     id: "otros-gastos",
     nombre: "Otros gastos del trabajo",
+    queEs: "Una cantidad que la ley deja restar por el hecho de trabajar.",
     importe: otrosGastos,
     operacion: `${e(previo)} − ${e(otrosGastos)} = ${e(neto)}`,
     motivo: "Es una cantidad fija para todos los asalariados. No hay que justificarla.",
@@ -162,6 +171,7 @@ export function calcularRenta(
   anotar({
     id: "reduccion-trabajo",
     nombre: "Reducción por rendimientos del trabajo",
+    queEs: "Una rebaja de los ingresos que tributan, pensada para sueldos bajos.",
     importe: reduccion,
     operacion: `${e(neto)} − ${e(reduccion)} = ${e(base)}`,
     motivo: previo.lt(vr.limite)
@@ -180,15 +190,17 @@ export function calcularRenta(
     const sobreBase = aplicarEscala(base, escala);
     const sobreMinimo = aplicarEscala(D.min(base, minimo), escala);
     const importe = sobreBase.minus(sobreMinimo);
-    const nombre = destino === "estado" ? "Estado" : comunidad.nombre;
+    const nombre = destino === "estado" ? "el Estado" : `la ${comunidad.nombre}`;
     anotar({
       id: `cuota-${destino}`,
-      nombre: `Parte del impuesto para: ${nombre}`,
+      nombre: `Impuesto para ${nombre}`,
+      queEs:
+        "Tu IRPF se calcula dos veces, con dos escalas: una es del Estado y otra de tu comunidad. Esta es una de las dos partes.",
       importe,
       operacion: `Escala sobre ${e(base)}: ${e(sobreBase)}. Escala sobre tu mínimo personal de ${e(minimo)}: ${e(sobreMinimo)}. Diferencia: ${e(importe)}`,
       motivo:
         "El mínimo personal no se resta de tus ingresos: se calcula cuánto impuesto le tocaría y eso es lo que te ahorras.",
-      destino,
+      destino: `Lo pagas tú y lo recibe ${nombre}.`,
       fuentes: [escala.fuente, minimos.fuente],
     });
     return { minimo, importe };
@@ -209,6 +221,7 @@ export function calcularRenta(
   anotar({
     id: "deduccion-salario-minimo",
     nombre: "Deducción ligada al salario mínimo",
+    queEs: "Una rebaja directa del impuesto para quien gana el salario mínimo o poco más.",
     importe: deduccion,
     operacion: `${e(suma)} − ${e(deduccion)} = ${e(impuesto)}`,
     motivo: ingresos.gte(vd.limite)
@@ -225,6 +238,7 @@ export function calcularRenta(
   anotar({
     id: "resultado",
     nombre: resultado.gt(0) ? "A pagar" : resultado.lt(0) ? "A devolver" : "Ni a pagar ni a devolver",
+    queEs: "La diferencia entre el impuesto del año y lo que ya pagaste por adelantado.",
     importe: resultado.abs(),
     operacion: `${e(impuesto)} de impuesto − ${e(pagado)} ya pagados`,
     motivo: resultado.gt(0)
