@@ -89,14 +89,20 @@ export function Resultado({ r, ref }: { r: ResultadoRenta; ref: Ref<HTMLHeadingE
           Resultado orientativo: renta de {r.ejercicio}, {r.comunidad}, declaración individual. No
           sustituye a la Agencia Tributaria ni a un asesor.
         </p>
+        {!r.haySimuladorOficial && (
+          <p className="mt-2 text-sm text-stone-700">
+            <strong>Sin contrastar con el simulador oficial de {r.ejercicio}</strong>, que aún no ha
+            salido. El método sí coincide con el simulador de 2025 en los casos probados.
+          </p>
+        )}
       </div>
 
       {Number(r.deduccionSalarioMinimo) > 0 && (
         <p className="mt-6 rounded-lg border-l-4 border-amber-600 bg-amber-50 p-4">
           <strong>No la pierdas:</strong> te corresponde la deducción ligada al salario mínimo (
-          {euros(r.deduccionSalarioMinimo)}). En el simulador oficial de {r.ejercicio} no se aplica
-          sola: hay que rellenar la ventana «Deducción por obtención de rendimientos del trabajo».
-          Compruébala también en tu declaración.
+          {euros(r.deduccionSalarioMinimo)}). El simulador oficial de 2025 no la aplicaba sola: había
+          que rellenar la ventana «Deducción por obtención de rendimientos del trabajo». Comprueba
+          que aparece en tu declaración de {r.ejercicio}.
         </p>
       )}
 

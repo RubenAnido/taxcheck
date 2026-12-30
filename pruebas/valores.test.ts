@@ -2,8 +2,10 @@ import { describe, expect, it } from "vitest";
 import type { Escala, Fuente } from "@/valores/tipos";
 import { estado2025 } from "@/valores/2025/estado";
 import { madrid2025 } from "@/valores/2025/madrid";
+import { estado2026 } from "@/valores/2026/estado";
+import { madrid2026 } from "@/valores/2026/madrid";
 
-const TODOS = { estado2025, madrid2025 };
+const TODOS = { estado2025, madrid2025, estado2026, madrid2026 };
 
 /** Busca los bloques con importes y exige que cada uno tenga su fuente. */
 function bloques(valor: object): object[] {

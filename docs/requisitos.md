@@ -248,7 +248,7 @@ Resumen de lo que condiciona el alcance. Los importes de los ficheros de valores
 ### Pendiente de comprobar
 
 - **Deducción por alquiler en 2026** (entrega 1). La norma entró en vigor en octubre de 2026 y habla de lo pagado «en el período impositivo». Parece incluir todo 2026, pero falta confirmarlo con el criterio de la Agencia Tributaria.
-- **Escalas y mínimos autonómicos de 2026** (entrega 1), uno a uno, en su norma. Los del manual de la AEAT consultado son de 2025 y pueden haber cambiado, incluso a final de año.
+- **Escalas y mínimos autonómicos de 2026** (entrega 1), uno a uno, en su norma. Los del manual de la AEAT consultado son de 2025 y pueden haber cambiado, incluso a final de año. **Madrid, comprobada el 30-12-2026:** sin cambios. La [Ley 12/2026](https://www.boe.es/buscar/doc.php?id=BOCM-m-2026-90331), aún no recogida en el texto consolidado, no toca la escala ni los mínimos y rige desde 2027.
 - **Tope de cotización de 2027 en euros** (entrega 4). El [RDL 46/2026, art. 3](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26373) fija cómo se actualiza. No he encontrado publicada la orden con el importe; fuentes no oficiales dan cifras que difieren en céntimos. Se marcará como provisional.
 - **Qué parte de la solidaridad de 2027 paga el trabajador** (entrega 4). Mismo motivo.
 

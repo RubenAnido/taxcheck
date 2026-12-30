@@ -39,6 +39,8 @@ export interface MinimoContribuyente {
 
 export interface ValoresEstado {
   ejercicio: number;
+  /** Si ya existe Renta WEB Open de ese año y se han comparado los casos. */
+  haySimuladorOficial: boolean;
   escalaGeneral: Escala;
   minimoContribuyente: MinimoContribuyente;
   otrosGastosTrabajo: { importe: Decimal; fuente: Fuente };

@@ -9,8 +9,8 @@ export default function Inicio() {
 
       <div className="mt-6 rounded-lg border-l-4 border-amber-600 bg-amber-50 p-4">
         <p>
-          <strong>Versión de prueba.</strong> Solo calcula la renta de <strong>2025</strong> en la{" "}
-          <strong>Comunidad de Madrid</strong>. La de 2026 llegará después.
+          <strong>Versión de prueba.</strong> Calcula la renta de <strong>2026</strong>, la que se
+          declara en 2027, solo en la <strong>Comunidad de Madrid</strong>.
         </p>
         <p className="mt-2">
           Aún no sirve si tienes hijos, más de un pagador, discapacidad, otros ingresos, plan de

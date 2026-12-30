@@ -10,8 +10,8 @@ import {
   type Formulario,
 } from "@/entrada/renta";
 import { calcularRenta, type ResultadoRenta } from "@/motor/renta";
-import { estado2025 } from "@/valores/2025/estado";
-import { madrid2025 } from "@/valores/2025/madrid";
+import { estado2026 } from "@/valores/2026/estado";
+import { madrid2026 } from "@/valores/2026/madrid";
 import { Campo } from "./Campo";
 import { Resultado } from "./Resultado";
 
@@ -33,19 +33,20 @@ const PRINCIPALES: DefinicionCampo[] = [
     id: "dinerario",
     etiqueta: "Lo que cobraste en dinero",
     ayuda:
-      "En el certificado: retribuciones dinerarias, «Importe íntegro satisfecho». Si estuviste de baja, suma también la línea de incapacidad laboral.",
+      "En el certificado: retribuciones dinerarias, «Importe íntegro satisfecho». Si estuviste de baja, suma también la línea de incapacidad laboral. En las nóminas: el sueldo bruto, sin la especie ni las dietas exentas.",
     unidad: "€",
   },
   {
     id: "seguridadSocial",
     etiqueta: "Seguridad Social que pagaste",
-    ayuda: "En el certificado: «Gastos fiscalmente deducibles».",
+    ayuda:
+      "En el certificado: «Gastos fiscalmente deducibles». En las nóminas: lo que te descuentan a ti, no lo que paga la empresa.",
     unidad: "€",
   },
   {
     id: "retencion",
     etiqueta: "IRPF que te retuvieron",
-    ayuda: "En el certificado: «Retenciones practicadas». Suma también la de las bajas.",
+    ayuda: "En el certificado: «Retenciones practicadas». Suma también la de las bajas. En las nóminas: el descuento de IRPF, en euros.",
     unidad: "€",
   },
 ];
@@ -78,7 +79,7 @@ const EJEMPLO: Formulario = {
   ...FORMULARIO_VACIO,
   nacimiento: "1985",
   dinerario: "30.000,00",
-  seguridadSocial: "1.944,00",
+  seguridadSocial: "1.950,00",
   retencion: "4.900,00",
 };
 
@@ -98,7 +99,7 @@ export function Calculadora() {
 
   const calcular = (evento: FormEvent) => {
     evento.preventDefault();
-    const leido = leerFormulario(formulario, estado2025.ejercicio);
+    const leido = leerFormulario(formulario, estado2026.ejercicio);
     if ("errores" in leido) {
       const primero = [...PRINCIPALES, ...ESPECIE].find((c) => leido.errores[c.id]);
       flushSync(() => {
@@ -111,7 +112,7 @@ export function Calculadora() {
     }
     flushSync(() => {
       setErrores({});
-      setResultado(calcularRenta(leido.datos, estado2025, madrid2025));
+      setResultado(calcularRenta(leido.datos, estado2026, madrid2026));
     });
     tituloResultado.current?.focus();
   };
@@ -137,9 +138,10 @@ export function Calculadora() {
   return (
     <>
       <form onSubmit={calcular} noValidate className="mt-8">
-        <h2 className="text-2xl font-bold">Tus datos de {estado2025.ejercicio}</h2>
+        <h2 className="text-2xl font-bold">Tus datos de {estado2026.ejercicio}</h2>
         <p className="mt-1">
-          Están en el certificado de retenciones que te da la empresa.
+          Están en el certificado de retenciones que te da la empresa antes de la campaña de la
+          renta. Si aún no lo tienes, suma tus nóminas del año, con las pagas extra.
         </p>
         <div className="mt-6 space-y-7">{PRINCIPALES.map(pintar)}</div>
 

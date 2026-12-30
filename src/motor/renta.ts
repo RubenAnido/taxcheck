@@ -28,6 +28,7 @@ export interface DatosRenta {
 
 export interface ResultadoRenta {
   ejercicio: number;
+  haySimuladorOficial: boolean;
   comunidad: string;
   ingresosIntegros: string;
   rendimientoPrevio: string;
@@ -251,6 +252,7 @@ export function calcularRenta(
 
   return {
     ejercicio: estado.ejercicio,
+    haySimuladorOficial: estado.haySimuladorOficial,
     comunidad: comunidad.nombre,
     ingresosIntegros: texto(ingresos),
     rendimientoPrevio: texto(previo),

@@ -11,6 +11,7 @@ const fuente = (articulo: string): Fuente => ({
 
 export const estado2025: ValoresEstado = {
   ejercicio: 2025,
+  haySimuladorOficial: true,
   escalaGeneral: {
     tramos: [
       { hasta: "12450", cuotaPrevia: "0", tipo: "9.5" },

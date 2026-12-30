@@ -1,6 +1,6 @@
 # TaxCheck
 
-Web gratuita que explica la nómina y la renta en España. Está en construcción: todavía no calcula nada.
+Web gratuita que explica la nómina y la renta en España. Está en construcción: de momento calcula la renta de 2026 en la Comunidad de Madrid, con un pagador y sin hijos.
 
 - [Requisitos de la fase 1](docs/requisitos.md)
 - [Plan de la primera entrega](docs/plan-entrega-1.md)
