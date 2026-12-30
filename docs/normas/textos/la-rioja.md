@@ -1,0 +1,450 @@
+# La Rioja: texto literal
+**Fichero generado.** No lo edites: se rehace con `npm run normas`.
+- Norma: [Ley 10/2017, de 27 de octubre, por la que se consolidan las disposiciones legales de la Comunidad Autónoma de La Rioja en materia de impuestos propios y tributos cedidos.](https://www.boe.es/buscar/act.php?id=BOE-A-2017-13750)
+- Redacción vigente el 31-12-2026
+- Última actualización en el BOE: 29-10-2026 (Finalizado)
+
+**Cambios que el texto del BOE no recoge todavía:**
+
+- BOE-A-2026-11692: Recurso 3001/2026 promovido contra el art. 32.8, en la redacción dada por el art. único.1 de la Ley 5/2025, de 21 de julio
+
+<!-- ci-3 · vigente desde 31-10-2017 · BOE-A-2017-13750 -->
+
+CAPÍTULO I
+
+Impuesto sobre la renta de las personas físicas
+
+<!-- a3-3 · vigente desde 01-01-2024 · BOE-A-2024-1778 -->
+
+### Artículo 31. Escala autonómica.
+
+Conforme a lo previsto en la Ley 22/2009, de 18 de diciembre, por la que se regula el sistema de financiación de las Comunidades Autónomas de régimen común y Ciudades con Estatuto de Autonomía y se modifican determinadas normas tributarias, la escala autonómica en el impuesto sobre la renta de las personas físicas será la siguiente (en euros):
+
+| Base liquidable hasta | Cuota íntegra | Resto base liquidable hasta | Tipo porcentaje aplicable |
+|---|---|---|---|
+| 0,00 | 0,00 | 12.450,00 | 8,00 |
+| 12.450,00 | 996,00 | 7.750,00 | 10,60 |
+| 20.200,00 | 1.817,50 | 15.000,00 | 13,60 |
+| 35.200,00 | 3.857,50 | 4.800,00 | 17,80 |
+| 40.000,00 | 4.711,90 | 10.000,00 | 18,30 |
+| 50.000,00 | 6.541,90 | 10.000,00 | 19,00 |
+| 60.000,00 | 8.441,90 | 60.000,00 | 24,50 |
+| 120.000,00 | 23.141,90 | En adelante | 27,00 |
+
+> Téngase en cuenta que esta modificación entra en vigor desde el 1 de enero de 2020, según establece la disposición final única de la citada Ley.
+
+> Téngase en cuenta que esta modificación entra en vigor desde el 1 de enero de 2019, según establece la disposición final única de la citada Ley.
+
+<!-- a3-12 · vigente desde 01-02-2018 · BOE-A-2018-1917 -->
+
+### Artículo 31 bis. Modificación del mínimo por descendientes discapacitados.
+
+De conformidad con lo dispuesto en el artículo 46.1.a) de la Ley 22/2009, de 18 de diciembre, por la que se regula el sistema de financiación de las Comunidades Autónomas de régimen común y Ciudades con Estatuto de Autonomía y se modifican determinadas normas tributarias, se incrementa en un 10 % el mínimo por discapacidad de descendientes establecido en el artículo 60.2 de la Ley 35/2006, de 28 de noviembre, del Impuesto sobre la Renta de las Personas Físicas y de modificación parcial de las leyes de los Impuestos sobre Sociedades, sobre la Renta de no Residentes y sobre el Patrimonio.
+
+Así, el mínimo por discapacidad de descendientes será de 3.300 euros anuales. Dicho importe será de 9.900 euros anuales cuando se acredite un grado de discapacidad igual o superior al 65 %.
+
+No se modifica la cuantía del concepto ‘gastos de asistencia’ regulado en el párrafo segundo del mencionado artículo 60.2 de la Ley del Impuesto sobre la Renta de las Personas Físicas.
+
+Para tener derecho a este incremento deberán cumplirse los requisitos establecidos en los artículos 60 y 61 de la Ley del Impuesto sobre la Renta, y acreditarse el grado de discapacidad.
+
+> Téngase en cuenta que esta modificación entra en vigor desde el 1 de enero de 2018, según establece la disposición final única de la citada Ley.
+
+<!-- a3-16 · vigente desde 01-01-2026 · BOE-A-2026-991 -->
+
+### Artículo 31 ter. Deflactación del tramo autonómico de la tarifa del IRPF y de los importes correspondientes a los mínimos personal y familiar.
+
+1. La escala autonómica de gravamen del impuesto sobre la renta de las personas físicas, regulada en el artículo 31 de esta ley, será objeto de deflactación cuando la tasa de variación interanual del índice de precios al consumo (IPC) de la Comunidad Autónoma de La Rioja, correspondiente al mes de diciembre y publicada por el Instituto Nacional de Estadística o el organismo oficial que lo sustituya, sea superior al 3 %.
+
+2. El procedimiento será el siguiente:
+
+a) Se verificará la variación interanual del IPC de La Rioja correspondiente al mes de diciembre del ejercicio anterior.
+
+b) Si dicha variación supera el 3 %, los importes de los tramos de la base liquidable general de la escala autonómica se actualizarán aplicando la totalidad del porcentaje de dicha variación, con el fin de ajustar la progresividad del impuesto al efecto de la inflación.
+
+c) El Gobierno de La Rioja presentará al Parlamento el correspondiente proyecto de ley con la nueva escala autonómica antes de que finalice el tercer trimestre del ejercicio siguiente al de la publicación oficial del dato de IPC.
+
+3. De igual forma, se actualizarán las cuantías correspondientes al mínimo del contribuyente y a los mínimos por descendientes, ascendientes y discapacidad previstos en los artículos 57, 58, 59 y 60 de la Ley 35/2006, de 28 de noviembre, del Impuesto sobre la Renta de las Personas Físicas, siempre que se respete el límite del 10 % por cada concepto establecido en el artículo 46 de la Ley 22/2009, de 18 de diciembre, sobre financiación de las Comunidades Autónomas de régimen común.
+
+<!-- a3-4 · vigente desde 29-10-2026 · BOE-A-2026-22714 -->
+
+### Artículo 32. Deducciones autonómicas a aplicar sobre la cuota íntegra autonómica del impuesto sobre la renta de las personas físicas.
+
+De conformidad con lo dispuesto en el artículo 46.1.c) de la Ley 22/2009, de 18 de diciembre, por la que se regula el sistema de financiación de las Comunidades Autónomas de régimen común y Ciudades con Estatuto de Autonomía y se modifican determinadas normas tributarias, se establecen las siguientes deducciones a aplicar sobre la cuota íntegra autonómica del impuesto sobre la renta de las personas físicas:
+
+1. Deducción por nacimiento y adopción de hijos. Por cada hijo nacido o adoptado en el periodo impositivo, que conviva con el contribuyente en la fecha de devengo del impuesto:
+
+a) 600 euros, cuando se trate del primero.
+
+b) 750 euros, cuando se trate del segundo.
+
+c) 900 euros, cuando se trate del tercero y sucesivos.
+
+Cuando los hijos nacidos o adoptados en el periodo impositivo convivan con ambos progenitores o adoptantes, el importe de la deducción se practicará por mitad en la declaración de cada uno de los progenitores o adoptantes, salvo que estos tributen presentando una única declaración conjunta, en cuyo caso se aplicará en la misma la totalidad del importe que corresponda por esta deducción.
+
+En el caso de que el número de hijos de cada progenitor dé lugar a la aplicación de un importe diferente, ambos se aplicarán la deducción que corresponda en función del número de hijos preexistente. Si dándose esta circunstancia la declaración fuere conjunta, la deducción será la suma de lo que a cada uno correspondería si la declaración fuera individual, según lo dispuesto en el párrafo anterior.
+
+En caso de nacimientos o adopciones múltiples, la deducción que corresponde a cada hijo se incrementará en 60 euros.
+
+2. Deducción por la adquisición, construcción o rehabilitación de vivienda habitual en pequeños municipios dentro del periodo impositivo.
+
+Los contribuyentes con residencia habitual, a efectos fiscales, en la Comunidad Autónoma de La Rioja que hubieran adquirido, rehabilitado o iniciado la construcción de su vivienda habitual a partir del 1 de enero de 2017 en los pequeños municipios que se detallan en el anexo I de esta ley podrán deducir el 5 % de las cantidades satisfechas para ello en el presente ejercicio, con el límite máximo de 452 euros por declaración. La base máxima de esta deducción será de 9.040 euros.
+
+Para que dicha vivienda tenga el carácter de habitual deberán cumplirse los requisitos establecidos en el artículo 68.1.3.º de la Ley 35/2006, de 28 de noviembre, del Impuesto sobre la Renta, en su redacción vigente a 31 de diciembre de 2012; y en el artículo 54 del Real Decreto 439/2007, de 30 de marzo, por el que se aprueba el Reglamento del Impuesto sobre la Renta de las Personas Físicas y se modifica el Reglamento de Planes y Fondos de Pensiones, aprobado por Real Decreto 304/2004, de 20 de febrero, en su redacción vigente a 31 de diciembre de 2012, y en particular, en lo referente al concepto de vivienda habitual, plazo de ocupación y requisitos de permanencia en la misma, entre otros.
+
+Los conceptos de adquisición, construcción y rehabilitación de vivienda habitual serán los definidos en el artículo 55 del Real Decreto 439/2007, de 30 de marzo, por el que se aprueba el Reglamento del Impuesto sobre la Renta de las Personas Físicas, en su redacción vigente a 31 de diciembre de 2012.
+
+La aplicación de la deducción por inversión en vivienda, cualquiera que sea el contribuyente beneficiario de la medida, requerirá que el importe comprobado del patrimonio del contribuyente al finalizar el periodo de la imposición exceda del valor que arrojase su comprobación al comienzo del mismo al menos en la cuantía de las inversiones realizadas, sin computar los intereses y demás gastos de financiación.
+
+A estos efectos, no se computarán los incrementos o disminuciones de valor experimentados durante el periodo impositivo por los elementos patrimoniales que al final del mismo sigan formando parte del patrimonio del contribuyente ni tampoco el incremento patrimonial obtenido por hechos imponibles sujetos al impuesto de sucesiones y donaciones.
+
+3. Deducción del 30% de los gastos en escuelas infantiles, centros de educación infantil o personal contratado para el cuidado de hijos de 0 a 3 años, aplicable a contribuyentes que fijen su residencia habitual en pequeños municipios de La Rioja dentro del periodo impositivo, con el límite máximo de 600 euros por menor.
+
+Los contribuyentes que dentro del periodo impositivo fijen su residencia habitual en uno de los pequeños municipios de La Rioja detallados en el anexo I a esta ley, y mantengan su residencia en el mismo a fecha de devengo del impuesto, podrán deducir un 30% de las cantidades abonadas en escuelas infantiles, centros de educación infantil o personal contratado para el cuidado de hijos de 0 a 3 años, con el límite máximo de 600 euros por menor. En caso de declaraciones individuales, el importe de las cantidades abonadas y el límite máximo a deducir se prorratearán por partes iguales entre los progenitores con derecho a su aplicación.
+
+Para tener derecho a esta deducción, el o los progenitores deberán ejercer una actividad laboral, por cuenta propia o ajena, fuera del domicilio familiar, al menos durante el periodo en el que el menor se encuentre escolarizado o contratado el personal destinado a su cuidado. Además de ello, a fecha de devengo del impuesto deberán convivir con el menor y tener derecho al mínimo por descendientes regulado en el artículo 58 de la Ley 35/2006, de 28 de noviembre, del Impuesto sobre la Renta de las Personas Físicas.
+
+El menor deberá estar matriculado en una escuela o centro infantil de La Rioja, al menos la mitad de la jornada establecida, o bien deberá acreditarse la existencia de una persona con contrato laboral y alta en Seguridad Social en el epígrafe correspondiente a 'Empleados del hogar-Cuidador de familias' o similar para el cuidado de los menores.
+
+Solo podrán aplicarse esta deducción los contribuyentes cuya base liquidable general sometida a tributación, definida en el artículo 50 de la Ley 35/2006, de 28 de noviembre, del Impuesto sobre la Renta de las Personas Físicas y de modificación parcial de las leyes de los Impuestos sobre Sociedades, sobre la Renta de no Residentes y sobre el Patrimonio, no exceda de 18.030 euros en tributación individual o de 30.050 euros en tributación conjunta, siempre que la base liquidable del ahorro sometida a tributación, definida en el artículo 50 antes mencionado, no supere los 1.800 euros.
+
+A estos efectos se entenderán por gastos las cantidades satisfechas a escuelas o centros de educación infantil por la preinscripción y matrícula de dichos menores, la asistencia, en horario general y ampliado, y la alimentación, siempre que no tuvieran la consideración de rendimientos del trabajo en especie exentos por aplicación de lo dispuesto en las letras b) o d) del apartado 3 del artículo 42 de la Ley 35/2006, de 28 de noviembre, del Impuesto sobre la Renta de las Personas Físicas.
+
+La base de esta deducción tendrá como límite para cada hijo el importe total del gasto efectivo no subvencionado satisfecho en el ejercicio a la escuela o centro de educación infantil.
+
+4. Deducción de 300 euros por cada menor que haya convivido o conviva con el contribuyente dentro del periodo impositivo, en régimen de acogimiento familiar de urgencia, temporal o permanente, o guarda con fines de adopción, formalizado por el órgano judicial o administrativo competente en materia de menores de esta Comunidad Autónoma de La Rioja.
+
+Los contribuyentes con residencia en la Comunidad Autónoma de La Rioja que tengan en su domicilio un menor en régimen de acogimiento familiar de urgencia, temporal o permanente, o guarda con fines de adopción, formalizado por el órgano judicial o administrativo competente de la Comunidad Autónoma de La Rioja, podrán deducir la cantidad de 300 euros por cada uno de dichos menores. Si se optase por declaraciones individuales, cada uno de los contribuyentes con derecho a la deducción se aplicará el 50 % de la misma.
+
+Para tener derecho a esta deducción, los contribuyentes deberán convivir con el menor 183 o más días durante el periodo impositivo. Si el tiempo de convivencia durante el periodo impositivo fuese inferior a 183 días y superior a 90 días, la deducción será de 150 euros por cada menor acogido.
+
+Podrá aplicarse la deducción correspondiente el contribuyente que haya acogido durante el ejercicio a distintos menores, sin que la estancia de ninguno de ellos supere los 90 días, siempre que la suma de los periodos de los distintos acogimientos sí supere, al menos, dicho plazo.
+
+No procederá la deducción por acogimiento familiar cuando se hubiese producido la adopción del menor por la misma familia durante el periodo impositivo.
+
+5. Deducción de 100 euros mensuales por cada hijo de 0 a 3 años para aquellos contribuyentes que tengan su residencia habitual o trasladen la misma a pequeños municipios en el periodo impositivo, siempre que dicha residencia se mantenga durante un plazo de al menos 3 años consecutivos.
+
+Los contribuyentes que dentro del periodo impositivo tengan su residencia habitual o la trasladen a uno de los pequeños municipios de La Rioja detallados en el anexo I a esta ley, y mantengan su residencia en el mismo durante al menos 3 años consecutivos, podrán deducir 100 euros mensuales por cada hijo de 0 a 3 años.
+
+Para tener derecho a esta deducción, el o los progenitores deberán residir o trasladar su residencia dentro del periodo impositivo a estos municipios y mantener la misma durante un plazo continuado de al menos 3 años, contados desde el mes en que se inicie el derecho a la deducción. No se perderá el derecho a la deducción cuando, a pesar de no haber transcurrido dicho plazo, se produzca el fallecimiento del contribuyente o concurran circunstancias que necesariamente exijan el cambio de residencia, tales como separación matrimonial, traslado laboral, obtención de primer empleo o de empleo más ventajoso u otras análogas.
+
+La deducción será de 100 euros al mes por cada hijo de 0 a 3 años, siempre que el contribuyente tuviera derecho al mínimo por descendientes regulado en la normativa del impuesto sobre la renta de las personas físicas. Para aplicar la presente deducción, el último día de cada mes deberán concurrir estas dos circunstancias: residir en uno de los municipios mencionados y tener un hijo de 0 a 3 años con derecho a mínimo por descendientes. En el caso de presentación de declaraciones individuales, el importe de 100 euros mensuales se prorrateará por partes iguales entre los progenitores que cumplan los requisitos para tener derecho a ello.
+
+El incumplimiento de los requisitos mencionados y la no permanencia en el municipio de residencia durante el plazo establecido, excepto en los supuestos fijados en el segundo párrafo de este apartado 5, obligarán al contribuyente a devolver las deducciones indebidamente practicadas más los correspondientes intereses de demora, mediante regularización en la declaración del impuesto sobre la renta de las personas físicas del año en que se produzca el incumplimiento.
+
+6. Deducción por cada hijo de 0 a 3 años del 20% de los gastos en escuelas infantiles o centros de educación infantil de cualquier municipio de La Rioja, con el límite máximo de 600 euros por menor.
+
+Los contribuyentes con residencia habitual en La Rioja podrán deducir un 20% de los gastos de escolarización no subvencionados por cada hijo de 0 a 3 años matriculado en una escuela o centro de educación infantil de cualquier municipio de La Rioja, con el límite máximo de 600 euros por hijo. Para ello, a fecha de devengo del impuesto, deberán convivir con el menor y tener derecho al mínimo por descendientes regulado en el artículo 58 de la Ley 35/2006, de 28 de noviembre, del Impuesto sobre la Renta de las Personas Físicas.
+
+A estos efectos se entenderán por gastos de escolarización las cantidades satisfechas a escuelas o centros de educación infantil por la preinscripción y matrícula de dichos menores, la asistencia, en horario general y ampliado, y la alimentación, siempre que no estuvieran subvencionados y no tuvieran la consideración de rendimientos del trabajo en especie exentos por aplicación de lo dispuesto en las letras b) o d) del apartado 3 del artículo 42 de la Ley 35/2006, de 28 de noviembre, del Impuesto sobre la Renta de las Personas Físicas.
+
+La base de esta deducción tendrá como límite para cada hijo el importe total del gasto efectivo no subvencionado satisfecho en el ejercicio a la escuela o centro de educación infantil.
+
+Solo podrán aplicarse esta deducción los contribuyentes cuya base liquidable general sometida a tributación, definida en el artículo 50 de la Ley 35/2006, de 28 de noviembre, del Impuesto sobre la Renta de las Personas Físicas y de modificación parcial de las leyes de los Impuestos sobre Sociedades, sobre la Renta de no Residentes y sobre el Patrimonio, no exceda de 18.030 euros en tributación individual o de 30.050 euros en tributación conjunta, siempre que la base liquidable del ahorro sometida a tributación, definida en el artículo 50 antes mencionado, no supere los 1.800 euros.
+
+En el caso de progenitores con derecho a deducción por el mismo descendiente y que presenten declaraciones individuales, el importe se prorrateará por partes iguales entre ambos.
+
+7. Deducción por adquisición de vehículos eléctricos nuevos.
+
+1. Las adquisiciones de vehículos eléctricos nuevos darán derecho a practicar una deducción del 15 % del importe de aquellas, siempre que pertenezcan a alguna de las siguientes categorías definidas en la Directiva 2007/46/CE del Parlamento y del Consejo, de 5 de septiembre de 2007, y en el Reglamento (UE) 168/2013 del Parlamento y del Consejo, de 15 de enero de 2013:
+
+a) Turismos M1: Vehículos de motor concebidos y fabricados principalmente para el transporte de personas y su equipaje, que tengan, además del asiento del conductor, ocho plazas como máximo.
+
+b) Furgonetas o camiones ligeros N1: Vehículos de motor concebidos y fabricados principalmente para el transporte de mercancías cuya masa máxima no sea superior a 3,5 toneladas.
+
+c) Ciclomotores L1e: Vehículos de dos ruedas con una velocidad máxima por construcción no superior a 45 km/h y potencia continua nominal no superior a 4 kW.
+
+d) Triciclos L2e: Vehículos de tres ruedas con una velocidad máxima por construcción no superior a 45 km/h y potencia continua nominal no superior a 4 kW.
+
+e) Cuadriciclos ligeros L6e: Cuadriciclos ligeros cuya masa en vacío sea inferior o igual a 350 kg, no incluida la masa de las baterías, cuya velocidad máxima por construcción sea inferior o igual a 45 km/h, y potencia máxima inferior o igual a 4 kW.
+
+f) Cuadriciclos pesados L7e: Cuadriciclos cuya masa en vacío sea inferior o igual a 400 kg (550 kg para vehículos destinados al transporte de mercancías), no incluida la masa de las baterías, y potencia máxima inferior o igual a 15 kW.
+
+g) Motocicletas L3e: Vehículos de dos ruedas sin sidecar con un motor de cilindrada superior a 50 cm³ y/o con una velocidad máxima por construcción superior a 45 km/h.
+
+h) Categoría L5e: Vehículos de tres ruedas simétricas con un motor de cilindrada superior a 50 cm³ y/o con una velocidad máxima por construcción superior a 45 km/h.
+
+i) Bicicletas de pedaleo asistido por motor eléctrico.
+
+2. Para aplicar la deducción, los vehículos relacionados en el apartado anterior deberán cumplir los siguientes requisitos:
+
+a) Vehículos no afectos a actividades profesionales o empresariales del adquiriente.
+
+b) Vehículos pertenecientes a las categorías M y N:
+
+1.º Vehículos propulsados por motores de combustión interna que puedan utilizar combustibles fósiles alternativos homologados como GLP/Autogas, Gas Natural Comprimido (GNC), Gas Natural Licuado (GNL) o bifuel gasolina-gas.
+
+2.º Eléctricos puros (BEV).
+
+3.º Eléctricos de autonomía extendida (REEV), propulsados totalmente mediante motores eléctricos.
+
+c) Vehículos pertenecientes a la categoría L y bicicletas eléctricas: estar propulsados exclusivamente por motores eléctricos, y estar homologados como vehículos eléctricos.
+
+d) Vehículos cuyo importe de adquisición no supere los 50.000 euros.
+
+Además:
+
+a) Las motocicletas eléctricas (categorías L3e y L5e) deberán tener baterías de litio con una potencia igual o superior a 3 kW/h y una autonomía mínima en modo eléctrico de 70 km.
+
+b) Las bicicletas de pedaleo asistido por motor eléctrico deberán tener baterías de litio y cumplir con las prescripciones de las normas armonizadas que resulten de aplicación y en particular la Norma UNE-EN 15194:2009.
+
+El importe máximo deducible por declaración será de 300 euros para los vehículos detallados en el punto 1, apartados a) a h); y de 225 euros para los del apartado i). Asimismo, cada contribuyente solo podrá aplicar la deducción por un vehículo por periodo impositivo, debiendo imputarse en aquel en el que se formalice su matriculación.
+
+8. (Anulado)
+
+9. Deducción de gastos por acceso a Internet para los jóvenes emancipados.
+
+Los jóvenes que suscriban durante el ejercicio un contrato de acceso a Internet para su vivienda habitual podrán practicar una deducción del 30 % del importe de los gastos anuales facturados y pagados a las empresas suministradoras.
+
+La deducción se ampliará hasta el 40 % para aquellos contribuyentes jóvenes que constituyan unidades familiares monoparentales o tengan su residencia habitual en un municipio de los relacionados en el anexo I de la presente ley.
+
+Además, se deberán cumplir los siguientes requisitos:
+
+a) El contribuyente deberá disponer de la vivienda habitual en régimen de propiedad o arrendamiento.
+
+b) El contrato deberá suscribirse con una antelación mínima de 6 meses a la fecha de devengo del impuesto y deberá mantenerse, al menos, hasta dicha fecha.
+
+c) El contrato deberá constar a nombre del contribuyente con derecho a deducción.
+
+En el caso de que convivan en la misma vivienda habitual más de un contribuyente con derecho a la deducción, la misma será prorrateada entre todos ellos.
+
+A los efectos de la aplicación de la presente deducción, tendrá la consideración de joven aquel contribuyente que no haya cumplido los 36 años de edad a la finalización del periodo impositivo.
+
+Asimismo, se considerará vivienda habitual la regulada en el artículo 68.1.3.º de la Ley 35/2006, de 28 de noviembre, del Impuesto sobre la Renta, en su redacción vigente a 31 de diciembre de 2012; y en el artículo 54 del Real Decreto 439/2007, de 30 de marzo, por el que se aprueba el Reglamento del Impuesto sobre la Renta de las Personas Físicas y se modifica el Reglamento de Planes y Fondos de Pensiones, aprobado por Real Decreto 304/2004, de 20 de febrero, en su redacción vigente a 31 de diciembre de 2012, y en particular, en lo referente al concepto de vivienda habitual, plazo de ocupación y requisitos de permanencia en la misma, entre otros.
+
+Esta deducción podrá aplicarse una única vez por vivienda y por contribuyente, independientemente del régimen de ocupación de la misma.
+
+En ningún caso deberán estar vinculados a una actividad económica los titulares de los contratos y la vivienda mencionados en la presente deducción. Así, ninguno de los titulares del contrato de acceso a Internet podrá aplicar la deducción cuando uno de ellos realice en la vivienda una actividad económica, aunque también constituya su residencia habitual.
+
+Solo podrán aplicarse esta deducción los contribuyentes cuya base liquidable general sometida a tributación, definida en el artículo 50 de la Ley 35/2006, de 28 de noviembre, del Impuesto sobre la Renta de las Personas Físicas y de modificación parcial de las leyes de los Impuestos sobre Sociedades, sobre la Renta de no Residentes y sobre el Patrimonio, no exceda de 18.030 euros en tributación individual o de 30.050 euros en tributación conjunta, siempre que la base liquidable del ahorro sometida a tributación, definida en el artículo 50 antes mencionado, no supere los 1.800 euros.
+
+10. Deducción de gastos por suministro de luz y gas de uso doméstico para los jóvenes emancipados.
+
+Los jóvenes que suscriban durante el ejercicio un contrato de suministro eléctrico o de gas para su vivienda habitual, podrán practicar una deducción del 15% del importe de los gastos anuales facturados y pagados a las empresas suministradoras.
+
+La deducción se ampliará al 20% para aquellos contribuyentes jóvenes que tengan su residencia habitual en un municipio de los relacionados en el anexo I de la presente ley.
+
+La deducción se ampliará al 25% para contribuyentes jóvenes que constituyan unidades familiares monoparentales.
+
+Además, deberán cumplirse los siguientes requisitos:
+
+a) El contribuyente deberá disponer de la vivienda habitual en régimen de propiedad o arrendamiento.
+
+b) El o los contratos deberán suscribirse con una antelación mínima de 6 meses a la fecha de devengo del impuesto y deberán mantenerse, al menos, hasta dicha fecha.
+
+c) El o los contratos deberán constar a nombre del contribuyente con derecho a deducción.
+
+En el caso de que convivan en la misma vivienda habitual más de un contribuyente con derecho a la deducción, la misma será prorrateada entre todos ellos.
+
+A los efectos de la aplicación de la presente deducción, tendrá la consideración de joven aquel contribuyente que no haya cumplido los 36 años de edad a la finalización del periodo impositivo.
+
+Asimismo, se considerará vivienda habitual la regulada en el artículo 68.1.3.º de la Ley 35/2006, de 28 de noviembre, del Impuesto sobre la Renta, en su redacción vigente a 31 de diciembre de 2012; y en el artículo 54 del Real Decreto 439/2007, de 30 de marzo, por el que se aprueba el Reglamento del Impuesto sobre la Renta de las Personas Físicas y se modifica el Reglamento de Planes y Fondos de Pensiones, aprobado por Real Decreto 304/2004, de 20 de febrero, en su redacción vigente a 31 de diciembre de 2012, y en particular, en lo referente al concepto de vivienda habitual, plazo de ocupación y requisitos de permanencia en la misma, entre otros.
+
+Esta deducción podrá aplicarse una única vez por vivienda y por contribuyente, independientemente del régimen de ocupación de la citada vivienda.
+
+En ningún caso deberán estar vinculados a una actividad económica los titulares de los contratos y la vivienda mencionados en la presente deducción. Así, ninguno de los titulares de los contratos de suministro de luz y gas de uso doméstico podrá aplicar la deducción cuando uno de ellos realice en la vivienda una actividad económica, aunque también constituya su residencia habitual.
+
+Solo podrán aplicarse esta deducción los contribuyentes cuya base liquidable general sometida a tributación, definida en el artículo 50 de la Ley 35/2006, de 28 de noviembre, del Impuesto sobre la Renta de las Personas Físicas y de modificación parcial de las leyes de los Impuestos sobre Sociedades, sobre la Renta de no Residentes y sobre el Patrimonio, no exceda de 18.030 euros en tributación individual o de 30.050 euros en tributación conjunta, siempre que la base liquidable del ahorro sometida a tributación, definida en el artículo 50 antes mencionado, no supere los 1.800 euros.
+
+11. Deducción por inversión en vivienda habitual de jóvenes menores de 36 años.
+
+1. Los contribuyentes menores de 36 años a fecha de devengo del impuesto podrán deducir el 15 % de las cantidades satisfechas en el periodo de que se trate por la adquisición o rehabilitación de la vivienda situada en el territorio de la Comunidad Autónoma de La Rioja que constituya o vaya a constituir la residencia habitual del contribuyente. El concepto de adquisición será el definido en el artículo 58 bis de la presente ley.
+
+La base máxima de esta deducción será de 9.000 euros anuales y estará constituida por las cantidades satisfechas para la adquisición o rehabilitación de la vivienda, incluidos los gastos originados que hayan corrido a cargo del adquirente y, en el caso de financiación ajena, la amortización, los intereses, el coste de los instrumentos de cobertura del riesgo de tipo de interés variable de los préstamos hipotecarios regulados en el artículo decimonoveno de la Ley 36/2003, de 11 de noviembre, de medidas de reforma económica, y demás gastos derivados de la misma. En caso de aplicación de los citados instrumentos de cobertura, los intereses satisfechos por el contribuyente se minorarán en las cantidades obtenidas por la aplicación del citado instrumento.
+
+A estos efectos, la rehabilitación deberá cumplir las condiciones establecidas en la normativa del impuesto sobre la renta de las personas físicas, en su redacción vigente a 31 de diciembre de 2012.
+
+Cuando se adquiera una vivienda habitual habiendo disfrutado de la deducción por adquisición de otras viviendas habituales anteriores, no se podrá practicar deducción por la adquisición o rehabilitación de la nueva en tanto las cantidades invertidas en la misma no superen las invertidas en las anteriores, en la medida en que hubiesen sido objeto de deducción.
+
+Cuando la enajenación de una vivienda habitual hubiera generado una ganancia patrimonial exenta por reinversión, la base de deducción por la adquisición o rehabilitación de la nueva se minorará en el importe de la ganancia patrimonial a la que se aplique la exención por reinversión. En este caso, no se podrá practicar deducción por la adquisición de la nueva mientras las cantidades invertidas en la misma no superen tanto el precio de la anterior, en la medida en que haya sido objeto de deducción, como la ganancia patrimonial exenta por reinversión.
+
+2. Se entenderá por vivienda habitual aquella en la que el contribuyente resida durante un plazo continuado de tres años. No obstante, se entenderá que la vivienda tuvo aquel carácter cuando, a pesar de no haber transcurrido dicho plazo, se produzca el fallecimiento del contribuyente o concurran circunstancias que necesariamente exijan el cambio de vivienda, tales como separación matrimonial, traslado laboral, obtención de primer empleo o de empleo más ventajoso u otras análogas.
+
+3. La presente deducción será incompatible con las establecidas en los apartados a) y b) de la disposición transitoria 1.ª de la Ley 10/2017, de 27 de octubre, por la que se consolidan las disposiciones legales de la Comunidad Autónoma de la Rioja en materia de impuestos propios y tributos cedidos, para aquellos jóvenes que hubieran adquirido o rehabilitado su vivienda antes del día 1 de enero de 2013, los cuales seguirán aplicándose las previstas en la disposición transitoria 1.ª a) y b) antes mencionadas.
+
+4. Solo podrán aplicarse esta deducción los contribuyentes cuya base liquidable general sometida a tributación, definida en el artículo 50 de la Ley 35/2006, de 28 de noviembre, del Impuesto sobre la Renta de las Personas Físicas y de modificación parcial de las leyes de los Impuestos sobre Sociedades, sobre la Renta de no Residentes y sobre el Patrimonio, no exceda de 18.030 euros en tributación individual o de 30.050 euros en tributación conjunta, siempre que la base liquidable del ahorro sometida a tributación, definida en el artículo 50 antes mencionado, no supere los 1.800 euros.
+
+5. La aplicación de la deducción por inversión en vivienda, cualquiera que sea el contribuyente beneficiario de la medida, requerirá que el importe comprobado del patrimonio del contribuyente al finalizar el periodo de la imposición exceda del valor que arrojase su comprobación al comienzo del mismo al menos en la cuantía de las inversiones realizadas, sin computar los intereses y demás gastos de financiación.
+
+A estos efectos, no se computarán los incrementos o disminuciones de valor experimentados durante el periodo impositivo por los elementos patrimoniales que al final del mismo sigan formando parte del patrimonio del contribuyente ni tampoco el incremento patrimonial obtenido por hechos imponibles sujetos al impuesto de sucesiones y donaciones.
+
+12. Deducción por arrendamiento de vivienda habitual para contribuyentes menores de 36 años.
+
+Los contribuyentes menores de 36 años que durante el periodo impositivo satisfagan cantidades en concepto de alquiler de su vivienda habitual situada en la Comunidad Autónoma La Rioja podrán aplicar sobre la cuota íntegra autonómica alguna de las siguientes deducciones:
+
+El 10 % de las cantidades no subvencionadas satisfechas en el ejercicio, con el límite anual de 300 € por contrato de arrendamiento, tanto en tributación individual como en conjunta, con carácter general o, en su caso,
+
+El 20 % de las cantidades no subvencionadas satisfechas en el ejercicio, con el límite anual de 400 € por contrato de arrendamiento, tanto en tributación individual como en conjunta, siempre y cuando la vivienda habitual se encuentre situada en uno de los pequeños municipios enumerados en el anexo I de esta ley.
+
+Para ello deberán cumplirse los siguientes requisitos:
+
+1) Que el contribuyente no haya cumplido los 36 años de edad a la fecha de devengo del impuesto. En caso de tributación conjunta el requisito de la edad habrá de cumplirlo al menos uno de los cónyuges.
+
+2) Que se trate del arrendamiento de la vivienda habitual del contribuyente, ocupada efectivamente por el mismo y localizada en el territorio de la Comunidad Autónoma de La Rioja.
+
+3) Que el contribuyente sea titular de un contrato de arrendamiento por el cual se haya presentado el correspondiente modelo del impuesto sobre transmisiones patrimoniales y actos jurídicos documentados. En el supuesto de matrimonios en régimen de gananciales, la deducción corresponderá a los cónyuges por partes iguales, aunque el contrato de arrendamiento conste sólo a nombre de uno de ellos.
+
+4) Que el contribuyente no tenga derecho durante el mismo periodo impositivo a deducción alguna por inversión en vivienda habitual.
+
+5) Que la base liquidable general sometida a tributación del contribuyente, definida en el artículo 50 de la Ley 35/2006, de 28 de noviembre, del Impuesto sobre la Renta de las Personas Físicas y de modificación parcial de las leyes de los Impuestos sobre Sociedades, sobre la Renta de no Residentes y sobre el Patrimonio, no exceda de 18.030 euros en tributación individual o de 30.050 euros en tributación conjunta, siempre que la base liquidable del ahorro sometida a tributación, definida en dicho artículo 50, no supere los 1.800 euros.
+
+Cuando dos contribuyentes tengan derecho a la aplicación de la deducción, el importe total, sin exceder del límite establecido por contrato de arrendamiento, se prorrateará por partes iguales en la declaración de cada uno de ellos.
+
+La práctica de esta deducción quedará condicionada a su justificación documental.
+
+13. Deducción por adquisición de bicicletas de pedaleo no asistido.
+
+Las adquisiciones de bicicletas de pedaleo no asistido darán derecho a practicar una deducción del 15 % del importe de aquellas, con un límite máximo de 50 euros por vehículo y, a su vez, de 2 vehículos por unidad familiar. En el caso de matrimonios en régimen de gananciales que presenten declaraciones individuales, se prorrateará el importe de las deducciones por partes iguales.
+
+La práctica de esta deducción quedará condicionada a su justificación documental mediante la correspondiente factura.
+
+14. Deducción por donaciones irrevocables, puras y simples en materia de mecenazgo.
+
+a) Los contribuyentes podrán aplicar una deducción del 15 % de las cantidades donadas durante el ejercicio para la promoción y estímulo de las actividades previstas en el artículo 1 de la Ley 3/2021, de 28 de abril, de Mecenazgo de la Comunidad Autónoma de La Rioja, y recogidas en la Estrategia Regional de Mecenazgo.
+
+b) Los contribuyentes podrán aplicar una deducción del 15 % de las cantidades donadas durante el ejercicio para la investigación, conservación, restauración, rehabilitación, consolidación, difusión, exposición y adquisición de bienes ubicados en el territorio de la Comunidad Autónoma de La Rioja cuya titularidad sea de la Administración pública de la Comunidad Autónoma de La Rioja, y/o que hayan sido declarados expresa e individualizadamente bienes de interés cultural e inscritos como tales en el Inventario de Patrimonio Histórico de La Rioja.
+
+c) Las deducciones previstas en las letras a) y b) de este apartado 14 tendrán un límite conjunto de 500 euros anuales.
+
+A los efectos de aplicar la deducción prevista en dichas letras a) y b), se equiparan a las donaciones dinerarias las donaciones o aportaciones de medios materiales. El valor de las donaciones o aportaciones de medios materiales se calculará de conformidad con los criterios de valoración contenidos en el artículo 18 de la Ley 49/2002, de 23 de diciembre, de régimen fiscal de las entidades sin fines lucrativos y de los incentivos fiscales al mecenazgo.
+
+d) Los contribuyentes podrán aplicar una deducción del 20 % de las cantidades donadas durante el ejercicio a empresas culturales con fondos propios inferiores a 300.000 euros con domicilio fiscal en el territorio de la Comunidad Autónoma de La Rioja, para ser empleados en el desarrollo de las siguientes actividades:
+
+1.º La cinematografía, las artes audiovisuales y las artes multimedia.
+
+2.º Las artes escénicas, la música, la danza, el teatro y el circo.
+
+3.º Las artes plásticas o bellas artes, la fotografía y el diseño.
+
+4.º El libro, la lectura y las ediciones literarias, fonográficas y cinematográficas, en cualquier soporte o formato, incluyendo el libro y la lectura.
+
+5.º Las relacionadas con la investigación, documentación, conservación, restauración, recuperación, difusión y promoción del patrimonio cultural material e inmaterial de La Rioja.
+
+6.º El folclore y las tradiciones populares de La Rioja, especialmente la música popular y las danzas tradicionales.
+
+7.º Las artes aplicadas como la joyería y cerámica artesanal.
+
+El límite de la deducción aplicable por contribuyente será de 500 euros anuales.
+
+e) Los autores y creadores de bienes culturales y sus herederos podrán deducirse el 20 % del importe a que ascienda la valoración de los bienes culturales de calidad garantizada que sean donados, o sobre los que se constituya un derecho real de usufructo o depósito temporal sin contraprestación en favor de las instituciones culturales de la Comunidad Autónoma de La Rioja.
+
+El límite de la deducción aplicable por contribuyente será de 500 euros anuales.
+
+Corresponde a la consejería competente en materia de Cultura aceptar las citadas donaciones, usufructos y depósitos, según lo dispuesto en el artículo 50.2 de la Ley 11/2005, de 19 de octubre, de Patrimonio de la Comunidad Autónoma de La Rioja. Dicha valoración se llevará a cabo de conformidad con las reglas contenidas en el artículo 18 de la Ley 49/2002, de 23 de diciembre.
+
+f) Las deducciones establecidas en las letras a) y b) anteriores serán incompatibles con las deducciones reguladas en las letras d) y e).
+
+g) La suma de las deducciones de este apartado 14 no podrá exceder, en ningún caso, el límite del 30 % de la cuota íntegra autonómica del sujeto pasivo.
+
+h) Las personas y entidades beneficiarias de las distintas formas de mecenazgo a que se refiere el presente apartado deberán remitir a la consejería competente en materia de Hacienda información sobre las certificaciones emitidas de las donaciones y aportaciones deducibles percibidas durante cada año natural, en la que, además de sus datos de identificación, deberá constar la siguiente información referida a los donantes y aportantes:
+
+1.º Nombre y apellidos, razón o denominación social.
+
+2.º Número de identificación fiscal.
+
+3.º Importe de la donación o aportación. En caso de que sean en especie, valoración de lo donado o aportado.
+
+4.º Referencia a si la donación o aportación se percibe para los acontecimientos de excepcional interés regional a los que hace referencia el artículo 9 de la Ley de Mecenazgo de la Comunidad Autónoma de La Rioja.
+
+5.º Indicación de la deducción a la que da derecho el donativo.
+
+Esta información se presentará durante el mes de enero de cada año, en relación con las donaciones percibidas en el año inmediato anterior, y deberá presentarse en soporte directamente legible por ordenador o medios telemáticos, de acuerdo con las especificaciones aprobadas reglamentariamente.
+
+Las obligaciones derivadas de esta letra no se aplicarán en el caso de que ya sean objeto de declaración ante la Administración tributaria del Estado en cumplimiento de otra normativa de alcance estatal.
+
+A estos efectos, el Gobierno de La Rioja solicitará a la Agencia Estatal de Administración Tributaria el suministro de dicha información. Mientras dicho suministro de información no esté regulado, las personas y entidades beneficiarias de mecenazgo que hayan aportado la información exigida en esta disposición a la Administración tributaria del Estado, deberán aportar una copia de dicha declaración ante la Administración autonómica en la forma y plazos previstos reglamentariamente.
+
+15. Deducción de las cantidades destinadas a investigación, conservación, restauración, rehabilitación o consolidación de bienes que formen parte del patrimonio histórico de La Rioja.
+
+Los contribuyentes podrán aplicar una deducción del 15 % de las cantidades destinadas a investigación, conservación, restauración, rehabilitación o consolidación de bienes que sean de su titularidad en propiedad o en usufructo, que formen parte del patrimonio histórico de La Rioja y que estén inscritos en el Registro General del Patrimonio Cultural, Histórico y Artístico de La Rioja. No podrá aplicarse esta deducción a las cantidades destinadas a inversiones empresariales.
+
+El límite de la deducción aplicable por contribuyente será de 500 euros anuales.
+
+16. Límite a las deducciones de los apartados 14 y 15 anteriores e incompatibilidad.
+
+La cuota líquida autonómica no podrá arrojar un resultado negativo como consecuencia del resultado de las operaciones derivadas de la aplicación de las deducciones recogidas en los apartados 14 y 15 de este artículo.
+
+Las deducciones establecidas en este artículo resultarán incompatibles con el crédito fiscal a que se refiere la Ley de Mecenazgo de la Comunidad Autónoma de La Rioja, en tanto el referido crédito fiscal permanezca vigente.
+
+17. Deducción para fomentar el ejercicio físico y la práctica deportiva.
+
+Con efectos desde el 1 de enero de 2023, los gastos del contribuyente, del cónyuge y de aquellas personas que den derecho a la aplicación del mínimo personal y familiar en servicios relativos al ejercicio físico y la práctica deportiva darán derecho a una deducción del 30 % o del 100 % en el caso de mayores de 65 años y de quienes acrediten un grado de discapacidad igual o superior al 33 %. El límite máximo de esta deducción será 300 euros anuales.
+
+Cuando varios contribuyentes tengan derecho a la aplicación de esta deducción, las cantidades satisfechas y el límite de la misma se prorratearán por partes iguales.
+
+Exclusivamente darán derecho a esta deducción las cantidades desembolsadas por los siguientes servicios relativos al ejercicio físico y la práctica deportiva:
+
+a) Los prestados en gimnasios e instalaciones deportivas.
+
+b) Los prestados por las entidades inscritas en el Registro del Deporte de La Rioja.
+
+c) Las clases para la práctica del deporte o la educación física.
+
+d) Las licencias federativas emitidas por una federación riojana.
+
+Asimismo, será necesario que los servicios estén originados en el periodo impositivo y sean realizados en el ámbito territorial de La Rioja.
+
+Esta deducción quedará condicionada a su justificación documental mediante la correspondiente factura completa u ordinaria, en los términos previstos por la legislación sobre las obligaciones de facturación, sin que en ningún caso tenga tal condición la factura simplificada.
+
+18. Deducción destinada a los enfermos de ELA.
+
+Los gastos del contribuyente, del cónyuge, y de aquellas personas que den derecho a la aplicación del mínimo personal y familiar relacionados con el diagnóstico y tratamiento de la esclerosis lateral amiotrófica darán derecho a una deducción del 50 %. El límite máximo de esta deducción será 2.000 euros anuales.
+
+Cuando varios contribuyentes tengan derecho a la aplicación de esta deducción, las cantidades satisfechas y el límite de la misma se prorratearán por partes iguales.
+
+Exclusivamente darán derecho a esta deducción las cantidades desembolsadas por los siguientes conceptos:
+
+a) Los servicios prestados por profesionales sanitarios.
+
+b) Los tratamientos sanitarios prescritos por profesionales sanitarios.
+
+c) Los destinados a paliar los síntomas de la enfermedad.
+
+Esta deducción quedará condicionada a su justificación documental mediante la correspondiente factura completa u ordinaria, en los términos previstos por la legislación sobre las obligaciones de facturación, sin que en ningún caso tenga tal condición la factura simplificada.
+
+19. Deducción de cuotas satisfechas a organizaciones profesionales agrarias.
+
+Las cantidades abonadas a una organización profesional agraria, constituida al amparo de la Ley 19/1977, de 1 de abril, sobre regulación del derecho de asociación sindical, en concepto de cuotas, ya sean de inscripción, periódicas o extraordinarias, podrán ser deducidas de la cuota íntegra autonómica del impuesto con el límite de 100 euros anuales.
+
+En el supuesto de tributación conjunta, la cuantía de 100 euros de deducción podrá aplicarse por cada uno de los contribuyentes que cumplan los requisitos establecidos en este artículo para su disfrute.
+
+Esta deducción quedará condicionada a su justificación documental mediante certificación, emitida por la organización profesional agraria, de las cuotas satisfechas anualmente.
+
+20. Deducción por enfermedad celiaca diagnosticada.
+
+a) Los contribuyentes podrán aplicar en la cuota íntegra autonómica del impuesto sobre la renta de las personas físicas una deducción de 250 euros por cada persona integrante de su unidad familiar que tenga enfermedad celiaca diagnosticada.
+
+b) A los exclusivos efectos de esta deducción, se consideran personas integrantes de la unidad familiar del contribuyente al propio contribuyente, su cónyuge y aquellas personas que le den derecho a la aplicación del mínimo por ascendientes o descendientes regulado en la normativa estatal del impuesto sobre la renta de las personas físicas.
+
+c) Cuando dos o más contribuyentes tengan derecho a la aplicación de la deducción por razón de una misma persona, su importe se distribuirá por partes iguales.
+
+d) La condición de enfermedad celiaca deberá acreditarse mediante certificado médico que recoja el diagnóstico definitivo conforme a los criterios reconocidos por la comunidad científica. Dicho certificado deberá ser emitido por médico en activo en el que conste su identificación completa, incluido número de colegiado y especialidad, la fecha de emisión y de diagnóstico.
+
+> Téngase en cuenta que el apartado 20 tiene efectos retroactivos desde el 1 de enero de 2025, según establece la disposición final única.2 de la citada ley.
+
+> Téngase en cuenta que esta modificación entra en vigor el 1 de enero de 2023, según establece la disposición final única de la citada Ley.
+
+> Téngase en cuenta que la deducción prevista en el apartado 14.a) será aplicable desde el 1 de enero de 2020 para los donativos realizados a la Comunidad Autónoma de La Rioja para paliar los efectos de la COVID-19, según determina la disposición final 3.2 de la citada Ley.
+
+> Téngase en cuenta que esta modificación entra en vigor desde el 1 de enero de 2020, según establece la disposición final única de la citada Ley.
+
+> Téngase en cuenta que esta modificación entra en vigor desde el 1 de enero de 2019, según establece la disposición final única de la citada Ley.
+
+<!-- da-2 · vigente desde 01-01-2025 · BOE-A-2025-1480 -->
+
+### Disposición adicional segunda. Deducción para paliar la subida de intereses de los préstamos hipotecarios destinados a la adquisición de vivienda habitual.
+
+Durante los ejercicios 2023, 2024 y 2025 los contribuyentes que hubieran adquirido su vivienda habitual a partir del 1 de enero de 2013 en el territorio de la Comunidad Autónoma podrán deducir el 15 % de las cantidades dedicadas en el ejercicio al pago de los intereses de préstamos o créditos hipotecarios destinados a su financiación. La base máxima de esta deducción será de 5.000 euros anuales por vivienda habitual.
+
+Se minorarán de la base de la deducción las cantidades obtenidas por la aplicación de instrumentos de cobertura del riesgo de tipo de interés variable de los préstamos hipotecarios.
+
+A estos efectos, se considera vivienda habitual la edificación en la que el contribuyente resida de manera efectiva durante el mayor número de días en el ejercicio. La rehabilitación y la adecuación por razón de discapacidad, definidas en la normativa del impuesto sobre la renta de las personas físicas, en su redacción vigente a 31 de diciembre de 2012, se equiparan a la adquisición.
+
+Esta deducción será incompatible con las relacionadas en los apartados 2 y 11 del artículo 32 de la Ley 10/2017, de 27 de octubre, por la que se consolidan las disposiciones legales de la Comunidad Autónoma de La Rioja en materia de impuestos propios y tributos cedidos, y en la disposición transitoria decimoctava, en materia de deducción por inversión en vivienda habitual, de la Ley 35/2006, de 28 de noviembre, del Impuesto sobre la Renta de las Personas Físicas y de modificación parcial de las leyes de los Impuestos sobre Sociedades, sobre la Renta de no Residentes y sobre el Patrimonio.
+
+> Téngase en cuenta que esta modificación entra en vigor el 1 de enero de 2023, según establece la disposición final única de la citada Ley.
+
+<!-- da-3 · vigente desde 22-07-2025 · BOE-A-2025-16835 -->
+
+### Disposición adicional tercera. Incompatibilidad de las deducciones autonómica y estatal por adquisición de vehículo eléctrico.
+
+Con efectos desde el 1 de enero de 2024 la deducción prevista en el artículo 32.7 de esta ley, excepto para los vehículos comprendidos en los párrafos b), c), d), i) del apartado 1, no será de aplicación en tanto esté vigente la deducción por la adquisición de vehículos eléctricos “enchufables” y de pila de combustible y puntos de recarga, prevista en la disposición adicional quincuagésima octava de la Ley 35/2006, de 28 de noviembre, del Impuesto sobre la Renta de las Personas Físicas y de modificación parcial de las leyes de los Impuestos sobre Sociedades, sobre la Renta de no Residentes y sobre el Patrimonio.

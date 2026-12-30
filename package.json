@@ -12,7 +12,8 @@
     "dev": "next dev",
     "build": "next build",
     "test": "vitest run",
-    "lint": "eslint ."
+    "lint": "eslint .",
+    "normas": "node scripts/normas.mjs"
   },
   "dependencies": {
     "decimal.js": "^10.6.0",

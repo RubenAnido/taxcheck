@@ -1,0 +1,27 @@
+[
+  { "id": "andalucia", "nombre": "Andalucía", "boe": "BOE-A-2021-17915", "extra": ["a2", "a3", "a4", "a5", "a6", "a8"] },
+  { "id": "aragon", "nombre": "Aragón", "boe": "BOA-d-2005-90006", "extra": ["da-4"] },
+  { "id": "asturias", "nombre": "Principado de Asturias", "boe": "BOE-A-2015-945" },
+  { "id": "baleares", "nombre": "Illes Balears", "boe": "BOE-A-2014-6925" },
+  { "id": "canarias", "nombre": "Canarias", "boe": "BOC-j-2009-90008" },
+  { "id": "cantabria", "nombre": "Cantabria", "boe": "BOCT-c-2008-90028", "extra": ["a2", "da-3"] },
+  { "id": "castilla-la-mancha", "nombre": "Castilla-La Mancha", "boe": "BOE-A-2014-1368" },
+  { "id": "castilla-y-leon", "nombre": "Castilla y León", "boe": "BOCL-h-2013-90254" },
+  { "id": "cataluna", "nombre": "Cataluña", "boe": "BOE-A-2024-6951" },
+  { "id": "extremadura", "nombre": "Extremadura", "boe": "BOE-A-2018-8159", "extra": ["da-5"] },
+  { "id": "galicia", "nombre": "Galicia", "boe": "BOE-A-2011-18161", "extra": ["a3", "a3-2"] },
+  { "id": "la-rioja", "nombre": "La Rioja", "boe": "BOE-A-2017-13750", "extra": ["da-2", "da-3"] },
+  { "id": "madrid", "nombre": "Comunidad de Madrid", "boe": "BOCM-m-2010-90068" },
+  { "id": "murcia", "nombre": "Región de Murcia", "boe": "BOE-A-2011-10542" },
+  { "id": "comunitat-valenciana", "nombre": "Comunitat Valenciana", "boe": "BOE-A-1998-8202" },
+  {
+    "id": "estado-irpf",
+    "nombre": "Estado: IRPF",
+    "boe": "BOE-A-2006-20764",
+    "articulos": ["7", "17", "18", "19", "20", "21", "25", "26", "42", "43", "46", "48", "49", "51", "52", "56", "57", "58", "59", "60", "61", "63", "64", "66", "67", "68", "69", "75", "76", "77", "78", "79", "80", "81", "81 bis", "82", "83", "84", "85", "96", "97"],
+    "disposiciones": ["adicional sexagésima primera", "adicional cuadragésima octava", "transitoria decimoctava", "transitoria decimoquinta"]
+  },
+  { "id": "estado-reglamento-irpf", "nombre": "Estado: reglamento del IRPF", "boe": "BOE-A-2007-6820", "articulos": ["9", "10", "11", "12", "53", "60", "60 bis", "61", "80", "81", "82", "83", "84", "85", "85 bis", "86", "87", "88"] },
+  { "id": "estado-financiacion", "nombre": "Estado: reparto del IRPF", "boe": "BOE-A-2009-20375", "articulos": ["26", "30", "46"] },
+  { "id": "estado-cotizacion-2026", "nombre": "Estado: cotización de 2026", "boe": "BOE-A-2026-7296", "todo": true }
+]
