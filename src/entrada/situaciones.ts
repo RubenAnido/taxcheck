@@ -42,7 +42,7 @@ export const SITUACIONES: Situacion[] = [
   },
   {
     id: "ahorro",
-    etiqueta: "Intereses, dividendos, o venta de acciones, fondos o una casa",
+    etiqueta: "Intereses, dividendos, o venta de acciones, fondos, criptomonedas o una casa",
     efecto: "depende",
     porQue: "las ganancias pagan impuesto, pero puede que ya te retuvieran una parte.",
   },

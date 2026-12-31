@@ -143,7 +143,7 @@ Cada entrega se puede publicar y usar por sí sola. Las explicaciones y los avis
 
 Junto a cada importe, una ayuda dice dónde encontrarlo en el certificado de retenciones.
 
-**Otras situaciones que se preguntan:** intereses, dividendos o ventas; ingresos por alquilar; segunda vivienda; plan de pensiones; hipoteca con derecho a la antigua deducción por vivienda; donativos; indemnizaciones; discapacidad o ascendientes a cargo. Si se marca alguna, el resultado lleva un aviso que dice si probablemente mejora, empeora o puede cambiar en los dos sentidos.
+**Otras situaciones que se preguntan:** intereses, dividendos o ventas, también de criptomonedas; ingresos por alquilar; segunda vivienda; plan de pensiones; hipoteca con derecho a la antigua deducción por vivienda; donativos; indemnizaciones; discapacidad o ascendientes a cargo. Si se marca alguna, el resultado lleva un aviso que dice si probablemente mejora, empeora o puede cambiar en los dos sentidos.
 
 ### Qué se muestra
 
@@ -206,6 +206,23 @@ Junto a cada importe, una ayuda dice dónde encontrarlo en el certificado de ret
 **Entrega 8, Ceuta y Melilla.** Se aplica la deducción del 60 % en la declaración y la reducción equivalente en la retención.
 
 **Guardar los datos.** Desde la entrega 3 se podrán guardar en el navegador, si la persona lo pide, y descargar, cargar y borrar en un fichero.
+
+### Fase 2: préstamo, hipoteca o anticipo de la empresa
+
+Hasta entonces, la web pide el importe que figura en el certificado de retenciones. En la fase 2 lo calculará.
+
+- **Cuenta, mes a mes:** capital pendiente × (tipo de referencia − tipo pagado) / 12. Si el tipo pagado no es inferior al de referencia, la especie es cero.
+- **Tipo de referencia por defecto:** el interés legal del dinero (LIRPF, art. 43.1.1.º c).
+- **Si la empresa se dedica a prestar dinero:** el valor no puede ser inferior al precio ofertado al público (letra f). Se podrá escribir otro tipo.
+- **Admite** cambios de tipo durante el año y anticipos sin intereses.
+- **Ejemplo:** 100.000 € pendientes al 1 %. Con una referencia del 2,5 % son 125 € al mes; con el 3,25 %, 187,50 €.
+
+Por comprobar antes de programarlo:
+
+- El interés legal de cada año, en su norma. Para 2026, el manual de la AEAT de la renta de 2025 da el 3,25 %, prorrogado mientras no haya presupuestos nuevos.
+- Cómo se aplican al préstamo los descuentos «ordinarios o comunes» que la letra f) permite restar del precio ofertado, con su límite del 15 % y 1.000 € al año. Leer completa la consulta vinculante V1041-25.
+- Los préstamos anteriores a 1992, que el mismo manual excluye.
+- El ingreso a cuenta, que se suma al valor si la empresa no lo descuenta (art. 43.2).
 
 ## 7. Reglas del cálculo
 

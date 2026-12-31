@@ -126,8 +126,18 @@ export function Pagador({ pagador, numero, errores, alCambiar, alQuitar }: Props
           className="mt-7 rounded-md border border-stone-400 p-4"
         >
           <summary className="cursor-pointer font-semibold focus-visible:outline-3 focus-visible:outline-teal-700">
-            También cobré en especie: seguro, coche, vivienda…
+            También cobré en especie: seguro, coche, vivienda, préstamo, hipoteca o anticipo de mi
+            empresa…
           </summary>
+          <p className="mt-4">
+            Un préstamo, una hipoteca o un anticipo de tu empresa sin intereses, o con un interés más
+            bajo de lo normal, también es sueldo en especie. No cuenta el dinero prestado, sino los
+            intereses que te ahorras.
+          </p>
+          <p className="mt-3">
+            El importe está en el certificado de retenciones. Si tuviste algo de esto y lo dejas vacío,
+            lo normal es que el resultado te salga mejor de lo real.
+          </p>
           <div className="mt-5 space-y-7">{ESPECIE.map((c) => pintar(c, true))}</div>
         </details>
       )}
