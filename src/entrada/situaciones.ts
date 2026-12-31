@@ -41,10 +41,10 @@ export const SITUACIONES: Situacion[] = [
     porQue: "una parte se resta del impuesto.",
   },
   {
-    id: "ventas",
-    etiqueta: "Venta de acciones, fondos, criptomonedas o una casa",
+    id: "venta-casa",
+    etiqueta: "Venta de una casa",
     efecto: "depende",
-    porQue: "las ganancias pagan impuesto, pero puede que ya te retuvieran una parte. Las pérdidas pueden rebajarlo.",
+    porQue: "la ganancia paga impuesto, salvo en algunos casos, como comprar otra vivienda habitual. Una pérdida puede rebajarlo.",
   },
   {
     id: "extranjero",

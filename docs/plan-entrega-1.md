@@ -87,6 +87,15 @@ Los pasos 1 a 10 no publican nada.
 - **El mínimo que sobra** del sueldo rebaja el impuesto del ahorro (art. 56.2).
 - **Sin calcular.** Lo pagado a otro país por dividendos, y tener más gastos que ingresos. Las letras del Tesoro no llevan retención y tienen otro límite para declarar (1.000 €): la web lo avisa.
 
+### Ventas de acciones, fondos y criptomonedas
+
+- **Se piden totales,** no cada operación. El formulario explica cómo se calcula cada ganancia y cuándo se aplaza una pérdida por recompra.
+- **Contraste.** 15 casos de 2025 coinciden con el simulador. Se han escrito todos como fondos; las acciones y criptomonedas usan la misma cuenta, pero no se han probado en sus propias ventanas.
+- **Pérdidas.** Se restan sin límite de las ganancias y hasta el 25 % de los intereses y dividendos. Ese tope es común a las de este año y las anteriores (art. 49 y casilla 0439 y siguientes).
+- **El límite de 6.500 €.** El simulador resta enteras las pérdidas del año, sin el tope del 25 %, y no resta las de años anteriores. La ley no lo aclara.
+- **Obligación de declarar.** Vender con pérdidas, o con ganancias sin retención, obliga a declarar, salvo con menos de 1.000 € en total y pérdidas de menos de 500 €. Lo dice el manual de la renta de 2025 (capítulo 1).
+- **Sin calcular.** Venta de una casa, compras anteriores a 1995 con reducción, y saldos negativos de intereses y dividendos de otros años.
+
 ### Privacidad
 
 - **El navegador bloquea los envíos.** La web publicada lleva una política de seguridad (CSP) que impide enviar datos a otras webs o cargar algo de ellas. No se aplica con `npm run dev`.

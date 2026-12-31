@@ -21,9 +21,9 @@ Al terminar la fase 1, una persona podrá responder a estas preguntas:
 | Asalariados del Régimen General | Autónomos, funcionarios de mutualidad, empleados de hogar, sector agrario, artistas |
 | Las 15 comunidades de régimen común, Ceuta y Melilla | País Vasco y Navarra (fase 4) |
 | Sueldo, pagas extra, bonus, cambios de sueldo, atrasos | Hipoteca o anticipo de empleado, permiso por nacimiento, despido y cálculo del paro (fase 2). El paro ya cobrado sí se puede declarar como un pagador más |
-| Varios pagadores, a la vez o uno tras otro | Ventas de acciones y fondos, ingresos por alquilar y planes de pensiones (fase 3) |
+| Varios pagadores, a la vez o uno tras otro | Venta de una casa, ingresos por alquilar y planes de pensiones (fase 3) |
 | Hijos, ascendientes, edad y discapacidad | Deducciones autonómicas (fase 3) |
-| Intereses y dividendos | Deducciones poco frecuentes |
+| Intereses, dividendos y ventas de acciones, fondos y criptomonedas | Deducciones poco frecuentes |
 | Deducción estatal por el alquiler de la vivienda habitual | Hipoteca con la antigua deducción por vivienda |
 | Seguro médico y otras retribuciones en especie sencillas | Residentes en el extranjero y regímenes especiales |
 | Declaración individual y conjunta | Presentar la declaración |
@@ -139,12 +139,13 @@ Cada entrega se puede publicar y usar por sí sola. Las explicaciones y los avis
 | Por cada pagador: importes | Retribución en dinero, retribución en especie con su ingreso a cuenta, Seguridad Social e IRPF retenido |
 | Hijos | Año de nacimiento y si el mínimo se aplica entero o a medias |
 | Ahorros | Intereses y dividendos en bruto, gastos de administración y depósito, y retención |
+| Ventas | Total ganado con fondos y con acciones y criptomonedas, total perdido, pérdidas de los cuatro años anteriores y retención |
 | Alquiler | Lo pagado en 2026 por la vivienda habitual y si se cumplen los requisitos |
 | Otras situaciones | Lista para marcar, solo para avisar de lo que no se calcula |
 
 Junto a cada importe, una ayuda dice dónde encontrarlo en el certificado de retenciones.
 
-**Otras situaciones que se preguntan:** ventas, también de criptomonedas; dividendos de empresas extranjeras; ingresos por alquilar; segunda vivienda; plan de pensiones; hipoteca con derecho a la antigua deducción por vivienda; donativos; indemnizaciones; discapacidad o ascendientes a cargo. Si se marca alguna, el resultado lleva un aviso que dice si probablemente mejora, empeora o puede cambiar en los dos sentidos.
+**Otras situaciones que se preguntan:** venta de una casa; dividendos de empresas extranjeras; ingresos por alquilar; segunda vivienda; plan de pensiones; hipoteca con derecho a la antigua deducción por vivienda; donativos; indemnizaciones; discapacidad o ascendientes a cargo. Si se marca alguna, el resultado lleva un aviso que dice si probablemente mejora, empeora o puede cambiar en los dos sentidos.
 
 ### Qué se muestra
 
@@ -307,7 +308,7 @@ Resumen de lo que condiciona el alcance. Los importes de los ficheros de valores
 | Primera entrega | **Decidido:** renta de 2026 | Hecho |
 | Año 2025 | **Decidido:** solo para probar el motor; no se ofrece al público | Hecho |
 | Intereses y dividendos | **Decidido el 31-12-2026:** se adelantan, antes que la declaración conjunta | Hecho |
-| Ventas de acciones, fondos y criptomonedas | Adelantarlas de la fase 3, pidiendo solo la ganancia o pérdida total | Después de los intereses |
+| Ventas de acciones, fondos y criptomonedas | **Decidido el 31-12-2026:** se adelantan de la fase 3, pidiendo solo la ganancia o pérdida total | Hecho |
 | Deducción estatal por alquiler | **Decidido:** en la entrega 1 | Hecho |
 | Comparar con una nómina real | Decidirlo al preparar la entrega 5 | Más adelante |
 | Tecnología | **Decidido:** Next.js con exportación estática, TypeScript, Tailwind y Vitest | Hecho |

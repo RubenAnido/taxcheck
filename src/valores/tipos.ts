@@ -57,6 +57,14 @@ export interface ValoresEstado {
     tramos: Tramo[];
     fuentes: Fuente[];
   };
+  /** Ventas con pérdidas (LIRPF, art. 49). */
+  perdidas: {
+    /** Qué porcentaje de los intereses y dividendos pueden rebajar. */
+    limite: Decimal;
+    /** Años que hay para aprovechar lo que sobre. */
+    anos: number;
+    fuente: Fuente;
+  };
   minimoContribuyente: MinimoContribuyente;
   minimoHijos: MinimoHijos;
   /** Condiciones para que un hijo dé derecho al mínimo. */
@@ -115,8 +123,12 @@ export interface ValoresEstado {
     /** Límite si el segundo pagador y los siguientes superan `otrosPagadores`. */
     limiteVariosPagadores: Decimal;
     otrosPagadores: Decimal;
-    /** Límite de intereses y dividendos, sin descontar gastos. */
+    /** Límite de intereses, dividendos y ganancias con retención, sin descontar gastos. */
     ahorro: Decimal;
+    /** Con ventas sin retención solo se libra quien no pasa de esto en total... */
+    rentasMinimas: Decimal;
+    /** ...y pierde menos de esto. */
+    perdidasMinimas: Decimal;
     fuente: Fuente;
   };
   /** Norma que dice cómo calcula cada pagador su retención. */

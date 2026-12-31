@@ -387,6 +387,230 @@ b) Cuando se trate de rendimientos derivados de la prestación de asistencia té
 
 La cuantía del rendimiento neto a que se refiere este apartado sobre la que se aplicará la citada reducción no podrá superar el importe de 300.000 euros anuales.
 
+<!-- a33 · vigente desde 01-01-2015 · BOE-A-2014-12327 -->
+
+### Artículo 33. Concepto.
+
+1. Son ganancias y pérdidas patrimoniales las variaciones en el valor del patrimonio del contribuyente que se pongan de manifiesto con ocasión de cualquier alteración en la composición de aquél, salvo que por esta Ley se califiquen como rendimientos.
+
+2. Se estimará que no existe alteración en la composición del patrimonio:
+
+a) En los supuestos de división de la cosa común.
+
+b) En la disolución de la sociedad de gananciales o en la extinción del régimen económico matrimonial de participación.
+
+c) En la disolución de comunidades de bienes o en los casos de separación de comuneros.
+
+Los supuestos a que se refiere este apartado no podrán dar lugar, en ningún caso, a la actualización de los valores de los bienes o derechos recibidos.
+
+3. Se estimará que no existe ganancia o pérdida patrimonial en los siguientes supuestos:
+
+a) En reducciones del capital. Cuando la reducción de capital, cualquiera que sea su finalidad, dé lugar a la amortización de valores o participaciones, se considerarán amortizadas las adquiridas en primer lugar, y su valor de adquisición se distribuirá proporcionalmente entre los restantes valores homogéneos que permanezcan en el patrimonio del contribuyente.
+
+Cuando la reducción de capital no afecte por igual a todos los valores o participaciones propiedad del contribuyente, se entenderá referida a las adquiridas en primer lugar. Cuando la reducción de capital tenga por finalidad la devolución de aportaciones, el importe de ésta o el valor normal de mercado de los bienes o derechos percibidos minorará el valor de adquisición de los valores o participaciones afectadas, de acuerdo con las reglas del párrafo anterior, hasta su anulación. El exceso que pudiera resultar se integrará como rendimiento del capital mobiliario procedente de la participación en los fondos propios de cualquier tipo de entidad, en la forma prevista para la distribución de la prima de emisión, salvo que dicha reducción de capital proceda de beneficios no distribuidos, en cuyo caso la totalidad de las cantidades percibidas por este concepto tributará de acuerdo con lo previsto en la letra a) del artículo 25.1 de esta Ley. A estos efectos, se considerará que las reducciones de capital, cualquiera que sea su finalidad, afectan en primer lugar a la parte del capital social que no provenga de beneficios no distribuidos, hasta su anulación.
+
+No obstante lo dispuesto en el párrafo anterior, en el caso de reducción de capital que tenga por finalidad la devolución de aportaciones y no proceda de beneficios no distribuidos, correspondiente a valores no admitidos a negociación en alguno de los mercados regulados de valores definidos en la Directiva 2004/39/CE del Parlamento Europeo y del Consejo, de 21 de abril de 2004, relativa a los mercados de instrumentos financieros, y representativos de la participación en fondos propios de sociedades o entidades, cuando la diferencia entre el valor de los fondos propios de las acciones o participaciones correspondiente al último ejercicio cerrado con anterioridad a la fecha de la reducción de capital y su valor de adquisición sea positiva, el importe obtenido o el valor normal de mercado de los bienes o derechos recibidos se considerará rendimiento del capital mobiliario con el límite de la citada diferencia positiva.
+
+A estos efectos, el valor de los fondos propios a que se refiere el párrafo anterior se minorará en el importe de los beneficios repartidos con anterioridad a la fecha de la reducción de capital, procedentes de reservas incluidas en los citados fondos propios, así como en el importe de las reservas legalmente indisponibles incluidas en dichos fondos propios que se hubieran generado con posterioridad a la adquisición de las acciones o participaciones.
+
+El exceso sobre el citado límite minorará el valor de adquisición de las acciones o participaciones conforme a lo dispuesto en el segundo párrafo de esta letra a).
+
+Cuando por aplicación de lo dispuesto en el párrafo tercero de esta letra a) la reducción de capital hubiera determinado el cómputo como rendimiento del capital mobiliario de la totalidad o parte del importe obtenido o del valor normal de mercado de los bienes o derechos recibidos, y con posterioridad el contribuyente obtuviera dividendos o participaciones en beneficios conforme al artículo 25.1 a) de esta Ley procedentes de la misma entidad en relación con acciones o participaciones que hubieran permanecido en su patrimonio desde la reducción de capital, el importe obtenido de los dividendos o participaciones en beneficios minorará, con el límite de los rendimientos del capital mobiliario previamente computados que correspondan a las citadas acciones o participaciones, el valor de adquisición de las mismas conforme a lo dispuesto en el segundo párrafo de esta letra a).
+
+b) Con ocasión de transmisiones lucrativas por causa de muerte del contribuyente.
+
+c) Con ocasión de las transmisiones lucrativas de empresas o participaciones a las que se refiere el apartado 6 del artículo 20 de la Ley 29/1987, de 18 de diciembre, del Impuesto sobre Sucesiones y Donaciones.
+
+Los elementos patrimoniales que se afecten por el contribuyente a la actividad económica con posterioridad a su adquisición deberán haber estado afectos ininterrumpidamente durante, al menos, los cinco años anteriores a la fecha de la transmisión.
+
+d) En la extinción del régimen económico matrimonial de separación de bienes, cuando por imposición legal o resolución judicial se produzcan compensaciones, dinerarias o mediante la adjudicación de bienes, por causa distinta de la pensión compensatoria entre cónyuges.
+
+Las compensaciones a que se refiere esta letra d) no darán derecho a reducir la base imponible del pagador ni constituirá renta para el perceptor.
+
+El supuesto al que se refiere esta letra d) no podrá dar lugar, en ningún caso, a las actualizaciones de los valores de los bienes o derechos adjudicados.
+
+e) Con ocasión de las aportaciones a los patrimonios protegidos constituidos a favor de personas con discapacidad.
+
+4. Estarán exentas del Impuesto las ganancias patrimoniales que se pongan de manifiesto:
+
+a) Con ocasión de las donaciones que se efectúen a las entidades citadas en el artículo 68.3 de esta Ley.
+
+b) Con ocasión de la transmisión de su vivienda habitual por mayores de 65 años o por personas en situación de dependencia severa o de gran dependencia de conformidad con la Ley de promoción de la autonomía personal y atención a las personas en situación de dependencia.
+
+c) Con ocasión del pago previsto en el artículo 97.3 de esta Ley y de las deudas tributarias a que se refiere el artículo 73 de la Ley 16/1985, de 25 de junio, del Patrimonio Histórico Español.
+
+d) Con ocasión de la dación en pago de la vivienda habitual del deudor o garante del deudor, para la cancelación de deudas garantizadas con hipoteca que recaiga sobre la misma, contraídas con entidades de crédito o de cualquier otra entidad que, de manera profesional, realice la actividad de concesión de préstamos o créditos hipotecarios.
+
+Asimismo estarán exentas las ganancias patrimoniales que se pongan de manifiesto con ocasión de la transmisión de la vivienda en que concurran los requisitos anteriores, realizada en ejecuciones hipotecarias judiciales o notariales.
+
+En todo caso será necesario que el propietario de la vivienda habitual no disponga de otros bienes o derechos en cuantía suficiente para satisfacer la totalidad de la deuda y evitar la enajenación de la vivienda.
+
+5. No se computarán como pérdidas patrimoniales las siguientes:
+
+a) Las no justificadas.
+
+b) Las debidas al consumo.
+
+c) Las debidas a transmisiones lucrativas por actos ínter vivos o a liberalidades.
+
+d) Las debidas a pérdidas en el juego obtenidas en el período impositivo que excedan de las ganancias obtenidas en el juego en el mismo período.
+
+En ningún caso se computarán las pérdidas derivadas de la participación en los juegos a los que se refiere la disposición adicional trigésima tercera de esta Ley.
+
+e) Las derivadas de las transmisiones de elementos patrimoniales, cuando el transmitente vuelva a adquirirlos dentro del año siguiente a la fecha de dicha transmisión.
+
+Esta pérdida patrimonial se integrará cuando se produzca la posterior transmisión del elemento patrimonial.
+
+f) Las derivadas de las transmisiones de valores o participaciones admitidos a negociación en alguno de los mercados secundarios oficiales de valores definidos en la Directiva 2004/39/CE del Parlamento Europeo y del Consejo de 21 de abril de 2004 relativa a los mercados de instrumentos financieros, cuando el contribuyente hubiera adquirido valores homogéneos dentro de los dos meses anteriores o posteriores a dichas transmisiones.
+
+g) Las derivadas de las transmisiones de valores o participaciones no admitidos a negociación en alguno de los mercados secundarios oficiales de valores definidos en la Directiva 2004/39/CE del Parlamento Europeo y del Consejo de 21 de abril de 2004 relativa a los mercados de instrumentos financieros, cuando el contribuyente hubiera adquirido valores homogéneos en el año anterior o posterior a dichas transmisiones.
+
+En los casos previstos en los párrafos f) y g) anteriores, las pérdidas patrimoniales se integrarán a medida que se transmitan los valores o participaciones que permanezcan en el patrimonio del contribuyente.
+
+> Téngase en cuenta que este apartado ya fue añadido por el Real Decreto-ley 8/2014.
+
+<!-- a34 · vigente desde 01-01-2007 · BOE-A-2006-20764 -->
+
+### Artículo 34. Importe de las ganancias o pérdidas patrimoniales. Norma general.
+
+1. El importe de las ganancias o pérdidas patrimoniales será:
+
+a) En el supuesto de transmisión onerosa o lucrativa, la diferencia entre los valores de adquisición y transmisión de los elementos patrimoniales.
+
+b) En los demás supuestos, el valor de mercado de los elementos patrimoniales o partes proporcionales, en su caso.
+
+2. Si se hubiesen efectuado mejoras en los elementos patrimoniales transmitidos, se distinguirá la parte del valor de enajenación que corresponda a cada componente del mismo.
+
+<!-- a35 · vigente desde 01-01-2015 · BOE-A-2014-12327 -->
+
+### Artículo 35. Transmisiones a título oneroso.
+
+1. El valor de adquisición estará formado por la suma de:
+
+a) El importe real por el que dicha adquisición se hubiera efectuado.
+
+b) El coste de las inversiones y mejoras efectuadas en los bienes adquiridos y los gastos y tributos inherentes a la adquisición, excluidos los intereses, que hubieran sido satisfechos por el adquirente.
+
+En las condiciones que reglamentariamente se determinen, este valor se minorará en el importe de las amortizaciones.
+
+2. El valor de transmisión será el importe real por el que la enajenación se hubiese efectuado. De este valor se deducirán los gastos y tributos a que se refiere la letra b) del apartado 1 en cuanto resulten satisfechos por el transmitente.
+
+Por importe real del valor de enajenación se tomará el efectivamente satisfecho, siempre que no resulte inferior al normal de mercado, en cuyo caso prevalecerá éste.
+
+<!-- a37 · vigente desde 01-01-2015 · BOE-A-2014-12327 -->
+
+### Artículo 37. Normas específicas de valoración.
+
+1. Cuando la alteración en el valor del patrimonio proceda:
+
+a) De la transmisión a título oneroso de valores admitidos a negociación en alguno de los mercados regulados de valores definidos en la Directiva 2004/39/CE del Parlamento Europeo y del Consejo, de 21 de abril de 2004, relativa a los mercados de instrumentos financieros, y representativos de la participación en fondos propios de sociedades o entidades, la ganancia o pérdida se computará por la diferencia entre su valor de adquisición y el valor de transmisión, determinado por su cotización en dichos mercados en la fecha en que se produzca aquélla o por el precio pactado cuando sea superior a la cotización.
+
+El importe obtenido por la transmisión de derechos de suscripción procedentes de estos valores tendrá la consideración de ganancia patrimonial para el transmitente en el período impositivo en que se produzca la citada transmisión.
+
+Cuando se trate de acciones parcialmente liberadas, su valor de adquisición será el importe realmente satisfecho por el contribuyente. Cuando se trate de acciones totalmente liberadas, el valor de adquisición tanto de éstas como de las que procedan resultará de repartir el coste total entre el número de títulos, tanto los antiguos como los liberados que correspondan.
+
+Téngase en cuenta que esta redacción de la letra a) establecida por el art. 1.22 de la Ley 26/2014, de 27 de noviembre. Ref. BOE-A-2014-12327. entra en vigor el 1 de enero de 2017, según establece la disposición final 6 de la citada Ley.
+
+Redacción anterior:
+
+"a) De la transmisión a título oneroso de valores admitidos a negociación en alguno de los mercados regulados de valores definidos en la Directiva 2004/39/CE del Parlamento Europeo y del Consejo de 21 de abril de 2004 relativa a los mercados de instrumentos financieros, y representativos de la participación en fondos propios de sociedades o entidades, la ganancia o pérdida se computará por la diferencia entre su valor de adquisición y el valor de transmisión, determinado por su cotización en dichos mercados en la fecha en que se produzca aquélla o por el precio pactado cuando sea superior a la cotización.
+
+Para la determinación del valor de adquisición se deducirá el importe obtenido por la transmisión de los derechos de suscripción.
+
+No obstante lo dispuesto en el párrafo anterior, si el importe obtenido en la transmisión de los derechos de suscripción llegara a ser superior al valor de adquisición de los valores de los cuales procedan tales derechos, la diferencia tendrá la consideración de ganancia patrimonial para el transmitente, en el período impositivo en que se produzca la transmisión.
+
+Cuando se trate de acciones parcialmente liberadas, su valor de adquisición será el importe realmente satisfecho por el contribuyente. Cuando se trate de acciones totalmente liberadas, el valor de adquisición tanto de éstas como de las que procedan resultará de repartir el coste total entre el número de títulos, tanto los antiguos como los liberados que correspondan."
+
+b) De la transmisión a título oneroso de valores no admitidos a negociación en alguno de los mercados regulados de valores definidos en la Directiva 2004/39/CE del Parlamento Europeo y del Consejo, de 21 de abril de 2004, relativa a los mercados de instrumentos financieros, y representativos de la participación en fondos propios de sociedades o entidades, la ganancia o pérdida se computará por la diferencia entre su valor de adquisición y el valor de transmisión.
+
+Salvo prueba de que el importe efectivamente satisfecho se corresponde con el que habrían convenido partes independientes en condiciones normales de mercado, el valor de transmisión no podrá ser inferior al mayor de los dos siguientes:
+
+El valor del patrimonio neto que corresponda a los valores transmitidos resultante del balance correspondiente al último ejercicio cerrado con anterioridad a la fecha del devengo del Impuesto.
+
+El que resulte de capitalizar al tipo del 20 por ciento el promedio de los resultados de los tres ejercicios sociales cerrados con anterioridad a la fecha del devengo del Impuesto. A este último efecto, se computarán como beneficios los dividendos distribuidos y las asignaciones a reservas, excluidas las de regularización o de actualización de balances.
+
+El valor de transmisión así calculado se tendrá en cuenta para determinar el valor de adquisición de los valores o participaciones que corresponda al adquirente.
+
+El importe obtenido por la transmisión de derechos de suscripción procedentes de estos valores o participaciones tendrá la consideración de ganancia patrimonial para el transmitente en el período impositivo en que se produzca la citada transmisión.
+
+Cuando se trate de acciones parcialmente liberadas, su valor de adquisición será el importe realmente satisfecho por el contribuyente. Cuando se trate de acciones totalmente liberadas, el valor de adquisición, tanto de éstas como de las que procedan, resultará de repartir el coste total entre el número de títulos, tanto los antiguos como los liberados que correspondan.
+
+c) De la transmisión o el reembolso a título oneroso de acciones o participaciones representativas del capital o patrimonio de las instituciones de inversión colectiva a las que se refiere el artículo 94 de esta Ley, la ganancia o pérdida patrimonial se computará por la diferencia entre su valor de adquisición y el valor de transmisión, determinado por el valor liquidativo aplicable en la fecha en que dicha transmisión o reembolso se produzca o, en su defecto, por el último valor liquidativo publicado. Cuando no existiera valor liquidativo se tomará el valor del patrimonio neto que corresponda a las acciones o participaciones transmitidas resultante del balance correspondiente al último ejercicio cerrado con anterioridad a la fecha del devengo del Impuesto.
+
+En supuestos distintos del reembolso de participaciones, el valor de transmisión así calculado no podrá ser inferior al mayor de los dos siguientes:
+
+– El precio efectivamente pactado en la transmisión.
+
+– El valor de cotización en mercados secundarios oficiales de valores definidos en la Directiva 2004/39/CE del Parlamento Europeo y del Consejo, de 21 de abril de 2004, relativa a los mercados de instrumentos financieros y, en particular, en sistemas multilaterales de negociación de valores previstos en el Capítulo I del Título X de la Ley 24/1988, de 28 de julio, del Mercado de Valores, en la fecha de la transmisión.
+
+A los efectos de determinar el valor de adquisición, resultará de aplicación, cuando proceda, lo dispuesto en la letra a) de este apartado 1.
+
+No obstante lo dispuesto en los párrafos anteriores, en el caso de transmisiones de participaciones en los fondos de inversión cotizados o de acciones de SICAV índice cotizadas, a los que se refiere el artículo 79 del Reglamento de la Ley 35/2003, de 4 de noviembre, de instituciones de inversión colectiva, aprobado por el Real Decreto 1082/2012, de 13 de julio, realizadas en bolsa de valores, el valor de transmisión se determinará conforme a lo previsto en la letra a) de este apartado.
+
+d) De las aportaciones no dinerarias a sociedades, la ganancia o pérdida se determinará por la diferencia entre el valor de adquisición de los bienes o derechos aportados y la cantidad mayor de las siguientes:
+
+Primera.-El valor nominal de las acciones o participaciones sociales recibidas por la aportación o, en su caso, la parte correspondiente del mismo. A este valor se añadirá el importe de las primas de emisión.
+
+Segunda.-El valor de cotización de los títulos recibidos en el día en que se formalice la aportación o el inmediato anterior.
+
+Tercera.-El valor de mercado del bien o derecho aportado.
+
+El valor de transmisión así calculado se tendrá en cuenta para determinar el valor de adquisición de los títulos recibidos como consecuencia de la aportación no dineraria.
+
+e) En los casos de separación de los socios o disolución de sociedades, se considerará ganancia o pérdida patrimonial, sin perjuicio de las correspondientes a la sociedad, la diferencia entre el valor de la cuota de liquidación social o el valor de mercado de los bienes recibidos y el valor de adquisición del título o participación de capital que corresponda.
+
+En los casos de escisión, fusión o absorción de sociedades, la ganancia o pérdida patrimonial del contribuyente se computará por la diferencia entre el valor de adquisición de los títulos, derechos o valores representativos de la participación del socio y el valor de mercado de los títulos, numerario o derechos recibidos o el valor del mercado de los entregados.
+
+f) De un traspaso, la ganancia patrimonial se computará al cedente en el importe que le corresponda en el traspaso.
+
+Cuando el derecho de traspaso se haya adquirido mediante precio, éste tendrá la consideración de precio de adquisición.
+
+g) De indemnizaciones o capitales asegurados por pérdidas o siniestros en elementos patrimoniales, se computará como ganancia o pérdida patrimonial la diferencia entre la cantidad percibida y la parte proporcional del valor de adquisición que corresponda al daño. Cuando la indemnización no fuese en metálico, se computará la diferencia entre el valor de mercado de los bienes, derechos o servicios recibidos y la parte proporcional del valor de adquisición que corresponda al daño. Sólo se computará ganancia patrimonial cuando se derive un aumento en el valor del patrimonio del contribuyente.
+
+h) De la permuta de bienes o derechos, incluido el canje de valores, la ganancia o pérdida patrimonial se determinará por la diferencia entre el valor de adquisición del bien o derecho que se cede y el mayor de los dos siguientes:
+
+- El valor de mercado del bien o derecho entregado.
+
+- El valor de mercado del bien o derecho que se recibe a cambio.
+
+i) De la extinción de rentas vitalicias o temporales, la ganancia o pérdida patrimonial se computará, para el obligado al pago de aquéllas, por diferencia entre el valor de adquisición del capital recibido y la suma de las rentas efectivamente satisfechas.
+
+j) En las transmisiones de elementos patrimoniales a cambio de una renta temporal o vitalicia, la ganancia o pérdida patrimonial se determinará por diferencia entre el valor actual financiero actuarial de la renta y el valor de adquisición de los elementos patrimoniales transmitidos.
+
+k) Cuando el titular de un derecho real de goce o disfrute sobre inmuebles efectúe su transmisión, o cuando se produzca su extinción, para el cálculo de la ganancia o pérdida patrimonial el importe real a que se refiere el artículo 35.1.a) de esta ley se minorará de forma proporcional al tiempo durante el cual el titular no hubiese percibido rendimientos del capital inmobiliario.
+
+l) En las incorporaciones de bienes o derechos que no deriven de una transmisión, se computará como ganancia patrimonial el valor de mercado de aquéllos.
+
+m) En las operaciones realizadas en los mercados de futuros y opciones regulados por el Real Decreto 1814/1991, de 20 de diciembre, se considerará ganancia o pérdida patrimonial el rendimiento obtenido cuando la operación no suponga la cobertura de una operación principal concertada en el desarrollo de las actividades económicas realizadas por el contribuyente, en cuyo caso tributarán de acuerdo con lo previsto en la sección 3.ª de este capítulo.
+
+n) En las transmisiones de elementos patrimoniales afectos a actividades económicas, se considerará como valor de adquisición el valor contable, sin perjuicio de las especialidades que reglamentariamente puedan establecerse respecto a las amortizaciones que minoren dicho valor.
+
+2. A efectos de lo dispuesto en las letras a), b) y c) del apartado anterior, cuando existan valores homogéneos se considerará que los transmitidos por el contribuyente son aquéllos que adquirió en primer lugar.
+
+Cuando se trate de acciones totalmente liberadas, se considerará como antigüedad de las mismas la que corresponda a las acciones de las cuales procedan.
+
+Téngase en cuenta que esta redacción del apartado 2 establecida por el art. 1.22 de la Ley 26/2014, de 27 de noviembre. Ref. BOE-A-2014-12327. entra en vigor el 1 de enero de 2017, según establece la disposición final 6 de la citada Ley.
+
+Redacción anterior:
+
+"2. A efectos de lo dispuesto en los párrafos a), b) y c) del apartado anterior, cuando existan valores homogéneos se considerará que los transmitidos por el contribuyente son aquéllos que adquirió en primer lugar. Asimismo, cuando no se transmita la totalidad de los derechos de suscripción, se entenderá que los transmitidos corresponden a los valores adquiridos en primer lugar.
+
+Cuando se trate de acciones totalmente liberadas, se considerará como antigüedad de las mismas la que corresponda a las acciones de las cuales procedan."
+
+3. Lo dispuesto en los párrafos d), e) y h), para el canje de valores, del apartado 1 de este artículo se entenderá sin perjuicio de lo establecido en el capítulo VIII del título VII del texto refundido de la Ley del Impuesto sobre Sociedades.
+
+4. (Suprimido)
+
+Téngase en cuenta que la supresión del apartado 4 establecida por el art. 1.23 de la Ley 26/2014, de 27 de noviembre. Ref. BOE-A-2014-12327. entra en vigor el 1 de enero de 2017, según establece la disposición final 6 de la citada Ley.
+
+Redacción anterior:
+
+"4. El importe obtenido por la transmisión de derechos de suscripción preferente resultantes de ampliaciones de capital realizadas con objeto de incrementar el grado de difusión de las acciones de una sociedad con carácter previo a su admisión a negociación en alguno de los mercados secundarios oficiales de valores previstos en la Ley 24/1988, de 28 de julio, del Mercado de Valores, seguirá el régimen previsto en el párrafo a) del apartado 1 de este artículo.
+
+La no presentación de la solicitud de admisión en el plazo de dos meses, a contar desde que tenga lugar la ampliación de capital, la retirada de la citada solicitud de admisión, la denegación de la admisión o la exclusión de la negociación antes de haber transcurrido dos años del comienzo de la misma, determinarán la tributación del total importe obtenido por la transmisión de los derechos de suscripción, de acuerdo con el régimen previsto en el párrafo b) del apartado 1 de este artículo."
+
+> Téngase en cuenta que la modificación del apartado 1.a) y del apartado 2 y la supresión del apartado 4 entran en vigor el 1 de enero de 2017, según establece la disposición final 6 de la citada Ley.
+
 <!-- a42 · vigente desde 01-01-2023 · BOE-A-2022-21739 -->
 
 ### Artículo 42. Rentas en especie.

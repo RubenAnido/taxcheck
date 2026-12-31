@@ -79,6 +79,8 @@ Intereses, dividendos y ventas de fondos, acciones o inmuebles. La mitad va al E
 
 El mínimo personal que no se agota en la base general se aplica aquí.
 
+**Pérdidas al vender (art. 49):** se restan de las ganancias; lo que sobre, de los intereses y dividendos con el tope del 25 %. El resto vale para los cuatro años siguientes. No cuenta la pérdida si se recompra lo mismo en los dos meses de antes o de después; un año si no cotiza (art. 33.5).
+
 ## Otras deducciones estatales (art. 68)
 
 - **Empresas nuevas:** 50 %, base máxima 100.000. No sobre lo que ya deduzca la comunidad.

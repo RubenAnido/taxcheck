@@ -11,7 +11,7 @@ import { cotizacion2026 } from "@/valores/2026/cotizacion";
 import { estado2026 } from "@/valores/2026/estado";
 import contraste from "./casos/renta-2025-ahorro.json";
 
-describe(`intereses y dividendos coinciden con ${contraste.origen}`, () => {
+describe(`intereses, dividendos y ventas coinciden con ${contraste.origen}`, () => {
   it.each(contraste.casos)("$id", (caso) => {
     const comunidad = comunidades2025.find((c) => c.id === caso.comunidad)!;
     const r = calcularRenta(caso.datos as DatosRenta, estado2025, comunidad);

@@ -24,7 +24,7 @@ import { cotizacion2026 } from "@/valores/2026/cotizacion";
 import { deduccionesSinCalcular2026 } from "@/valores/2026/deducciones-comunidad";
 import { estado2026 } from "@/valores/2026/estado";
 import type { ValoresComunidad } from "@/valores/tipos";
-import { Ahorro } from "./Ahorro";
+import { Ahorro, Ventas } from "./Ahorro";
 import { AhorroPorAlquiler, Alquiler } from "./Alquiler";
 import { Campo } from "./Campo";
 import { Comunidad, DeduccionesComunidad } from "./Comunidad";
@@ -76,6 +76,13 @@ const EJEMPLO_CON_PARO: Formulario = {
 const EJEMPLO_CON_AHORRO: Formulario = {
   ...EJEMPLO,
   ahorro: { intereses: "600,00", dividendos: "1.200,00", gastos: "30,00", retencion: "342,00" },
+  ventas: {
+    gananciasFondos: "1.000,00",
+    gananciasOtras: "",
+    perdidas: "1.400,00",
+    perdidasAnteriores: "",
+    retencion: "190,00",
+  },
 };
 
 interface Calculado {
@@ -258,6 +265,15 @@ export function Calculadora() {
           errores={errores}
           alCambiar={(cambios, campo) =>
             cambiar({ ...formulario, ahorro: { ...formulario.ahorro, ...cambios } }, campo)
+          }
+        />
+
+        <Ventas
+          ejercicio={estado2026.ejercicio}
+          ventas={formulario.ventas}
+          errores={errores}
+          alCambiar={(cambios, campo) =>
+            cambiar({ ...formulario, ventas: { ...formulario.ventas, ...cambios } }, campo)
           }
         />
 

@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import {
-  AHORRO_VACIO,
+  AHORRO_VACIO, VENTAS_VACIAS,
   ALQUILER_VACIO,
   FORMULARIO_VACIO,
   MATERNIDAD_VACIA,
@@ -42,7 +42,7 @@ describe("formulario", () => {
     retencion: "4.900,10",
   };
   const leer = (nacimiento: string, ...pagadores: PagadorEscrito[]) =>
-    leerFormulario({ comunidad: "madrid", nacimiento, hijos: [], pagadores, ahorro: AHORRO_VACIO, alquiler: ALQUILER_VACIO }, estado2026);
+    leerFormulario({ comunidad: "madrid", nacimiento, hijos: [], pagadores, ahorro: AHORRO_VACIO, ventas: VENTAS_VACIAS, alquiler: ALQUILER_VACIO }, estado2026);
   const errores = (cambios: Partial<PagadorEscrito>) => {
     const leido = leer("1985", { ...empresa, ...cambios });
     return "errores" in leido ? Object.keys(leido.errores) : [];
@@ -54,6 +54,7 @@ describe("formulario", () => {
       datos: {
         nacimiento: 1985,
         ahorro: null,
+        ventas: null,
         hijos: [],
         pagadores: [
           {
@@ -100,7 +101,7 @@ describe("formulario", () => {
   it("comprueba la edad de los hijos", () => {
     const con = (nacimiento: string) => {
       const hijos = [{ clave: 3, nacimiento, reparto: "mitad" as const, maternidad: MATERNIDAD_VACIA }];
-      return leerFormulario({ comunidad: "madrid", nacimiento: "1975", hijos, pagadores: [empresa], ahorro: AHORRO_VACIO, alquiler: ALQUILER_VACIO }, estado2026);
+      return leerFormulario({ comunidad: "madrid", nacimiento: "1975", hijos, pagadores: [empresa], ahorro: AHORRO_VACIO, ventas: VENTAS_VACIAS, alquiler: ALQUILER_VACIO }, estado2026);
     };
     for (const malo of ["", "15", "2027", "2001"]) {
       const leido = con(malo);

@@ -46,7 +46,7 @@ export interface Reparto {
   /** Qué parte del IRPF es de cada uno, antes de esa deducción. `null` si no hay IRPF. */
   irpf: { estado: string; comunidad: string } | null;
   especie: string;
-  /** Intereses y dividendos, sin los gastos del banco. */
+  /** Intereses, dividendos y ganancias al vender, sin los gastos del banco. */
   ahorro: string;
   /** Lo cotizado con el paro, que no entra en el cuadro de cotización. */
   cotizadoEnParo: string;
@@ -165,7 +165,7 @@ export function calcularReparto(
   const cotizacion = cotizacionDe(datos, r, v);
   const ingresos = new D(r.ingresosIntegros);
   const previo = new D(r.rendimientoPrevio);
-  const ahorro = new D(r.ahorro?.base ?? 0);
+  const ahorro = new D(r.ahorro?.integro ?? 0).minus(r.ahorro?.gastos ?? 0);
   const impuesto = new D(r.impuesto);
   const estado = new D(r.cuotaEstatal);
   const comunidad = new D(r.cuotaLiquidaAutonomica);

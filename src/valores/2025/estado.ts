@@ -35,6 +35,7 @@ export const estado2025: ValoresEstado = {
     ],
     fuentes: [fuenteAhorro("art. 66"), fuenteAhorro("art. 76")],
   },
+  perdidas: { limite: "25", anos: 4, fuente: fuenteAhorro("art. 49") },
   minimoContribuyente: {
     general: "5550",
     masDe65: "1150",
@@ -100,6 +101,8 @@ export const estado2025: ValoresEstado = {
     limiteVariosPagadores: "15876",
     otrosPagadores: "1500",
     ahorro: "1600",
+    rentasMinimas: "1000",
+    perdidasMinimas: "500",
     fuente: fuente("art. 96"),
   },
   repartoIrpf: {

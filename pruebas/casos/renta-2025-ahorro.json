@@ -833,6 +833,675 @@
         "retenciones": "3285.00",
         "resultado": "-3195.19"
       }
+    },
+    {
+      "id": "asturias-sueldo-bajo-y-ganancia",
+      "comunidad": "asturias",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "9000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "583.20",
+            "retencion": "1800.00"
+          }
+        ],
+        "ahorro": {
+          "intereses": "0.00",
+          "dividendos": "0.00",
+          "gastos": "0.00",
+          "retencion": "0.00"
+        },
+        "ventas": {
+          "gananciasFondos": "8000.00",
+          "gananciasOtras": "0.00",
+          "perdidas": "0.00",
+          "perdidasAnteriores": "0.00",
+          "retencion": "1520.00"
+        }
+      },
+      "simulador": {
+        "baseGeneral": "6416.80",
+        "baseAhorro": "8000.00",
+        "minimoEstatal": "5550.00",
+        "minimoAutonomico": "6105.00",
+        "0545": "862.35",
+        "0546": "808.06",
+        "0414": "0.00",
+        "0595": "1670.41",
+        "retenciones": "3320.00",
+        "resultado": "-1649.59"
+      }
+    },
+    {
+      "id": "cataluna-ganancia-alta",
+      "comunidad": "cataluna",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "60000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "3817.63",
+            "retencion": "12000.00"
+          }
+        ],
+        "ahorro": {
+          "intereses": "0.00",
+          "dividendos": "0.00",
+          "gastos": "0.00",
+          "retencion": "0.00"
+        },
+        "ventas": {
+          "gananciasFondos": "70000.00",
+          "gananciasOtras": "0.00",
+          "perdidas": "0.00",
+          "perdidasAnteriores": "0.00",
+          "retencion": "13300.00"
+        }
+      },
+      "simulador": {
+        "baseGeneral": "54182.37",
+        "baseAhorro": "70000.00",
+        "minimoEstatal": "5550.00",
+        "minimoAutonomico": "5550.00",
+        "0545": "14837.24",
+        "0546": "15151.96",
+        "0414": "0.00",
+        "0595": "29989.20",
+        "retenciones": "25300.00",
+        "resultado": "4689.20"
+      }
+    },
+    {
+      "id": "madrid-perdidas-anteriores",
+      "comunidad": "madrid",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "30000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "1944.00",
+            "retencion": "6000.00"
+          }
+        ],
+        "ahorro": {
+          "intereses": "0.00",
+          "dividendos": "0.00",
+          "gastos": "0.00",
+          "retencion": "0.00"
+        },
+        "ventas": {
+          "gananciasFondos": "3000.00",
+          "gananciasOtras": "0.00",
+          "perdidas": "0.00",
+          "perdidasAnteriores": "1200.00",
+          "retencion": "570.00"
+        }
+      },
+      "simulador": {
+        "baseGeneral": "26056.00",
+        "baseAhorro": "1800.00",
+        "minimoEstatal": "5550.00",
+        "minimoAutonomico": "5956.65",
+        "0545": "2634.90",
+        "0546": "2306.79",
+        "0414": "0.00",
+        "0595": "4941.69",
+        "retenciones": "6570.00",
+        "resultado": "-1628.31"
+      }
+    },
+    {
+      "id": "madrid-redondeo-del-25",
+      "comunidad": "madrid",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "30000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "1944.00",
+            "retencion": "6000.00"
+          }
+        ],
+        "ahorro": {
+          "intereses": "333.33",
+          "dividendos": "0.00",
+          "gastos": "0.00",
+          "retencion": "63.33"
+        },
+        "ventas": {
+          "gananciasFondos": "0.00",
+          "gananciasOtras": "0.00",
+          "perdidas": "1000.00",
+          "perdidasAnteriores": "0.00",
+          "retencion": "0.00"
+        }
+      },
+      "simulador": {
+        "baseGeneral": "26056.00",
+        "baseAhorro": "250.00",
+        "minimoEstatal": "5550.00",
+        "minimoAutonomico": "5956.65",
+        "0545": "2487.65",
+        "0546": "2159.54",
+        "0414": "0.00",
+        "0595": "4647.19",
+        "retenciones": "6063.33",
+        "resultado": "-1416.14"
+      }
+    },
+    {
+      "id": "madrid-ganancia-y-perdida",
+      "comunidad": "madrid",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "30000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "1944.00",
+            "retencion": "6000.00"
+          }
+        ],
+        "ahorro": {
+          "intereses": "0.00",
+          "dividendos": "0.00",
+          "gastos": "0.00",
+          "retencion": "0.00"
+        },
+        "ventas": {
+          "gananciasFondos": "3000.00",
+          "gananciasOtras": "0.00",
+          "perdidas": "800.00",
+          "perdidasAnteriores": "0.00",
+          "retencion": "570.00"
+        }
+      },
+      "simulador": {
+        "baseGeneral": "26056.00",
+        "baseAhorro": "2200.00",
+        "minimoEstatal": "5550.00",
+        "minimoAutonomico": "5956.65",
+        "0545": "2672.90",
+        "0546": "2344.79",
+        "0414": "0.00",
+        "0595": "5017.69",
+        "retenciones": "6570.00",
+        "resultado": "-1552.31"
+      }
+    },
+    {
+      "id": "madrid-anteriores-no-bajan-de-6500",
+      "comunidad": "madrid",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "18000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "1166.40",
+            "retencion": "3600.00"
+          }
+        ],
+        "ahorro": {
+          "intereses": "0.00",
+          "dividendos": "0.00",
+          "gastos": "0.00",
+          "retencion": "0.00"
+        },
+        "ventas": {
+          "gananciasFondos": "7000.00",
+          "gananciasOtras": "0.00",
+          "perdidas": "0.00",
+          "perdidasAnteriores": "1000.00",
+          "retencion": "1330.00"
+        }
+      },
+      "simulador": {
+        "baseGeneral": "14833.60",
+        "baseAhorro": "6000.00",
+        "minimoEstatal": "5550.00",
+        "minimoAutonomico": "5956.65",
+        "0545": "1511.53",
+        "0546": "1356.91",
+        "0414": "0.00",
+        "0595": "2868.44",
+        "retenciones": "4930.00",
+        "resultado": "-2061.56"
+      }
+    },
+    {
+      "id": "madrid-perdida-del-ano-si-baja-de-6500",
+      "comunidad": "madrid",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "18000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "1166.40",
+            "retencion": "3600.00"
+          }
+        ],
+        "ahorro": {
+          "intereses": "0.00",
+          "dividendos": "0.00",
+          "gastos": "0.00",
+          "retencion": "0.00"
+        },
+        "ventas": {
+          "gananciasFondos": "8000.00",
+          "gananciasOtras": "0.00",
+          "perdidas": "2000.00",
+          "perdidasAnteriores": "0.00",
+          "retencion": "1520.00"
+        }
+      },
+      "simulador": {
+        "baseGeneral": "10999.40",
+        "baseAhorro": "6000.00",
+        "minimoEstatal": "5550.00",
+        "minimoAutonomico": "5956.65",
+        "0545": "1087.69",
+        "0546": "998.63",
+        "0414": "55.20",
+        "0595": "2031.12",
+        "retenciones": "5120.00",
+        "resultado": "-3088.88"
+      }
+    },
+    {
+      "id": "madrid-intereses-y-perdidas-anteriores",
+      "comunidad": "madrid",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "18000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "1166.40",
+            "retencion": "3600.00"
+          }
+        ],
+        "ahorro": {
+          "intereses": "7000.00",
+          "dividendos": "0.00",
+          "gastos": "0.00",
+          "retencion": "1330.00"
+        },
+        "ventas": {
+          "gananciasFondos": "0.00",
+          "gananciasOtras": "0.00",
+          "perdidas": "0.00",
+          "perdidasAnteriores": "4000.00",
+          "retencion": "0.00"
+        }
+      },
+      "simulador": {
+        "baseGeneral": "14833.60",
+        "baseAhorro": "5250.00",
+        "minimoEstatal": "5550.00",
+        "minimoAutonomico": "5956.65",
+        "0545": "1440.28",
+        "0546": "1285.66",
+        "0414": "0.00",
+        "0595": "2725.94",
+        "retenciones": "4930.00",
+        "resultado": "-2204.06"
+      }
+    },
+    {
+      "id": "madrid-anteriores-en-ventas-y-dividendos",
+      "comunidad": "madrid",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "30000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "1944.00",
+            "retencion": "6000.00"
+          }
+        ],
+        "ahorro": {
+          "intereses": "0.00",
+          "dividendos": "4000.00",
+          "gastos": "0.00",
+          "retencion": "760.00"
+        },
+        "ventas": {
+          "gananciasFondos": "1000.00",
+          "gananciasOtras": "0.00",
+          "perdidas": "400.00",
+          "perdidasAnteriores": "5000.00",
+          "retencion": "190.00"
+        }
+      },
+      "simulador": {
+        "baseGeneral": "26056.00",
+        "baseAhorro": "3000.00",
+        "minimoEstatal": "5550.00",
+        "minimoAutonomico": "5956.65",
+        "0545": "2748.90",
+        "0546": "2420.79",
+        "0414": "0.00",
+        "0595": "5169.69",
+        "retenciones": "6950.00",
+        "resultado": "-1780.31"
+      }
+    },
+    {
+      "id": "madrid-con-paro",
+      "comunidad": "madrid",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "14500.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "942.50",
+            "retencion": "500.00"
+          },
+          {
+            "tipo": "paro",
+            "dinerario": "3000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "195.00",
+            "retencion": "0.00"
+          }
+        ],
+        "ahorro": {
+          "intereses": "0.00",
+          "dividendos": "0.00",
+          "gastos": "0.00",
+          "retencion": "0.00"
+        },
+        "ventas": {
+          "gananciasFondos": "4000.00",
+          "gananciasOtras": "0.00",
+          "perdidas": "0.00",
+          "perdidasAnteriores": "0.00",
+          "retencion": "760.00"
+        }
+      },
+      "simulador": {
+        "baseGeneral": "9703.87",
+        "baseAhorro": "4000.00",
+        "minimoEstatal": "5550.00",
+        "minimoAutonomico": "5956.65",
+        "0545": "774.62",
+        "0546": "698.51",
+        "0414": "340.00",
+        "0595": "1133.13",
+        "retenciones": "1260.00",
+        "resultado": "-126.87"
+      }
+    },
+    {
+      "id": "madrid-perdida-entera-para-los-6500",
+      "comunidad": "madrid",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "18000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "1166.40",
+            "retencion": "3600.00"
+          }
+        ],
+        "ahorro": {
+          "intereses": "8800.00",
+          "dividendos": "0.00",
+          "gastos": "0.00",
+          "retencion": "1672.00"
+        },
+        "ventas": {
+          "gananciasFondos": "0.00",
+          "gananciasOtras": "0.00",
+          "perdidas": "4000.00",
+          "perdidasAnteriores": "0.00",
+          "retencion": "0.00"
+        }
+      },
+      "simulador": {
+        "baseGeneral": "10999.40",
+        "baseAhorro": "6600.00",
+        "minimoEstatal": "5550.00",
+        "minimoAutonomico": "5956.65",
+        "0545": "1150.69",
+        "0546": "1061.63",
+        "0414": "55.20",
+        "0595": "2157.12",
+        "retenciones": "5272.00",
+        "resultado": "-3114.88"
+      }
+    },
+    {
+      "id": "madrid-perdida-contra-intereses",
+      "comunidad": "madrid",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "18000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "1166.40",
+            "retencion": "3600.00"
+          }
+        ],
+        "ahorro": {
+          "intereses": "7000.00",
+          "dividendos": "0.00",
+          "gastos": "0.00",
+          "retencion": "1330.00"
+        },
+        "ventas": {
+          "gananciasFondos": "0.00",
+          "gananciasOtras": "0.00",
+          "perdidas": "4000.00",
+          "perdidasAnteriores": "0.00",
+          "retencion": "0.00"
+        }
+      },
+      "simulador": {
+        "baseGeneral": "10999.40",
+        "baseAhorro": "5250.00",
+        "minimoEstatal": "5550.00",
+        "minimoAutonomico": "5956.65",
+        "0545": "1016.44",
+        "0546": "927.38",
+        "0414": "55.20",
+        "0595": "1888.62",
+        "retenciones": "4930.00",
+        "resultado": "-3041.38"
+      }
+    },
+    {
+      "id": "madrid-solo-perdidas",
+      "comunidad": "madrid",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "30000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "1944.00",
+            "retencion": "6000.00"
+          }
+        ],
+        "ahorro": {
+          "intereses": "0.00",
+          "dividendos": "0.00",
+          "gastos": "0.00",
+          "retencion": "0.00"
+        },
+        "ventas": {
+          "gananciasFondos": "0.00",
+          "gananciasOtras": "0.00",
+          "perdidas": "500.00",
+          "perdidasAnteriores": "0.00",
+          "retencion": "0.00"
+        }
+      },
+      "simulador": {
+        "baseGeneral": "26056.00",
+        "baseAhorro": "0.00",
+        "minimoEstatal": "5550.00",
+        "minimoAutonomico": "5956.65",
+        "0545": "2463.90",
+        "0546": "2135.79",
+        "0414": "0.00",
+        "0595": "4599.69",
+        "retenciones": "6000.00",
+        "resultado": "-1400.31"
+      }
+    },
+    {
+      "id": "madrid-intereses-y-ganancia-pasan-de-6500",
+      "comunidad": "madrid",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "18000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "1166.40",
+            "retencion": "3600.00"
+          }
+        ],
+        "ahorro": {
+          "intereses": "3000.00",
+          "dividendos": "0.00",
+          "gastos": "0.00",
+          "retencion": "570.00"
+        },
+        "ventas": {
+          "gananciasFondos": "3600.00",
+          "gananciasOtras": "0.00",
+          "perdidas": "0.00",
+          "perdidasAnteriores": "0.00",
+          "retencion": "684.00"
+        }
+      },
+      "simulador": {
+        "baseGeneral": "14833.60",
+        "baseAhorro": "6600.00",
+        "minimoEstatal": "5550.00",
+        "minimoAutonomico": "5956.65",
+        "0545": "1574.53",
+        "0546": "1419.91",
+        "0414": "0.00",
+        "0595": "2994.44",
+        "retenciones": "4854.00",
+        "resultado": "-1859.56"
+      }
+    },
+    {
+      "id": "madrid-tope-del-25-comun",
+      "comunidad": "madrid",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "30000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "1944.00",
+            "retencion": "6000.00"
+          }
+        ],
+        "ahorro": {
+          "intereses": "5000.00",
+          "dividendos": "0.00",
+          "gastos": "0.00",
+          "retencion": "950.00"
+        },
+        "ventas": {
+          "gananciasFondos": "0.00",
+          "gananciasOtras": "0.00",
+          "perdidas": "1000.00",
+          "perdidasAnteriores": "2000.00",
+          "retencion": "0.00"
+        }
+      },
+      "simulador": {
+        "baseGeneral": "26056.00",
+        "baseAhorro": "3750.00",
+        "minimoEstatal": "5550.00",
+        "minimoAutonomico": "5956.65",
+        "0545": "2820.15",
+        "0546": "2492.04",
+        "0414": "0.00",
+        "0595": "5312.19",
+        "retenciones": "6950.00",
+        "resultado": "-1637.81"
+      }
     }
   ]
 }

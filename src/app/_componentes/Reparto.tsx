@@ -36,7 +36,7 @@ export function Reparto({ r, reparto }: { r: ResultadoRenta; reparto: DatosRepar
   const empresa = partes.find((p) => p.id === "empresa");
   const cobrado = `${euros(r.ingresosIntegros)} brutos${
     Number(reparto.ahorro) > 0
-      ? ` por tu trabajo y ${euros(reparto.ahorro)} de tus ahorros${r.ahorro?.integro === r.ahorro?.base ? "" : ", sin los gastos del banco"}`
+      ? ` por tu trabajo y ${euros(reparto.ahorro)} de tus ahorros${Number(r.ahorro?.gastos) === 0 ? "" : ", sin los gastos del banco"}`
       : ""
   }`;
   const nombres: Record<Destino, string> = {
@@ -136,6 +136,12 @@ export function Reparto({ r, reparto }: { r: ResultadoRenta; reparto: DatosRepar
           No siempre es mitad y mitad, porque cada uno fija su escala y sus mínimos.
           {desgloseIrpf &&
             " La deducción ligada al salario mínimo se resta después, de la suma de las dos."}
+        </p>
+      )}
+      {r.ahorro && Number(r.ahorro.perdida) > 0 && (
+        <p className="mt-3">
+          Los {euros(r.ahorro.perdida)} que perdiste al vender no están en la tabla: solo cuenta lo
+          que entró.
         </p>
       )}
       {r.maternidad && Number(r.maternidad.ahorro) > 0 && (

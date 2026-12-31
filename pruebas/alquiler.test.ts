@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { AHORRO_VACIO, ALQUILER_VACIO, leerFormulario, pagadorVacio, type AlquilerEscrito } from "@/entrada/renta";
+import { AHORRO_VACIO, VENTAS_VACIAS, ALQUILER_VACIO, leerFormulario, pagadorVacio, type AlquilerEscrito } from "@/entrada/renta";
 import { calcularAlquiler } from "@/motor/alquiler";
 import { calcularRenta, type ResultadoRenta } from "@/motor/renta";
 import { alquiler2026 } from "@/valores/2026/alquiler";
@@ -88,7 +88,7 @@ describe("el alquiler en el formulario", () => {
     const pagador = { ...pagadorVacio(0), dinerario: "25000", seguridadSocial: "1625", retencion: "0" };
     return leerFormulario(
       {
-        ahorro: AHORRO_VACIO, comunidad: "madrid", nacimiento: "1990", hijos: [], pagadores: [pagador], alquiler: { ...ALQUILER_VACIO, ...alquiler } },
+        ahorro: AHORRO_VACIO, ventas: VENTAS_VACIAS, comunidad: "madrid", nacimiento: "1990", hijos: [], pagadores: [pagador], alquiler: { ...ALQUILER_VACIO, ...alquiler } },
       estado2026
     );
   };

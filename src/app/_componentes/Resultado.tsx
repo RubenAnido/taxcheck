@@ -8,7 +8,7 @@ import { Reparto } from "./Reparto";
 const GRUPOS: { titulo: string; pasos: string[] }[] = [
   {
     titulo: "Sobre qué se calcula",
-    pasos: ["ingresos", "seguridad-social", "otros-gastos", "reduccion-trabajo", "ahorro"],
+    pasos: ["ingresos", "seguridad-social", "otros-gastos", "reduccion-trabajo", "ahorro", "ventas", "perdidas"],
   },
   {
     titulo: "Cuánto impuesto te corresponde",
@@ -57,7 +57,7 @@ function Retenciones({ r }: { r: ResultadoRenta }) {
           ))}
           {r.ahorro && (
             <tr className="border-b border-stone-300 align-top">
-              <th scope="row" className="py-2 text-left font-normal">Intereses y dividendos</th>
+              <th scope="row" className="py-2 text-left font-normal">Tus ahorros</th>
               <td className={celda}>{euros(r.ahorro.integro)}</td>
               <td className={celda}>
                 {euros(r.ahorro.retenido)}
@@ -89,15 +89,16 @@ function Ahorros({ a }: { a: NonNullable<ResultadoRenta["ahorro"]> }) {
   return (
     <section aria-labelledby="ahorro" className="mt-10">
       <h2 id="ahorro" className="text-2xl font-bold">
-        Tus ahorros pagan {euros(a.impuesto)}
+        {Number(a.impuesto) === 0 ? "Tus ahorros no pagan impuesto" : `Tus ahorros pagan ${euros(a.impuesto)}`}
       </h2>
       <p className="mt-2">
-        Los intereses y dividendos no se suman al sueldo. Pagan aparte: el 19 % de los primeros
+        {a.hayVentas ? "Lo que ganas al vender, los intereses y los dividendos" : "Los intereses y dividendos"}{" "}
+        no se suman al sueldo. Pagan aparte: el 19 % de los primeros
         6.000 € y algo más de lo que pase de ahí. La mitad es para el Estado y la otra mitad para tu
         comunidad, salvo si aprovechas aquí parte de tu mínimo personal, que puede ser distinto en
         cada una.
       </p>
-      <p className="mt-2">
+      {Number(a.impuesto) + Number(a.retenido) > 0 && <p className="mt-2">
         Ya te retuvieron <strong className="tabular-nums">{euros(a.retenido)}</strong>
         {diferencia === 0 ? (
           ": justo lo que tocaba."
@@ -108,7 +109,17 @@ function Ahorros({ a }: { a: NonNullable<ResultadoRenta["ahorro"]> }) {
             resultado de arriba.
           </>
         )}
-      </p>
+      </p>}
+      {Number(a.pendienteDelAno) + Number(a.pendienteAnterior) > 0 && (
+        <p className="mt-2">
+          <strong>Guarda este dato:</strong> te quedan pérdidas sin restar,{" "}
+          {[
+            ...(Number(a.pendienteDelAno) > 0 ? [`${euros(a.pendienteDelAno)} de este año`] : []),
+            ...(Number(a.pendienteAnterior) > 0 ? [`${euros(a.pendienteAnterior)} de años anteriores`] : []),
+          ].join(" y ")}
+          . Cada pérdida se puede restar en los cuatro años siguientes.
+        </p>
+      )}
     </section>
   );
 }
