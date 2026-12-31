@@ -9,6 +9,8 @@ const fuente = (articulo: string): Fuente => ({
   estado: "definitivo",
 });
 
+const fuenteAhorro = (articulo: string): Fuente => ({ ...fuente(articulo), comprobado: "2026-12-31" });
+
 export const estado2025: ValoresEstado = {
   ejercicio: 2025,
   haySimuladorOficial: true,
@@ -22,6 +24,16 @@ export const estado2025: ValoresEstado = {
       { hasta: null, cuotaPrevia: "62950.75", tipo: "24.5" },
     ],
     fuente: fuente("art. 63"),
+  },
+  ahorro: {
+    tramos: [
+      { hasta: "6000", cuotaPrevia: "0", tipo: "9.5" },
+      { hasta: "50000", cuotaPrevia: "570", tipo: "10.5" },
+      { hasta: "200000", cuotaPrevia: "5190", tipo: "11.5" },
+      { hasta: "300000", cuotaPrevia: "22440", tipo: "13.5" },
+      { hasta: null, cuotaPrevia: "35940", tipo: "15" },
+    ],
+    fuentes: [fuenteAhorro("art. 66"), fuenteAhorro("art. 76")],
   },
   minimoContribuyente: {
     general: "5550",
@@ -49,6 +61,7 @@ export const estado2025: ValoresEstado = {
     intermedia: "2364.34",
     coeficiente2: "1.14",
     limite: "19747.5",
+    otrasRentas: "6500",
     fuente: fuente("art. 20"),
   },
   deduccionSalarioMinimo: {
@@ -86,6 +99,7 @@ export const estado2025: ValoresEstado = {
     limiteGeneral: "22000",
     limiteVariosPagadores: "15876",
     otrosPagadores: "1500",
+    ahorro: "1600",
     fuente: fuente("art. 96"),
   },
   repartoIrpf: {

@@ -1,6 +1,6 @@
 # TaxCheck
 
-Web gratuita que explica la nómina y la renta en España. Está en construcción: de momento calcula la renta de 2026 en las 15 comunidades de régimen común, con uno o varios pagadores, con o sin hijos, y con la deducción por maternidad.
+Web gratuita que explica la nómina y la renta en España. Está en construcción: de momento calcula la renta de 2026 en las 15 comunidades de régimen común, con uno o varios pagadores, con o sin hijos, con la deducción por maternidad y con intereses y dividendos.
 
 - [Requisitos de la fase 1](docs/requisitos.md)
 - [Plan de la primera entrega](docs/plan-entrega-1.md)

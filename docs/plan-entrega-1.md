@@ -79,6 +79,14 @@ Los pasos 1 a 10 no publican nada.
 - **Contraste.** Siete casos de 2025: año entero, nacimiento, tercer cumpleaños en enero, marzo y noviembre, alta posterior al parto e impuesto cero. No se ha podido ver en el simulador el resultado final cuando se cobró por adelantado: ahí se sigue la ley (art. 81.4).
 - **Sin calcular.** Adopción y acogimiento, muerte de la madre o cambio de custodia a mitad de año, y los meses con el complemento de ayuda para la infancia. El formulario avisa de los dos últimos casos.
 
+### Intereses y dividendos
+
+- **Contraste.** 21 casos de 2025 en cinco comunidades coinciden con el simulador, con salario mínimo, paro, hijos y todos los tramos menos el cuarto (de 200.000 a 300.000 €).
+- **El límite de 6.500 €.** Con más que eso en otras rentas se pierden la reducción por trabajo y la deducción ligada al salario mínimo. La ley no dice si es bruto o neto. El simulador usa el neto: con 6.700 € de dividendos y 300 € de gastos no se pierden. Para la reducción solo cuenta el ahorro; para la deducción se suma también el paro.
+- **Límite de esa deducción.** Se calcula solo con la cuota del sueldo, sin la del ahorro.
+- **El mínimo que sobra** del sueldo rebaja el impuesto del ahorro (art. 56.2).
+- **Sin calcular.** Lo pagado a otro país por dividendos, y tener más gastos que ingresos. Las letras del Tesoro no llevan retención y tienen otro límite para declarar (1.000 €): la web lo avisa.
+
 ### Privacidad
 
 - **El navegador bloquea los envíos.** La web publicada lleva una política de seguridad (CSP) que impide enviar datos a otras webs o cargar algo de ellas. No se aplica con `npm run dev`.

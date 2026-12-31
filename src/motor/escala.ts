@@ -1,4 +1,4 @@
-import type { Escala } from "@/valores/tipos";
+import type { Tramo } from "@/valores/tipos";
 import { D, centimos } from "./dinero";
 
 /**
@@ -6,7 +6,7 @@ import { D, centimos } from "./dinero";
  * cae en su tramo. A la cuota que la norma da para los tramos anteriores se
  * le suma la del último, y se redondea al céntimo.
  */
-export function aplicarEscala(base: D, escala: Escala): D {
+export function aplicarEscala(base: D, escala: { tramos: Tramo[] }): D {
   let desde = new D(0);
   for (const { hasta, tipo, cuotaPrevia } of escala.tramos) {
     if (hasta === null || base.lte(hasta)) {

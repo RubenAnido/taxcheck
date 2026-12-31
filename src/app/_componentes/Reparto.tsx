@@ -34,6 +34,11 @@ function Muestra({ id }: { id: Destino }) {
 export function Reparto({ r, reparto }: { r: ResultadoRenta; reparto: DatosReparto }) {
   const { partes, desgloseIrpf, irpf, cotizacion } = reparto;
   const empresa = partes.find((p) => p.id === "empresa");
+  const cobrado = `${euros(r.ingresosIntegros)} brutos${
+    Number(reparto.ahorro) > 0
+      ? ` por tu trabajo y ${euros(reparto.ahorro)} de tus ahorros${r.ahorro?.integro === r.ahorro?.base ? "" : ", sin los gastos del banco"}`
+      : ""
+  }`;
   const nombres: Record<Destino, string> = {
     persona: "Para ti",
     comunidad: r.comunidad,
@@ -49,8 +54,8 @@ export function Reparto({ r, reparto }: { r: ResultadoRenta; reparto: DatosRepar
       </h2>
       <p className="mt-2">
         {empresa
-          ? `Cobraste ${euros(r.ingresosIntegros)} brutos. Además, la empresa cotizó por ti unos ${euros(empresa.importe)}, que no salen de tu sueldo. Así se reparte todo:`
-          : `Cobraste ${euros(r.ingresosIntegros)} brutos. Así se reparten:`}
+          ? `Cobraste ${cobrado}. Además, la empresa cotizó por ti unos ${euros(empresa.importe)}, que no salen de tu sueldo. Así se reparte todo:`
+          : `Cobraste ${cobrado}. Así se reparten:`}
       </p>
 
       <div aria-hidden="true" className="mt-5 flex h-7 gap-0.5">

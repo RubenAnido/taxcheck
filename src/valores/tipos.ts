@@ -51,6 +51,12 @@ export interface ValoresEstado {
   /** Si ya existe Renta WEB Open de ese año y se han comparado los casos. */
   haySimuladorOficial: boolean;
   escalaGeneral: Escala;
+  /** Intereses, dividendos y ventas (LIRPF, arts. 66 y 76). */
+  ahorro: {
+    /** Cada parte, la del Estado y la de la comunidad, usa esta misma escala. */
+    tramos: Tramo[];
+    fuentes: Fuente[];
+  };
   minimoContribuyente: MinimoContribuyente;
   minimoHijos: MinimoHijos;
   /** Condiciones para que un hijo dé derecho al mínimo. */
@@ -75,6 +81,8 @@ export interface ValoresEstado {
     coeficiente2: Decimal;
     /** Desde este rendimiento ya no hay reducción. */
     limite: Decimal;
+    /** Con más que esto en otras rentas, como intereses, no hay reducción. */
+    otrasRentas: Decimal;
     fuente: Fuente;
   };
   /** Deducción ligada al salario mínimo (LIRPF, disp. adic. 61.ª). */
@@ -107,6 +115,8 @@ export interface ValoresEstado {
     /** Límite si el segundo pagador y los siguientes superan `otrosPagadores`. */
     limiteVariosPagadores: Decimal;
     otrosPagadores: Decimal;
+    /** Límite de intereses y dividendos, sin descontar gastos. */
+    ahorro: Decimal;
     fuente: Fuente;
   };
   /** Norma que dice cómo calcula cada pagador su retención. */

@@ -1,0 +1,838 @@
+{
+  "origen": "Renta WEB Open, ejercicio 2025",
+  "comparado": "2026-12-31",
+  "nota": "Personas inventadas. Los números de «simulador» son las casillas del modelo 100 o las líneas de su resumen. 0414 es la diferencia entre la cuota líquida total y la 0595.",
+  "casos": [
+    {
+      "id": "asturias-pierde-la-reduccion",
+      "comunidad": "asturias",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "15000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "972.00",
+            "retencion": "3000.00"
+          }
+        ],
+        "ahorro": {
+          "intereses": "3000.00",
+          "dividendos": "4000.00",
+          "gastos": "0.00",
+          "retencion": "1330.00"
+        }
+      },
+      "simulador": {
+        "baseGeneral": "12028.00",
+        "baseAhorro": "7000.00",
+        "minimoEstatal": "5550.00",
+        "minimoAutonomico": "6105.00",
+        "0545": "1290.41",
+        "0546": "1208.07",
+        "0414": "0.00",
+        "0595": "2498.48",
+        "retenciones": "4330.00",
+        "resultado": "-1831.52"
+      }
+    },
+    {
+      "id": "canarias-deduccion-limitada-al-sueldo",
+      "comunidad": "canarias",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "16000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "1036.80",
+            "retencion": "3200.00"
+          }
+        ],
+        "ahorro": {
+          "intereses": "6000.00",
+          "dividendos": "0.00",
+          "gastos": "0.00",
+          "retencion": "1140.00"
+        }
+      },
+      "simulador": {
+        "baseGeneral": "5855.80",
+        "baseAhorro": "6000.00",
+        "minimoEstatal": "5550.00",
+        "minimoAutonomico": "5606.00",
+        "0545": "599.05",
+        "0546": "592.48",
+        "0414": "51.53",
+        "0595": "1140.00",
+        "retenciones": "4340.00",
+        "resultado": "-3200.00"
+      }
+    },
+    {
+      "id": "cataluna-dividendos-altos",
+      "comunidad": "cataluna",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "60000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "3817.63",
+            "retencion": "12000.00"
+          }
+        ],
+        "ahorro": {
+          "intereses": "0.00",
+          "dividendos": "60000.00",
+          "gastos": "50.00",
+          "retencion": "11400.00"
+        }
+      },
+      "simulador": {
+        "baseGeneral": "54182.37",
+        "baseAhorro": "59950.00",
+        "minimoEstatal": "5550.00",
+        "minimoAutonomico": "5550.00",
+        "0545": "13681.49",
+        "0546": "13996.21",
+        "0414": "0.00",
+        "0595": "27677.70",
+        "retenciones": "23400.00",
+        "resultado": "4277.70"
+      }
+    },
+    {
+      "id": "comunitat-valenciana-tres-hijos",
+      "comunidad": "comunitat-valenciana",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [
+          {
+            "nacimiento": 2010,
+            "reparto": "mitad"
+          },
+          {
+            "nacimiento": 2014,
+            "reparto": "mitad"
+          },
+          {
+            "nacimiento": 2018,
+            "reparto": "mitad"
+          }
+        ],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "20000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "1296.00",
+            "retencion": "4000.00"
+          }
+        ],
+        "ahorro": {
+          "intereses": "5000.00",
+          "dividendos": "0.00",
+          "gastos": "0.00",
+          "retencion": "950.00"
+        }
+      },
+      "simulador": {
+        "baseGeneral": "15514.41",
+        "baseAhorro": "5000.00",
+        "minimoEstatal": "10100.00",
+        "minimoAutonomico": "11110.00",
+        "0545": "1065.98",
+        "0546": "976.83",
+        "0414": "0.00",
+        "0595": "2042.81",
+        "retenciones": "4950.00",
+        "resultado": "-2907.19"
+      }
+    },
+    {
+      "id": "madrid-todo-cabe-en-el-minimo",
+      "comunidad": "madrid",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "9000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "583.20",
+            "retencion": "1800.00"
+          }
+        ],
+        "ahorro": {
+          "intereses": "5000.00",
+          "dividendos": "0.00",
+          "gastos": "0.00",
+          "retencion": "950.00"
+        }
+      },
+      "simulador": {
+        "baseGeneral": "0.00",
+        "baseAhorro": "5000.00",
+        "minimoEstatal": "5550.00",
+        "minimoAutonomico": "5956.65",
+        "0545": "0.00",
+        "0546": "0.00",
+        "0414": "0.00",
+        "0595": "0.00",
+        "retenciones": "2750.00",
+        "resultado": "-2750.00"
+      }
+    },
+    {
+      "id": "madrid-pierde-la-reduccion",
+      "comunidad": "madrid",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "15000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "972.00",
+            "retencion": "3000.00"
+          }
+        ],
+        "ahorro": {
+          "intereses": "3000.00",
+          "dividendos": "4000.00",
+          "gastos": "0.00",
+          "retencion": "1330.00"
+        }
+      },
+      "simulador": {
+        "baseGeneral": "12028.00",
+        "baseAhorro": "7000.00",
+        "minimoEstatal": "5550.00",
+        "minimoAutonomico": "5956.65",
+        "0545": "1290.41",
+        "0546": "1191.06",
+        "0414": "0.00",
+        "0595": "2481.47",
+        "retenciones": "4330.00",
+        "resultado": "-1848.53"
+      }
+    },
+    {
+      "id": "madrid-6700-que-con-gastos-son-6400",
+      "comunidad": "madrid",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "17800.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "1153.44",
+            "retencion": "3560.00"
+          }
+        ],
+        "ahorro": {
+          "intereses": "0.00",
+          "dividendos": "6700.00",
+          "gastos": "300.00",
+          "retencion": "1273.00"
+        }
+      },
+      "simulador": {
+        "baseGeneral": "10485.04",
+        "baseAhorro": "6400.00",
+        "minimoEstatal": "5550.00",
+        "minimoAutonomico": "5956.65",
+        "0545": "1080.83",
+        "0546": "996.91",
+        "0414": "95.20",
+        "0595": "1982.54",
+        "retenciones": "4833.00",
+        "resultado": "-2850.46"
+      }
+    },
+    {
+      "id": "madrid-tres-hijos",
+      "comunidad": "madrid",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [
+          {
+            "nacimiento": 2010,
+            "reparto": "mitad"
+          },
+          {
+            "nacimiento": 2014,
+            "reparto": "mitad"
+          },
+          {
+            "nacimiento": 2018,
+            "reparto": "mitad"
+          }
+        ],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "20000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "1296.00",
+            "retencion": "4000.00"
+          }
+        ],
+        "ahorro": {
+          "intereses": "5000.00",
+          "dividendos": "0.00",
+          "gastos": "0.00",
+          "retencion": "950.00"
+        }
+      },
+      "simulador": {
+        "baseGeneral": "15514.41",
+        "baseAhorro": "5000.00",
+        "minimoEstatal": "10100.00",
+        "minimoAutonomico": "10893.50",
+        "0545": "1065.98",
+        "0546": "915.12",
+        "0414": "0.00",
+        "0595": "1981.10",
+        "retenciones": "4950.00",
+        "resultado": "-2968.90"
+      }
+    },
+    {
+      "id": "madrid-un-hijo-y-deduccion",
+      "comunidad": "madrid",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [
+          {
+            "nacimiento": 2016,
+            "reparto": "mitad"
+          }
+        ],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "17200.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "1114.56",
+            "retencion": "3440.00"
+          }
+        ],
+        "ahorro": {
+          "intereses": "3000.00",
+          "dividendos": "0.00",
+          "gastos": "0.00",
+          "retencion": "570.00"
+        }
+      },
+      "simulador": {
+        "baseGeneral": "8941.96",
+        "baseAhorro": "3000.00",
+        "minimoEstatal": "6750.00",
+        "minimoAutonomico": "7244.58",
+        "0545": "493.24",
+        "0546": "429.28",
+        "0414": "215.20",
+        "0595": "707.32",
+        "retenciones": "4010.00",
+        "resultado": "-3302.68"
+      }
+    },
+    {
+      "id": "madrid-un-hijo-y-deduccion-limitada",
+      "comunidad": "madrid",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [
+          {
+            "nacimiento": 2016,
+            "reparto": "mitad"
+          }
+        ],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "16500.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "1069.20",
+            "retencion": "3300.00"
+          }
+        ],
+        "ahorro": {
+          "intereses": "6000.00",
+          "dividendos": "0.00",
+          "gastos": "0.00",
+          "retencion": "1140.00"
+        }
+      },
+      "simulador": {
+        "baseGeneral": "7141.70",
+        "baseAhorro": "6000.00",
+        "minimoEstatal": "6750.00",
+        "minimoAutonomico": "7244.58",
+        "0545": "607.21",
+        "0546": "560.23",
+        "0414": "37.21",
+        "0595": "1130.23",
+        "retenciones": "4440.00",
+        "resultado": "-3309.77"
+      }
+    },
+    {
+      "id": "madrid-6500-justos",
+      "comunidad": "madrid",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "18000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "1166.40",
+            "retencion": "3600.00"
+          }
+        ],
+        "ahorro": {
+          "intereses": "6500.00",
+          "dividendos": "0.00",
+          "gastos": "0.00",
+          "retencion": "1235.00"
+        }
+      },
+      "simulador": {
+        "baseGeneral": "10999.40",
+        "baseAhorro": "6500.00",
+        "minimoEstatal": "5550.00",
+        "minimoAutonomico": "5956.65",
+        "0545": "1140.19",
+        "0546": "1051.13",
+        "0414": "55.20",
+        "0595": "2136.12",
+        "retenciones": "4835.00",
+        "resultado": "-2698.88"
+      }
+    },
+    {
+      "id": "madrid-intereses-dividendos-y-gastos",
+      "comunidad": "madrid",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "30000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "1944.00",
+            "retencion": "6000.00"
+          }
+        ],
+        "ahorro": {
+          "intereses": "500.00",
+          "dividendos": "1000.00",
+          "gastos": "20.00",
+          "retencion": "285.00"
+        }
+      },
+      "simulador": {
+        "baseGeneral": "26056.00",
+        "baseAhorro": "1480.00",
+        "minimoEstatal": "5550.00",
+        "minimoAutonomico": "5956.65",
+        "0545": "2604.50",
+        "0546": "2276.39",
+        "0414": "0.00",
+        "0595": "4880.89",
+        "retenciones": "6285.00",
+        "resultado": "-1404.11"
+      }
+    },
+    {
+      "id": "madrid-ultimo-tramo",
+      "comunidad": "madrid",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "40000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "2592.00",
+            "retencion": "8000.00"
+          }
+        ],
+        "ahorro": {
+          "intereses": "310000.00",
+          "dividendos": "0.00",
+          "gastos": "0.00",
+          "retencion": "58900.00"
+        }
+      },
+      "simulador": {
+        "baseGeneral": "35408.00",
+        "baseAhorro": "310000.00",
+        "minimoEstatal": "5550.00",
+        "minimoAutonomico": "5956.65",
+        "0545": "41313.98",
+        "0546": "40772.84",
+        "0414": "0.00",
+        "0595": "82086.82",
+        "retenciones": "66900.00",
+        "resultado": "15186.82"
+      }
+    },
+    {
+      "id": "madrid-con-paro-sin-pasar-de-6500",
+      "comunidad": "madrid",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "14500.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "942.50",
+            "retencion": "500.00"
+          },
+          {
+            "tipo": "paro",
+            "dinerario": "3000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "195.00",
+            "retencion": "0.00"
+          }
+        ],
+        "ahorro": {
+          "intereses": "3600.00",
+          "dividendos": "0.00",
+          "gastos": "0.00",
+          "retencion": "684.00"
+        }
+      },
+      "simulador": {
+        "baseGeneral": "9703.87",
+        "baseAhorro": "3600.00",
+        "minimoEstatal": "5550.00",
+        "minimoAutonomico": "5956.65",
+        "0545": "736.62",
+        "0546": "660.51",
+        "0414": "340.00",
+        "0595": "1057.13",
+        "retenciones": "1184.00",
+        "resultado": "-126.87"
+      }
+    },
+    {
+      "id": "madrid-con-paro-pasando-de-6500",
+      "comunidad": "madrid",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "14500.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "942.50",
+            "retencion": "500.00"
+          },
+          {
+            "tipo": "paro",
+            "dinerario": "3000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "195.00",
+            "retencion": "0.00"
+          }
+        ],
+        "ahorro": {
+          "intereses": "4500.00",
+          "dividendos": "0.00",
+          "gastos": "0.00",
+          "retencion": "855.00"
+        }
+      },
+      "simulador": {
+        "baseGeneral": "9703.87",
+        "baseAhorro": "4500.00",
+        "minimoEstatal": "5550.00",
+        "minimoAutonomico": "5956.65",
+        "0545": "822.12",
+        "0546": "746.01",
+        "0414": "0.00",
+        "0595": "1568.13",
+        "retenciones": "1355.00",
+        "resultado": "213.13"
+      }
+    },
+    {
+      "id": "madrid-un-centimo-sobre-6500",
+      "comunidad": "madrid",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "18000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "1166.40",
+            "retencion": "3600.00"
+          }
+        ],
+        "ahorro": {
+          "intereses": "6500.01",
+          "dividendos": "0.00",
+          "gastos": "0.00",
+          "retencion": "1235.00"
+        }
+      },
+      "simulador": {
+        "baseGeneral": "14833.60",
+        "baseAhorro": "6500.01",
+        "minimoEstatal": "5550.00",
+        "minimoAutonomico": "5956.65",
+        "0545": "1564.03",
+        "0546": "1409.41",
+        "0414": "0.00",
+        "0595": "2973.44",
+        "retenciones": "4835.00",
+        "resultado": "-1861.56"
+      }
+    },
+    {
+      "id": "madrid-con-salario-minimo",
+      "comunidad": "madrid",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "17500.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "1134.00",
+            "retencion": "3500.00"
+          }
+        ],
+        "ahorro": {
+          "intereses": "1000.00",
+          "dividendos": "0.00",
+          "gastos": "0.00",
+          "retencion": "190.00"
+        }
+      },
+      "simulador": {
+        "baseGeneral": "9713.50",
+        "baseAhorro": "1000.00",
+        "minimoEstatal": "5550.00",
+        "minimoAutonomico": "5956.65",
+        "0545": "490.53",
+        "0546": "414.33",
+        "0414": "155.20",
+        "0595": "749.66",
+        "retenciones": "3690.00",
+        "resultado": "-2940.34"
+      }
+    },
+    {
+      "id": "madrid-intereses-y-dividendos-con-salario-minimo",
+      "comunidad": "madrid",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "16800.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "1088.64",
+            "retencion": "3360.00"
+          }
+        ],
+        "ahorro": {
+          "intereses": "4000.00",
+          "dividendos": "2000.00",
+          "gastos": "0.00",
+          "retencion": "1140.00"
+        }
+      },
+      "simulador": {
+        "baseGeneral": "7913.24",
+        "baseAhorro": "6000.00",
+        "minimoEstatal": "5550.00",
+        "minimoAutonomico": "5956.65",
+        "0545": "794.51",
+        "0546": "736.31",
+        "0414": "295.20",
+        "0595": "1235.62",
+        "retenciones": "4500.00",
+        "resultado": "-3264.38"
+      }
+    },
+    {
+      "id": "madrid-deduccion-limitada-al-sueldo",
+      "comunidad": "madrid",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "16000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "1036.80",
+            "retencion": "3200.00"
+          }
+        ],
+        "ahorro": {
+          "intereses": "6000.00",
+          "dividendos": "0.00",
+          "gastos": "0.00",
+          "retencion": "1140.00"
+        }
+      },
+      "simulador": {
+        "baseGeneral": "5855.80",
+        "baseAhorro": "6000.00",
+        "minimoEstatal": "5550.00",
+        "minimoAutonomico": "5956.65",
+        "0545": "599.05",
+        "0546": "560.42",
+        "0414": "29.05",
+        "0595": "1130.42",
+        "retenciones": "4340.00",
+        "resultado": "-3209.58"
+      }
+    },
+    {
+      "id": "madrid-sobra-minimo-del-sueldo",
+      "comunidad": "madrid",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "15500.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "1004.40",
+            "retencion": "3100.00"
+          }
+        ],
+        "ahorro": {
+          "intereses": "6000.00",
+          "dividendos": "0.00",
+          "gastos": "0.00",
+          "retencion": "1140.00"
+        }
+      },
+      "simulador": {
+        "baseGeneral": "5193.60",
+        "baseAhorro": "6000.00",
+        "minimoEstatal": "5550.00",
+        "minimoAutonomico": "5956.65",
+        "0545": "536.14",
+        "0546": "497.51",
+        "0414": "0.00",
+        "0595": "1033.65",
+        "retenciones": "4240.00",
+        "resultado": "-3206.35"
+      }
+    },
+    {
+      "id": "madrid-sobra-minimo-y-poco-ahorro",
+      "comunidad": "madrid",
+      "datos": {
+        "nacimiento": 1985,
+        "hijos": [],
+        "pagadores": [
+          {
+            "tipo": "empresa",
+            "dinerario": "15000.00",
+            "especie": "0.00",
+            "ingresoACuenta": "0.00",
+            "ingresoACuentaRepercutido": "0.00",
+            "seguridadSocial": "972.00",
+            "retencion": "3000.00"
+          }
+        ],
+        "ahorro": {
+          "intereses": "1500.00",
+          "dividendos": "0.00",
+          "gastos": "0.00",
+          "retencion": "285.00"
+        }
+      },
+      "simulador": {
+        "baseGeneral": "4726.00",
+        "baseAhorro": "1500.00",
+        "minimoEstatal": "5550.00",
+        "minimoAutonomico": "5956.65",
+        "0545": "64.22",
+        "0546": "25.59",
+        "0414": "0.00",
+        "0595": "89.81",
+        "retenciones": "3285.00",
+        "resultado": "-3195.19"
+      }
+    }
+  ]
+}

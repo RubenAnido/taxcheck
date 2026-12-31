@@ -33,11 +33,21 @@ export interface DatosHijo {
   maternidad?: DatosMaternidad | null;
 }
 
+/** Intereses y dividendos de España, con lo que dicen los certificados del banco. */
+export interface DatosAhorro {
+  intereses: string;
+  dividendos: string;
+  /** Solo administración y depósito de acciones, fondos o bonos. */
+  gastos: string;
+  retencion: string;
+}
+
 export interface DatosRenta {
   nacimiento: number;
   /** Solo los que dan derecho al mínimo: el motor comprueba la edad. */
   hijos: DatosHijo[];
   pagadores: DatosPagador[];
+  ahorro?: DatosAhorro | null;
 }
 
 export interface RetencionPagador {
@@ -88,9 +98,25 @@ export interface ResultadoRenta {
   rendimientoPrevio: string;
   otrosGastos: string;
   reduccionTrabajo: string;
+  /** Lo que tributa con la escala general: el sueldo. */
   baseLiquidable: string;
+  /** Intereses y dividendos. `null` si no hay. */
+  ahorro: {
+    integro: string;
+    /** Sin gastos: lo que tributa con la escala del ahorro. */
+    base: string;
+    impuesto: string;
+    retenido: string;
+    /** Retenido entre íntegro: "19.00" es el 19 %. */
+    porcentajeRetenido: string;
+    /** Impuesto menos retención. Positivo: retuvieron de menos. */
+    diferencia: string;
+  } | null;
+  /** Sueldos, paro, intereses y dividendos, antes de descuentos. */
+  totalCobrado: string;
   minimoEstatal: string;
   minimoAutonomico: string;
+  /** Con la parte del ahorro incluida, igual que la autonómica. */
   cuotaEstatal: string;
   /** Antes de la deducción de la comunidad. */
   cuotaAutonomica: string;
@@ -213,6 +239,7 @@ const sumar = (pagadores: Pagador[], valor: (p: Pagador) => D) =>
 
 function obligacionDeDeclarar(
   pagadores: Pagador[],
+  ahorro: D,
   v: ValoresEstado["obligacionDeclarar"],
 ): ObligacionDeclarar {
   const total = sumar(pagadores, (p) => p.ingresos);
@@ -220,7 +247,12 @@ function obligacionDeDeclarar(
   const otros = total.minus(mayor);
   const varios = otros.gt(v.otrosPagadores);
   const limite = new D(varios ? v.limiteVariosPagadores : v.limiteGeneral);
-  const obligado = total.gt(limite);
+  const porTrabajo = total.gt(limite);
+  const porAhorro = ahorro.gt(v.ahorro);
+  const obligado = porTrabajo || porAhorro;
+  const delAhorro = ahorro.isZero()
+    ? ""
+    : ` De intereses y dividendos ganaste ${e(ahorro)}: ${porAhorro ? "superas" : "no superas"} su límite, que es de ${e(new D(v.ahorro))}.`;
   const regla =
     pagadores.length === 1
       ? `Con un solo pagador, el límite es de ${e(limite)}.`
@@ -229,15 +261,16 @@ function obligacionDeDeclarar(
         : `Tienes varios pagadores, pero sin contar al que más te dio cobraste ${e(otros)}: no pasa de ${e(new D(v.otrosPagadores))}. Se mantiene el límite de ${e(limite)}.`;
   return {
     obligado,
-    soloPorVariosPagadores: obligado && varios && total.lte(v.limiteGeneral),
-    motivo: `${regla} Cobraste ${e(total)}: ${obligado ? "lo superas" : "no lo superas"}.`,
+    soloPorVariosPagadores: porTrabajo && !porAhorro && varios && total.lte(v.limiteGeneral),
+    motivo: `${regla} Cobraste ${e(total)}: ${porTrabajo ? "lo superas" : "no lo superas"}.${delAhorro}`,
     fuente: v.fuente,
   };
 }
 
 /**
  * La renta de un año para una persona con uno o varios pagadores, con o sin
- * hijos, en declaración individual y sin otras rentas.
+ * hijos, en declaración individual, con sus intereses y dividendos y sin otras
+ * rentas.
  */
 export function calcularRenta(
   datos: DatosRenta,
@@ -263,6 +296,19 @@ export function calcularRenta(
   const pagadores = leerPagadores(datos.pagadores);
   const varios = pagadores.length > 1;
   const seguridadSocial = sumar(pagadores, (p) => p.seguridadSocial);
+
+  const importeAhorro = (nombre: string, campo: keyof DatosAhorro) =>
+    leerImporte(nombre, datos.ahorro?.[campo] ?? "0");
+  const intereses = importeAhorro("Intereses", "intereses");
+  const dividendos = importeAhorro("Dividendos", "dividendos");
+  const gastosAhorro = importeAhorro("Gastos de administración y depósito", "gastos");
+  const retenidoAhorro = importeAhorro("Retención de intereses y dividendos", "retencion");
+  const integroAhorro = intereses.plus(dividendos);
+  // Con más gastos que ingresos habría una pérdida para otros años: no se calcula.
+  if (gastosAhorro.gt(integroAhorro)) {
+    throw new RangeError("Los gastos no pueden superar a los intereses y dividendos");
+  }
+  const baseAhorro = integroAhorro.minus(gastosAhorro);
 
   const pasos: Paso[] = [];
   const anotar = (
@@ -322,7 +368,10 @@ export function calcularRenta(
   });
 
   const vr = estado.reduccionTrabajo;
-  const reduccionTeorica = reduccionPorTrabajo(previo, vr);
+  // La ley no dice si es bruto o neto. El simulador compara el neto de gastos.
+  // Comprobado con Renta WEB Open de 2025 el 31-12-2026.
+  const muchoAhorro = baseAhorro.gt(vr.otrasRentas);
+  const reduccionTeorica = muchoAhorro ? cero : reduccionPorTrabajo(previo, vr);
   const reduccion = D.min(neto, reduccionTeorica);
   const base = neto.minus(reduccion);
   anotar({
@@ -331,11 +380,27 @@ export function calcularRenta(
     queEs: "Una rebaja de los ingresos que tributan, pensada para sueldos bajos.",
     importe: reduccion,
     operacion: `${e(neto)} − ${e(reduccion)} = ${e(base)}`,
-    motivo: previo.lt(vr.limite)
+    motivo: previo.lt(vr.limite) && muchoAhorro
+      ? `No se aplica: tus intereses y dividendos, sin gastos, son ${e(baseAhorro)}, y el máximo es ${e(new D(vr.otrasRentas))}.`
+      : previo.lt(vr.limite)
       ? `Tus ingresos menos la Seguridad Social son ${e(previo)}, por debajo del límite de ${e(new D(vr.limite))}. Cuanto más bajos, mayor es la reducción.`
       : `No se aplica: tus ingresos menos la Seguridad Social son ${e(previo)}, y tendrían que ser menos de ${e(new D(vr.limite))}.`,
     fuentes: [vr.fuente],
   });
+
+  if (integroAhorro.gt(0)) {
+    anotar({
+      id: "ahorro",
+      nombre: "Intereses y dividendos",
+      queEs: "Lo que ganaste con tus ahorros: intereses de cuentas y depósitos, y beneficios que reparten las empresas.",
+      importe: baseAhorro,
+      operacion: `${e(intereses)} de intereses + ${e(dividendos)} de dividendos − ${e(gastosAhorro)} de gastos = ${e(baseAhorro)}`,
+      motivo: "No se suman a tu sueldo: tributan aparte, con una escala propia que empieza en el 19 %.",
+      fuentes: [
+        { ...estado.ahorro.fuentes[0]!, norma: "Ley 35/2006, del IRPF, arts. 25, 26 y 46" },
+      ],
+    });
+  }
 
   // 3. Las dos cuotas
   const cuota = (
@@ -370,7 +435,16 @@ export function calcularRenta(
         ...(hijos.length > 0 ? [minimosHijos.fuente] : []),
       ],
     });
-    return { minimo, importe, porHijo, deHijos };
+    // El mínimo que no cabe en el sueldo se aprovecha en el ahorro.
+    const minimoAhorro = D.min(baseAhorro, D.max(cero, minimo.minus(base)));
+    const ahorroSobreBase = aplicarEscala(baseAhorro, estado.ahorro);
+    const ahorroSobreMinimo = aplicarEscala(minimoAhorro, estado.ahorro);
+    const delAhorro = ahorroSobreBase.minus(ahorroSobreMinimo);
+    return {
+      minimo, general: importe, porHijo, deHijos,
+      minimoAhorro, ahorroSobreBase, ahorroSobreMinimo, delAhorro,
+      importe: importe.plus(delAhorro),
+    };
   };
   const cuotaEstado = cuota(
     "estado",
@@ -384,7 +458,29 @@ export function calcularRenta(
     comunidad.minimoContribuyente,
     comunidad.minimoHijos,
   );
-  const obligacion = obligacionDeDeclarar(pagadores, estado.obligacionDeclarar);
+  const impuestoAhorro = cuotaEstado.delAhorro.plus(cuotaComunidad.delAhorro);
+  if (integroAhorro.gt(0)) {
+    const cuentaDe = (nombre: string, c: typeof cuotaEstado) =>
+      `Para ${nombre}: escala sobre ${e(baseAhorro)} = ${e(c.ahorroSobreBase)}${
+        c.minimoAhorro.gt(0)
+          ? `; menos escala sobre los ${e(c.minimoAhorro)} de mínimo que te sobran, ${e(c.ahorroSobreMinimo)} = ${e(c.delAhorro)}`
+          : ""
+      }`;
+    const sobraMinimo = cuotaEstado.minimoAhorro.gt(0) || cuotaComunidad.minimoAhorro.gt(0);
+    anotar({
+      id: "cuota-ahorro",
+      nombre: "Impuesto por intereses y dividendos",
+      queEs: "Lo que pagan tus ahorros. Usa una escala propia, igual en todas las comunidades: del 19 % al 30 %.",
+      importe: impuestoAhorro,
+      operacion: `${cuentaDe("el Estado", cuotaEstado)}. ${cuentaDe(comunidad.enFrase, cuotaComunidad)}. Suma: ${e(impuestoAhorro)}`,
+      motivo: sobraMinimo
+        ? "Una parte de tu mínimo personal y familiar no cabía en el sueldo: la aprovechas aquí y pagas menos."
+        : "Tu mínimo personal y familiar ya se usó entero con el sueldo, así que aquí no rebaja nada.",
+      destino: `Lo pagas tú. El Estado recibe ${e(cuotaEstado.delAhorro)} y ${comunidad.enFrase}, ${e(cuotaComunidad.delAhorro)}.`,
+      fuentes: estado.ahorro.fuentes,
+    });
+  }
+  const obligacion = obligacionDeDeclarar(pagadores, integroAhorro, estado.obligacionDeclarar);
   let deduccionComunidad = cero;
   if (comunidad.deduccionVariosPagadores && varios) {
     const exceso = cuotaComunidad.importe.minus(cuotaEstado.importe);
@@ -405,8 +501,8 @@ export function calcularRenta(
     });
   }
   const liquidaComunidad = cuotaComunidad.importe.minus(deduccionComunidad);
-  const suma = cuotaEstado.importe.plus(cuotaComunidad.importe);
-  const sumaLiquida = suma.minus(deduccionComunidad);
+  const sumaGeneral = cuotaEstado.general.plus(cuotaComunidad.general);
+  const sumaLiquida = sumaGeneral.plus(impuestoAhorro).minus(deduccionComunidad);
 
   // 4. La deducción ligada al salario mínimo
   const vd = estado.deduccionSalarioMinimo;
@@ -418,13 +514,13 @@ export function calcularRenta(
   const netoDe = (previoParcial: D) =>
     previo.isZero() ? cero : previoParcial.minus(otrosGastos.times(previoParcial).div(previo));
   const previoSueldo = sueldo.minus(sumar(empresas, (p) => p.seguridadSocial));
-  const otrasRentas = centimos(netoDe(previo.minus(previoSueldo)));
+  const otrasRentas = centimos(netoDe(previo.minus(previoSueldo)).plus(baseAhorro));
   const excesoOtras = otrasRentas.gt(vd.otrasRentas);
   const deduccionTeorica =
     sueldo.isZero() || excesoOtras ? cero : deduccionPorSalarioMinimo(sueldo, vd);
   const cuotaDelSueldo = base.isZero()
     ? cero
-    : centimos(suma.times(D.min(1, netoDe(previoSueldo).div(base))));
+    : centimos(sumaGeneral.times(D.min(1, netoDe(previoSueldo).div(base))));
   const deduccion = D.min(cuotaDelSueldo, deduccionTeorica, sumaLiquida);
   const impuesto = sumaLiquida.minus(deduccion);
   anotar({
@@ -438,7 +534,7 @@ export function calcularRenta(
       : sueldo.gte(vd.limite)
         ? `No se aplica: tu sueldo es de ${e(sueldo)}, y tendría que ser de menos de ${e(new D(vd.limite))}.`
         : excesoOtras
-          ? `No se aplica: además del sueldo cobraste paro. Sin gastos son ${e(otrasRentas)}, y el máximo es ${e(new D(vd.otrasRentas))}.`
+          ? `No se aplica: además del sueldo tuviste ${[...(empresas.length < pagadores.length ? ["paro"] : []), ...(integroAhorro.gt(0) ? ["intereses o dividendos"] : [])].join(" e ")}. Sin gastos son ${e(otrasRentas)}, y el máximo es ${e(new D(vd.otrasRentas))}.`
           : deduccionTeorica.gt(cuotaDelSueldo)
             ? `Te corresponderían ${e(deduccionTeorica)}, pero no puede superar al impuesto de tu sueldo, que es de ${e(cuotaDelSueldo)}.`
             : `Tu sueldo es de ${e(sueldo)}, por debajo del límite de ${e(new D(vd.limite))}. Se resta del total, no de la parte del Estado o de la comunidad.`,
@@ -446,7 +542,7 @@ export function calcularRenta(
   });
 
   // 5. Lo ya pagado
-  const pagado = sumar(pagadores, (p) => p.retenido);
+  const pagado = sumar(pagadores, (p) => p.retenido).plus(retenidoAhorro);
   const conMaternidad = hijos.flatMap((h) =>
     h.maternidad
       ? [
@@ -543,6 +639,17 @@ export function calcularRenta(
     otrosGastos: texto(otrosGastos),
     reduccionTrabajo: texto(reduccion),
     baseLiquidable: texto(base),
+    ahorro: integroAhorro.gt(0)
+      ? {
+          integro: texto(integroAhorro),
+          base: texto(baseAhorro),
+          impuesto: texto(impuestoAhorro),
+          retenido: texto(retenidoAhorro),
+          porcentajeRetenido: porcentaje(retenidoAhorro, integroAhorro),
+          diferencia: texto(impuestoAhorro.minus(retenidoAhorro)),
+        }
+      : null,
+    totalCobrado: texto(ingresos.plus(integroAhorro)),
     minimoEstatal: texto(cuotaEstado.minimo),
     minimoAutonomico: texto(cuotaComunidad.minimo),
     cuotaEstatal: texto(cuotaEstado.importe),
@@ -571,7 +678,7 @@ export function calcularRenta(
       retenido: texto(p.retenido),
       porcentaje: porcentaje(p.retenido, p.ingresos),
     })),
-    porcentajeImpuesto: porcentaje(impuesto, ingresos),
+    porcentajeImpuesto: porcentaje(impuesto, ingresos.plus(integroAhorro)),
     fuenteRetenciones: estado.retenciones.fuente,
     fuenteRepartoIrpf: estado.repartoIrpf.fuente,
     obligacion,

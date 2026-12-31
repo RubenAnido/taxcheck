@@ -24,6 +24,7 @@ import { cotizacion2026 } from "@/valores/2026/cotizacion";
 import { deduccionesSinCalcular2026 } from "@/valores/2026/deducciones-comunidad";
 import { estado2026 } from "@/valores/2026/estado";
 import type { ValoresComunidad } from "@/valores/tipos";
+import { Ahorro } from "./Ahorro";
 import { AhorroPorAlquiler, Alquiler } from "./Alquiler";
 import { Campo } from "./Campo";
 import { Comunidad, DeduccionesComunidad } from "./Comunidad";
@@ -70,6 +71,11 @@ const EJEMPLO_CON_PARO: Formulario = {
     },
     { ...pagadorVacio(1, "paro"), dinerario: "5.000,00", seguridadSocial: "235,00", retencion: "0" },
   ],
+};
+
+const EJEMPLO_CON_AHORRO: Formulario = {
+  ...EJEMPLO,
+  ahorro: { intereses: "600,00", dividendos: "1.200,00", gastos: "30,00", retencion: "342,00" },
 };
 
 interface Calculado {
@@ -247,6 +253,14 @@ export function Calculadora() {
           + Añadir otra empresa o el paro
         </button>
 
+        <Ahorro
+          ahorro={formulario.ahorro}
+          errores={errores}
+          alCambiar={(cambios, campo) =>
+            cambiar({ ...formulario, ahorro: { ...formulario.ahorro, ...cambios } }, campo)
+          }
+        />
+
         <Alquiler
           alquiler={formulario.alquiler}
           dudaDesde={DUDA_ALQUILER}
@@ -290,6 +304,9 @@ export function Calculadora() {
           </button>
           <button type="button" onClick={() => rellenar(EJEMPLO_CON_PARO)} className={secundario}>
             Una empresa y paro
+          </button>
+          <button type="button" onClick={() => rellenar(EJEMPLO_CON_AHORRO)} className={secundario}>
+            Una empresa y ahorros
           </button>
         </div>
       </form>

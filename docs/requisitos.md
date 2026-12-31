@@ -106,7 +106,7 @@ Cada entrega se puede publicar y usar por sí sola. Las explicaciones y los avis
 | N.º | Entrega | A quién sirve |
 |---|---|---|
 | **1** | **Renta de 2026 explicada.** Declaración individual, 15 comunidades, uno o varios pagadores, con hijos y con el reparto entre Estado, comunidad y Seguridad Social | A quien quiere saber ya si en abril pagará o le devolverán |
-| 2 | Familia completa: ascendientes, discapacidad y declaración conjunta. Intereses y dividendos | A familias que dudan entre individual y conjunta, y a quien tiene ahorros |
+| 2 | Familia completa: ascendientes, discapacidad y declaración conjunta. Los intereses y dividendos se adelantaron el 31-12-2026 | A familias que dudan entre individual y conjunta |
 | 3 | «¿Qué pasa si…?»: dos situaciones lado a lado | A quien compara decisiones |
 | 4 | Nómina explicada: un sueldo, una empresa, todo el año, con lo que paga la empresa mes a mes | A quien quiere entender su nómina o conocer su neto |
 | 5 | Cambios durante el año: subidas, atrasos, bonus, alta a mitad de mes | A quien ve que un mes cobra distinto |
@@ -138,12 +138,13 @@ Cada entrega se puede publicar y usar por sí sola. Las explicaciones y los avis
 | Por cada pagador: tipo | Empresa, o SEPE si se cobró el paro |
 | Por cada pagador: importes | Retribución en dinero, retribución en especie con su ingreso a cuenta, Seguridad Social e IRPF retenido |
 | Hijos | Año de nacimiento y si el mínimo se aplica entero o a medias |
+| Ahorros | Intereses y dividendos en bruto, gastos de administración y depósito, y retención |
 | Alquiler | Lo pagado en 2026 por la vivienda habitual y si se cumplen los requisitos |
 | Otras situaciones | Lista para marcar, solo para avisar de lo que no se calcula |
 
 Junto a cada importe, una ayuda dice dónde encontrarlo en el certificado de retenciones.
 
-**Otras situaciones que se preguntan:** intereses, dividendos o ventas, también de criptomonedas; ingresos por alquilar; segunda vivienda; plan de pensiones; hipoteca con derecho a la antigua deducción por vivienda; donativos; indemnizaciones; discapacidad o ascendientes a cargo. Si se marca alguna, el resultado lleva un aviso que dice si probablemente mejora, empeora o puede cambiar en los dos sentidos.
+**Otras situaciones que se preguntan:** ventas, también de criptomonedas; dividendos de empresas extranjeras; ingresos por alquilar; segunda vivienda; plan de pensiones; hipoteca con derecho a la antigua deducción por vivienda; donativos; indemnizaciones; discapacidad o ascendientes a cargo. Si se marca alguna, el resultado lleva un aviso que dice si probablemente mejora, empeora o puede cambiar en los dos sentidos.
 
 ### Qué se muestra
 
@@ -184,7 +185,7 @@ Junto a cada importe, una ayuda dice dónde encontrarlo en el certificado de ret
 
 ## 6. Las otras entregas
 
-**Entrega 2, familia.** Compara la declaración individual y la conjunta, y dice cuál sale mejor y por cuánto. Para una pareja se piden los datos de las dos personas. Añade intereses y dividendos, con su escala propia y su reparto entre Estado y comunidad.
+**Entrega 2, familia.** Compara la declaración individual y la conjunta, y dice cuál sale mejor y por cuánto. Para una pareja se piden los datos de las dos personas.
 
 **Entrega 3, comparar.** Dos columnas con los mismos datos y una lista de lo que cambia. No recomienda qué hacer: muestra la diferencia.
 
@@ -305,7 +306,8 @@ Resumen de lo que condiciona el alcance. Los importes de los ficheros de valores
 |---|---|---|
 | Primera entrega | **Decidido:** renta de 2026 | Hecho |
 | Año 2025 | **Decidido:** solo para probar el motor; no se ofrece al público | Hecho |
-| Intereses y dividendos | **Decidido:** en la entrega 2 | Hecho |
+| Intereses y dividendos | **Decidido el 31-12-2026:** se adelantan, antes que la declaración conjunta | Hecho |
+| Ventas de acciones, fondos y criptomonedas | Adelantarlas de la fase 3, pidiendo solo la ganancia o pérdida total | Después de los intereses |
 | Deducción estatal por alquiler | **Decidido:** en la entrega 1 | Hecho |
 | Comparar con una nómina real | Decidirlo al preparar la entrega 5 | Más adelante |
 | Tecnología | **Decidido:** Next.js con exportación estática, TypeScript, Tailwind y Vitest | Hecho |

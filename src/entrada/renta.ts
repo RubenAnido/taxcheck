@@ -1,7 +1,7 @@
 import type { DatosAlquiler } from "@/motor/alquiler";
 import { mesesDeMaternidad, type DatosMaternidad } from "@/motor/maternidad";
 import type { ValoresEstado } from "@/valores/tipos";
-import type { DatosHijo, DatosPagador, DatosRenta } from "@/motor/renta";
+import type { DatosAhorro, DatosHijo, DatosPagador, DatosRenta } from "@/motor/renta";
 
 export type TipoPagador = DatosPagador["tipo"];
 
@@ -46,6 +46,9 @@ export const MATERNIDAD_VACIA: MaternidadEscrita = {
   gastoGuarderia: "",
 };
 
+/** Todo vacío si la persona no tuvo intereses ni dividendos. */
+export type AhorroEscrito = DatosAhorro;
+
 /** Vacío si la persona no vive de alquiler. */
 export type AlquilerEscrito = DatosAlquiler;
 
@@ -55,6 +58,7 @@ export interface Formulario {
   nacimiento: string;
   hijos: HijoEscrito[];
   pagadores: PagadorEscrito[];
+  ahorro: AhorroEscrito;
   alquiler: AlquilerEscrito;
   /** Lo marcado de `SITUACIONES`: solo sirve para avisar. */
   situaciones: string[];
@@ -62,7 +66,7 @@ export interface Formulario {
 
 export type Importe = Exclude<keyof PagadorEscrito, "clave" | "tipo">;
 
-/** Errores por identificador de campo: "comunidad", "nacimiento", `idCampo`, `idHijo` o `idAlquiler`. */
+/** Errores por identificador de campo: "comunidad", "nacimiento", `idCampo`, `idHijo`, `idAhorro` o `idAlquiler`. */
 export type Errores = Record<string, string>;
 
 export const idCampo = (clave: number, campo: Importe) => `pagador-${clave}-${campo}`;
@@ -78,6 +82,10 @@ export function edadDeMaternidad(nacimiento: string, ejercicio: number, menorDe:
   const edad = ejercicio - Number(escrito);
   return /^\d{4}$/.test(escrito) && edad >= 0 && edad <= menorDe;
 }
+
+export const idAhorro = (campo: keyof AhorroEscrito) => `ahorro-${campo}`;
+
+export const AHORRO_VACIO: AhorroEscrito = { intereses: "", dividendos: "", gastos: "", retencion: "" };
 
 export const idAlquiler = { anual: "alquiler-anual", desdeVigor: "alquiler-desde" };
 
@@ -99,6 +107,7 @@ export const FORMULARIO_VACIO: Formulario = {
   nacimiento: "",
   hijos: [],
   pagadores: [pagadorVacio(0)],
+  ahorro: AHORRO_VACIO,
   alquiler: ALQUILER_VACIO,
   situaciones: [],
 };
@@ -242,6 +251,40 @@ function leerHijo(h: HijoEscrito, reglas: ReglasHijos, errores: Errores): DatosH
   return { nacimiento: Number(escrito), reparto: h.reparto, ...(maternidad && { maternidad }) };
 }
 
+function leerAhorro(a: AhorroEscrito, errores: Errores): DatosAhorro | null {
+  const campos = ["intereses", "dividendos", "gastos", "retencion"] as const;
+  if (campos.every((c) => a[c].trim() === "")) return null;
+  const propios: Partial<Record<keyof AhorroEscrito, string>> = {};
+  const importe = (campo: keyof AhorroEscrito): string => {
+    const escrito = a[campo].trim();
+    if (escrito === "" && campo !== "retencion") return "0";
+    const leido = leerImporteEscrito(escrito);
+    if (leido === null) {
+      propios[campo] = escrito === "" ? "Falta este importe. Si no te retuvieron, escribe 0." : NO_ENTIENDO;
+    }
+    return leido ?? "0";
+  };
+  const datos: DatosAhorro = {
+    intereses: importe("intereses"),
+    dividendos: importe("dividendos"),
+    gastos: importe("gastos"),
+    retencion: importe("retencion"),
+  };
+  if (Object.keys(propios).length === 0) {
+    const total = centimos(datos.intereses) + centimos(datos.dividendos);
+    if (total === 0 && centimos(datos.gastos) + centimos(datos.retencion) > 0) {
+      propios.intereses = "Escribe los intereses o los dividendos, o borra los otros importes.";
+    } else if (centimos(datos.gastos) > total) {
+      propios.gastos = "Aún no calculamos el caso de tener más gastos que intereses y dividendos.";
+    } else if (centimos(datos.retencion) > total) {
+      propios.retencion = "No puede ser mayor que los intereses y dividendos.";
+    }
+  }
+  // En el orden de la pantalla: el primer error recibe el foco.
+  for (const campo of campos) if (propios[campo]) errores[idAhorro(campo)] = propios[campo];
+  return centimos(datos.intereses) + centimos(datos.dividendos) === 0 ? null : datos;
+}
+
 function leerAlquiler(a: AlquilerEscrito, errores: Errores): DatosAlquiler | null {
   if (a.anual.trim() === "" && a.desdeVigor.trim() === "") return null;
   const importe = (campo: "anual" | "desdeVigor") => {
@@ -282,8 +325,9 @@ export function leerFormulario(
 
   const hijos = f.hijos.map((h) => leerHijo(h, reglas, errores));
   const pagadores = f.pagadores.map((p) => leerPagador(p, errores));
+  const ahorro = leerAhorro(f.ahorro, errores);
   const alquiler = leerAlquiler(f.alquiler, errores);
   return Object.keys(errores).length > 0
     ? { errores }
-    : { comunidad: f.comunidad, datos: { nacimiento: Number(nacimiento), hijos, pagadores }, alquiler };
+    : { comunidad: f.comunidad, datos: { nacimiento: Number(nacimiento), hijos, pagadores, ahorro }, alquiler };
 }

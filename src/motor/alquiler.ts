@@ -45,7 +45,8 @@ export function calcularAlquiler(
   if (desdeVigor.gt(anual)) {
     throw new RangeError("El alquiler desde la entrada en vigor no puede superar al del año");
   }
-  const base = new D(r.baseLiquidable);
+  // La base imponible es la suma de las dos: la general y la del ahorro.
+  const base = new D(r.baseLiquidable).plus(r.ahorro?.base ?? 0);
   const no = (motivo: string): ResultadoAlquiler => ({ escenarios: [], motivo, fuentes: v.fuentes });
 
   if (datos.otraVivienda) {

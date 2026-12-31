@@ -46,6 +46,8 @@ export interface Reparto {
   /** Qué parte del IRPF es de cada uno, antes de esa deducción. `null` si no hay IRPF. */
   irpf: { estado: string; comunidad: string } | null;
   especie: string;
+  /** Intereses y dividendos, sin los gastos del banco. */
+  ahorro: string;
   /** Lo cotizado con el paro, que no entra en el cuadro de cotización. */
   cotizadoEnParo: string;
   /** `null` si ninguna empresa descontó Seguridad Social: no hay de dónde estimar. */
@@ -163,13 +165,14 @@ export function calcularReparto(
   const cotizacion = cotizacionDe(datos, r, v);
   const ingresos = new D(r.ingresosIntegros);
   const previo = new D(r.rendimientoPrevio);
+  const ahorro = new D(r.ahorro?.base ?? 0);
   const impuesto = new D(r.impuesto);
   const estado = new D(r.cuotaEstatal);
   const comunidad = new D(r.cuotaLiquidaAutonomica);
   const deduccion = new D(r.deduccionSalarioMinimo);
 
   const lista: { id: Destino; importe: D; exactitud: Parte["exactitud"] }[] = [
-    { id: "persona", importe: previo.minus(impuesto), exactitud: "exacto" },
+    { id: "persona", importe: previo.plus(ahorro).minus(impuesto), exactitud: "exacto" },
   ];
   if (deduccion.gt(0)) {
     lista.push({ id: "irpf", importe: impuesto, exactitud: "exacto" });
@@ -196,6 +199,7 @@ export function calcularReparto(
       : null,
     irpf: cuotas.isZero() ? null : { estado: pctIrpf[0]!, comunidad: pctIrpf[1]! },
     especie: texto(sumar(datos.pagadores.map((p) => leerImporte("Especie", p.especie)))),
+    ahorro: texto(ahorro),
     cotizadoEnParo: texto(
       sumar(enParo.map((p) => leerImporte("Seguridad Social", p.seguridadSocial))),
     ),

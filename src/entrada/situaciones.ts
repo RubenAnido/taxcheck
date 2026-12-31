@@ -41,10 +41,16 @@ export const SITUACIONES: Situacion[] = [
     porQue: "una parte se resta del impuesto.",
   },
   {
-    id: "ahorro",
-    etiqueta: "Intereses, dividendos, o venta de acciones, fondos, criptomonedas o una casa",
+    id: "ventas",
+    etiqueta: "Venta de acciones, fondos, criptomonedas o una casa",
     efecto: "depende",
-    porQue: "las ganancias pagan impuesto, pero puede que ya te retuvieran una parte.",
+    porQue: "las ganancias pagan impuesto, pero puede que ya te retuvieran una parte. Las pérdidas pueden rebajarlo.",
+  },
+  {
+    id: "extranjero",
+    etiqueta: "Dividendos de empresas extranjeras",
+    efecto: "mejor",
+    porQue: "anótalos en intereses y dividendos, en bruto. Si ya pagaste impuesto en el otro país, puedes recuperar una parte.",
   },
   {
     id: "indemnizacion",

@@ -8,11 +8,11 @@ import { Reparto } from "./Reparto";
 const GRUPOS: { titulo: string; pasos: string[] }[] = [
   {
     titulo: "Sobre qué se calcula",
-    pasos: ["ingresos", "seguridad-social", "otros-gastos", "reduccion-trabajo"],
+    pasos: ["ingresos", "seguridad-social", "otros-gastos", "reduccion-trabajo", "ahorro"],
   },
   {
     titulo: "Cuánto impuesto te corresponde",
-    pasos: ["cuota-estado", "cuota-comunidad", "deduccion-comunidad", "deduccion-salario-minimo"],
+    pasos: ["cuota-estado", "cuota-comunidad", "cuota-ahorro", "deduccion-comunidad", "deduccion-salario-minimo"],
   },
   { titulo: "Lo que falta o sobra", pasos: ["maternidad", "resultado"] },
 ];
@@ -55,11 +55,21 @@ function Retenciones({ r }: { r: ResultadoRenta }) {
               </td>
             </tr>
           ))}
+          {r.ahorro && (
+            <tr className="border-b border-stone-300 align-top">
+              <th scope="row" className="py-2 text-left font-normal">Intereses y dividendos</th>
+              <td className={celda}>{euros(r.ahorro.integro)}</td>
+              <td className={celda}>
+                {euros(r.ahorro.retenido)}
+                <span className="block text-stone-700">{porcentaje(r.ahorro.porcentajeRetenido)}</span>
+              </td>
+            </tr>
+          )}
         </tbody>
         <tfoot>
           <tr className="align-top font-bold">
             <th scope="row" className="py-2 text-left">Te correspondía</th>
-            <td className={celda}>{euros(r.ingresosIntegros)}</td>
+            <td className={celda}>{euros(r.totalCobrado)}</td>
             <td className={celda}>
               {euros(r.impuesto)}
               <span className="block">{porcentaje(r.porcentajeImpuesto)}</span>
@@ -69,6 +79,35 @@ function Retenciones({ r }: { r: ResultadoRenta }) {
       </table>
       <p className="mt-3 text-sm">
         La norma: <Norma fuente={r.fuenteRetenciones} />
+      </p>
+    </section>
+  );
+}
+
+function Ahorros({ a }: { a: NonNullable<ResultadoRenta["ahorro"]> }) {
+  const diferencia = Number(a.diferencia);
+  return (
+    <section aria-labelledby="ahorro" className="mt-10">
+      <h2 id="ahorro" className="text-2xl font-bold">
+        Tus ahorros pagan {euros(a.impuesto)}
+      </h2>
+      <p className="mt-2">
+        Los intereses y dividendos no se suman al sueldo. Pagan aparte: el 19 % de los primeros
+        6.000 € y algo más de lo que pase de ahí. La mitad es para el Estado y la otra mitad para tu
+        comunidad, salvo si aprovechas aquí parte de tu mínimo personal, que puede ser distinto en
+        cada una.
+      </p>
+      <p className="mt-2">
+        Ya te retuvieron <strong className="tabular-nums">{euros(a.retenido)}</strong>
+        {diferencia === 0 ? (
+          ": justo lo que tocaba."
+        ) : (
+          <>
+            : <strong className="tabular-nums">{euros(a.diferencia.replace("-", ""))}</strong>{" "}
+            {diferencia > 0 ? "menos" : "más"} de lo que tocaba. Esa diferencia ya está en el
+            resultado de arriba.
+          </>
+        )}
       </p>
     </section>
   );
@@ -168,6 +207,12 @@ function Obligacion({ r }: { r: ResultadoRenta }) {
             : Number(r.resultado) > 0
               ? "Si no estás obligado y no la presentas, no tienes que pagar esa diferencia."
               : "Presentarla no cambiaría nada: no te sale ni a pagar ni a devolver."}
+        </p>
+      )}
+      {!obligado && r.ahorro && Number(r.ahorro.integro) > 1000 && (
+        <p className="mt-2">
+          Las letras del Tesoro tienen otro límite: si ganaste más de 1.000 € con ellas, tienes que
+          declarar.
         </p>
       )}
       {!obligado && (
@@ -289,6 +334,7 @@ export function Resultado({ r, reparto, ref, children }: Props) {
 
       {children}
       {r.retenciones.length > 1 && <Retenciones r={r} />}
+      {r.ahorro && <Ahorros a={r.ahorro} />}
       {r.ahorroHijos && <AhorroPorHijos a={r.ahorroHijos} faltaMaternidad={r.puedeFaltarMaternidad} />}
       <Obligacion r={r} />
 
@@ -302,7 +348,10 @@ export function Resultado({ r, reparto, ref, children }: Props) {
             return paso && <Desplegable key={id} paso={paso} />;
           })}
           {g.pasos.includes("ingresos") && (
-            <Total nombre="Tributas por" importe={r.baseLiquidable} />
+            <>
+              <Total nombre={r.ahorro ? "Tributas por tu trabajo" : "Tributas por"} importe={r.baseLiquidable} />
+              {r.ahorro && <Total nombre="Y por tus ahorros" importe={r.ahorro.base} />}
+            </>
           )}
           {g.pasos.includes("cuota-estado") && (
             <Total nombre="Tu impuesto del año" importe={r.impuesto} />
