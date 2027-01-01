@@ -1,6 +1,6 @@
 # Plan de la declaración conjunta
 
-**Estado:** propuesto el 31-12-2026, pendiente de aprobar. Desarrolla la entrega 2 de [requisitos.md](requisitos.md).
+**Estado:** aprobado el 1-1-2027. Paso 1 hecho. Desarrolla la entrega 2 de [requisitos.md](requisitos.md).
 
 ## Resultado
 
@@ -24,17 +24,23 @@ Todas salen de la Ley 35/2006, arts. 82 a 84.
 - **Todo se suma** en una sola declaración, con una sola escala. Por eso suele convenir cuando uno gana poco o nada, y no cuando los dos tienen sueldos parecidos.
 - **La rebaja** se resta primero del sueldo y, si sobra, de los ahorros.
 - **Un solo mínimo personal** de 5.550 €, no uno por cónyuge. Los aumentos por edad sí se miran en cada uno.
-- **El mínimo por hijos** va entero, en vez de a medias.
+- **El mínimo por hijos** va entero en un matrimonio, en vez de a medias.
 - **Los límites no se duplican:** la reducción por trabajo, los 6.500 € de otras rentas, la obligación de declarar y el alquiler usan las mismas cifras que para una persona.
 
-### Lo que hay que comprobar con el simulador
+### Lo que se comprobó con el simulador
 
-La ley no lo deja del todo claro. Se resolverá con casos inventados de 2025, antes de programar cada regla:
+La ley no lo deja del todo claro. Comprobado el 1-1-2027 con 35 casos inventados de 2025 en Renta WEB Open, guardados en [renta-2025-conjunta.json](../pruebas/casos/renta-2025-conjunta.json):
 
-1. Si los 2.000 € de otros gastos se restan una vez o una por persona.
-2. Cómo se calcula la deducción ligada al salario mínimo cuando trabajan los dos.
-3. Cómo se combinan las pérdidas de uno con las ganancias del otro.
-4. Cómo queda la deducción catalana por varios pagadores. Para contar pagadores se mira a cada cónyuge por separado, según el manual de la renta de 2025.
+| Duda | Respuesta |
+|---|---|
+| Los 2.000 € de otros gastos | Se restan **una sola vez**, aunque trabajen los dos |
+| La deducción ligada al salario mínimo | Se mira la **suma de los sueldos**. Con dos salarios mínimos se pierde entera. El paro y los ahorros del otro cuentan para el límite de 6.500 € |
+| Las pérdidas de uno y las ganancias del otro | **Se restan entre sí**, también las de otros años. El tope del 25 % es común y se calcula sobre los intereses de los dos |
+| La deducción catalana | Es la misma resta, con las cuotas de la declaración conjunta. El simulador no comprueba si hay derecho: eso sigue el manual y mira los pagadores de cada cónyuge |
+
+En resumen, la conjunta se calcula como si todo lo hubiera ganado una sola persona, con la rebaja, los hijos enteros y los aumentos por edad de cada cónyuge.
+
+**Hijos a medias.** Si el otro progenitor también tiene derecho al mínimo, sigue contando la mitad. El simulador da la rebaja de 2.150 € sin preguntar si se vive con el otro progenitor. La ley la niega en ese caso (art. 84.2.4.º), así que la web lo preguntará.
 
 ## Qué se pregunta
 
@@ -77,9 +83,9 @@ Cada paso lleva sus pruebas y se te enseña antes de seguir.
 - Cónyuges en comunidades distintas, o uno que viva en el extranjero.
 - Bodas, separaciones y fallecimientos: solo se avisa de que cuenta el 31 de diciembre.
 
-## Lo que necesito que decidas
+## Decidido el 1-1-2027
 
-| Pregunta | Propuesta |
+| Pregunta | Decisión |
 |---|---|
 | ¿Entra también la persona sola con hijos? | Sí, y primero: no hace falta pedir datos de nadie más |
 | ¿La comparación aparece siempre o solo si se pide? | Solo si se pide, para no alargar el formulario a quien no la necesita |

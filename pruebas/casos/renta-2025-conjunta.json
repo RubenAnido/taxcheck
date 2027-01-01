@@ -1,0 +1,2843 @@
+{
+  "origen": "Renta WEB Open, ejercicio 2025",
+  "comparado": "2027-01-01",
+  "nota": "Personas inventadas. «individual» tiene una columna por persona, y «conjunta» es la declaración de todos juntos. 0414 es la diferencia entre la cuota líquida total y la 0595. En el caso catalán se escribió en el simulador un solo pagador con la suma y se marcó la deducción a mano.",
+  "casos": [
+    {
+      "id": "andalucia-un-solo-sueldo",
+      "comunidad": "andalucia",
+      "unidad": "matrimonio",
+      "personas": [
+        {
+          "nacimiento": 1985,
+          "hijos": [],
+          "pagadores": [
+            {
+              "tipo": "empresa",
+              "dinerario": "40000.00",
+              "especie": "0.00",
+              "ingresoACuenta": "0.00",
+              "ingresoACuentaRepercutido": "0.00",
+              "seguridadSocial": "2592.00",
+              "retencion": "6400.00"
+            }
+          ]
+        },
+        {
+          "nacimiento": 1986,
+          "hijos": [],
+          "pagadores": []
+        }
+      ],
+      "hijosEnConjunta": [],
+      "simulador": {
+        "conjunta": {
+          "baseGeneral": "32008.00",
+          "baseAhorro": "0.00",
+          "minimoEstatal": "5550.00",
+          "minimoAutonomico": "5790.00",
+          "0545": "3356.70",
+          "0546": "3293.15",
+          "deduccionComunidad": "0.00",
+          "0414": "0.00",
+          "0595": "6649.85",
+          "retenciones": "6400.00",
+          "resultado": "249.85"
+        },
+        "individual": [
+          {
+            "baseGeneral": "35408.00",
+            "baseAhorro": "0.00",
+            "minimoEstatal": "5550.00",
+            "minimoAutonomico": "5790.00",
+            "0545": "3873.98",
+            "0546": "3810.43",
+            "deduccionComunidad": "0.00",
+            "0414": "0.00",
+            "0595": "7684.41",
+            "retenciones": "6400.00",
+            "resultado": "1284.41"
+          },
+          {
+            "baseGeneral": "0.00",
+            "baseAhorro": "0.00",
+            "minimoEstatal": "5550.00",
+            "minimoAutonomico": "5790.00",
+            "0545": "0.00",
+            "0546": "0.00",
+            "deduccionComunidad": "0.00",
+            "0414": "0.00",
+            "0595": "0.00",
+            "retenciones": "0.00",
+            "resultado": "0.00"
+          }
+        ]
+      }
+    },
+    {
+      "id": "canarias-sueldo-alto-e-intereses",
+      "comunidad": "canarias",
+      "unidad": "matrimonio",
+      "personas": [
+        {
+          "nacimiento": 1985,
+          "hijos": [],
+          "pagadores": [
+            {
+              "tipo": "empresa",
+              "dinerario": "90000.00",
+              "especie": "0.00",
+              "ingresoACuenta": "0.00",
+              "ingresoACuentaRepercutido": "0.00",
+              "seguridadSocial": "3817.63",
+              "retencion": "14400.00"
+            }
+          ]
+        },
+        {
+          "nacimiento": 1986,
+          "hijos": [],
+          "pagadores": [
+            {
+              "tipo": "empresa",
+              "dinerario": "20000.00",
+              "especie": "0.00",
+              "ingresoACuenta": "0.00",
+              "ingresoACuentaRepercutido": "0.00",
+              "seguridadSocial": "1296.00",
+              "retencion": "3200.00"
+            }
+          ],
+          "ahorro": {
+            "intereses": "8000.00",
+            "dividendos": "0.00",
+            "gastos": "0.00",
+            "retencion": "1520.00"
+          }
+        }
+      ],
+      "hijosEnConjunta": [],
+      "simulador": {
+        "conjunta": {
+          "baseGeneral": "99486.37",
+          "baseAhorro": "8000.00",
+          "minimoEstatal": "5550.00",
+          "minimoAutonomico": "5606.00",
+          "0545": "18087.93",
+          "0546": "18423.90",
+          "deduccionComunidad": "0.00",
+          "0414": "0.00",
+          "0595": "36511.83",
+          "retenciones": "19120.00",
+          "resultado": "17391.83"
+        },
+        "individual": [
+          {
+            "baseGeneral": "84182.37",
+            "baseAhorro": "0.00",
+            "minimoEstatal": "5550.00",
+            "minimoAutonomico": "5606.00",
+            "0545": "13864.53",
+            "0546": "13954.19",
+            "deduccionComunidad": "0.00",
+            "0414": "0.00",
+            "0595": "27818.72",
+            "retenciones": "14400.00",
+            "resultado": "13418.72"
+          },
+          {
+            "baseGeneral": "16704.00",
+            "baseAhorro": "8000.00",
+            "minimoEstatal": "5550.00",
+            "minimoAutonomico": "5606.00",
+            "0545": "1945.98",
+            "0546": "1852.72",
+            "deduccionComunidad": "0.00",
+            "0414": "0.00",
+            "0595": "3798.70",
+            "retenciones": "4720.00",
+            "resultado": "-921.30"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cataluna-sola-la-rebaja-pasa-al-ahorro",
+      "comunidad": "cataluna",
+      "unidad": "hijos",
+      "personas": [
+        {
+          "nacimiento": 1985,
+          "hijos": [
+            {
+              "nacimiento": 2012,
+              "reparto": "entero"
+            }
+          ],
+          "pagadores": [
+            {
+              "tipo": "empresa",
+              "dinerario": "9000.00",
+              "especie": "0.00",
+              "ingresoACuenta": "0.00",
+              "ingresoACuentaRepercutido": "0.00",
+              "seguridadSocial": "583.20",
+              "retencion": "180.00"
+            }
+          ],
+          "ahorro": {
+            "intereses": "6000.00",
+            "dividendos": "0.00",
+            "gastos": "0.00",
+            "retencion": "1140.00"
+          }
+        }
+      ],
+      "hijosEnConjunta": [
+        {
+          "nacimiento": 2012,
+          "reparto": "entero"
+        }
+      ],
+      "simulador": {
+        "conjunta": {
+          "baseGeneral": "0.00",
+          "baseAhorro": "3850.00",
+          "minimoEstatal": "7950.00",
+          "minimoAutonomico": "7950.00",
+          "0545": "0.00",
+          "0546": "0.00",
+          "deduccionComunidad": "0.00",
+          "0414": "0.00",
+          "0595": "0.00",
+          "retenciones": "1320.00",
+          "resultado": "-1320.00"
+        },
+        "individual": [
+          {
+            "baseGeneral": "0.00",
+            "baseAhorro": "6000.00",
+            "minimoEstatal": "7950.00",
+            "minimoAutonomico": "7950.00",
+            "0545": "0.00",
+            "0546": "0.00",
+            "deduccionComunidad": "0.00",
+            "0414": "0.00",
+            "0595": "0.00",
+            "retenciones": "1320.00",
+            "resultado": "-1320.00"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cataluna-varios-pagadores",
+      "comunidad": "cataluna",
+      "unidad": "matrimonio",
+      "personas": [
+        {
+          "nacimiento": 1985,
+          "hijos": [],
+          "pagadores": [
+            {
+              "tipo": "empresa",
+              "dinerario": "19000.00",
+              "especie": "0.00",
+              "ingresoACuenta": "0.00",
+              "ingresoACuentaRepercutido": "0.00",
+              "seguridadSocial": "1231.20",
+              "retencion": "3040.00"
+            },
+            {
+              "tipo": "empresa",
+              "dinerario": "2800.00",
+              "especie": "0.00",
+              "ingresoACuenta": "0.00",
+              "ingresoACuentaRepercutido": "0.00",
+              "seguridadSocial": "181.44",
+              "retencion": "448.00"
+            }
+          ]
+        },
+        {
+          "nacimiento": 1986,
+          "hijos": [],
+          "pagadores": []
+        }
+      ],
+      "hijosEnConjunta": [],
+      "simulador": {
+        "conjunta": {
+          "baseGeneral": "14987.36",
+          "baseAhorro": "0.00",
+          "minimoEstatal": "5550.00",
+          "minimoAutonomico": "5550.00",
+          "0545": "959.98",
+          "0546": "971.17",
+          "deduccionComunidad": "11.19",
+          "0414": "0.00",
+          "0595": "1919.96",
+          "retenciones": "3488.00",
+          "resultado": "-1568.04"
+        },
+        "individual": [
+          {
+            "baseGeneral": "18387.36",
+            "baseAhorro": "0.00",
+            "minimoEstatal": "5550.00",
+            "minimoAutonomico": "5550.00",
+            "0545": "1367.98",
+            "0546": "1396.17",
+            "deduccionComunidad": "28.19",
+            "0414": "0.00",
+            "0595": "2735.96",
+            "retenciones": "3488.00",
+            "resultado": "-752.04"
+          },
+          {
+            "baseGeneral": "0.00",
+            "baseAhorro": "0.00",
+            "minimoEstatal": "5550.00",
+            "minimoAutonomico": "5550.00",
+            "0545": "0.00",
+            "0546": "0.00",
+            "deduccionComunidad": "0.00",
+            "0414": "0.00",
+            "0595": "0.00",
+            "retenciones": "0.00",
+            "resultado": "0.00"
+          }
+        ]
+      }
+    },
+    {
+      "id": "comunitat-valenciana-dos-hijos",
+      "comunidad": "comunitat-valenciana",
+      "unidad": "matrimonio",
+      "personas": [
+        {
+          "nacimiento": 1985,
+          "hijos": [
+            {
+              "nacimiento": 2016,
+              "reparto": "mitad"
+            },
+            {
+              "nacimiento": 2024,
+              "reparto": "mitad"
+            }
+          ],
+          "pagadores": [
+            {
+              "tipo": "empresa",
+              "dinerario": "35000.00",
+              "especie": "0.00",
+              "ingresoACuenta": "0.00",
+              "ingresoACuentaRepercutido": "0.00",
+              "seguridadSocial": "2268.00",
+              "retencion": "5600.00"
+            }
+          ]
+        },
+        {
+          "nacimiento": 1986,
+          "hijos": [
+            {
+              "nacimiento": 2016,
+              "reparto": "mitad"
+            },
+            {
+              "nacimiento": 2024,
+              "reparto": "mitad"
+            }
+          ],
+          "pagadores": [
+            {
+              "tipo": "empresa",
+              "dinerario": "10000.00",
+              "especie": "0.00",
+              "ingresoACuenta": "0.00",
+              "ingresoACuentaRepercutido": "0.00",
+              "seguridadSocial": "648.00",
+              "retencion": "200.00"
+            }
+          ]
+        }
+      ],
+      "hijosEnConjunta": [
+        {
+          "nacimiento": 2016,
+          "reparto": "entero"
+        },
+        {
+          "nacimiento": 2024,
+          "reparto": "entero"
+        }
+      ],
+      "simulador": {
+        "conjunta": {
+          "baseGeneral": "36684.00",
+          "baseAhorro": "0.00",
+          "minimoEstatal": "13450.00",
+          "minimoAutonomico": "14795.00",
+          "0545": "3334.54",
+          "0546": "3184.30",
+          "deduccionComunidad": "0.00",
+          "0414": "0.00",
+          "0595": "6518.84",
+          "retenciones": "5800.00",
+          "resultado": "718.84"
+        },
+        "individual": [
+          {
+            "baseGeneral": "30732.00",
+            "baseAhorro": "0.00",
+            "minimoEstatal": "9500.00",
+            "minimoAutonomico": "10450.00",
+            "0545": "2790.05",
+            "0546": "2649.30",
+            "deduccionComunidad": "0.00",
+            "0414": "0.00",
+            "0595": "5439.35",
+            "retenciones": "5600.00",
+            "resultado": "-160.65"
+          },
+          {
+            "baseGeneral": "50.00",
+            "baseAhorro": "0.00",
+            "minimoEstatal": "9500.00",
+            "minimoAutonomico": "10450.00",
+            "0545": "0.00",
+            "0546": "0.00",
+            "deduccionComunidad": "0.00",
+            "0414": "0.00",
+            "0595": "0.00",
+            "retenciones": "200.00",
+            "resultado": "-200.00"
+          }
+        ]
+      }
+    },
+    {
+      "id": "comunitat-valenciana-sola-con-un-hijo",
+      "comunidad": "comunitat-valenciana",
+      "unidad": "hijos",
+      "personas": [
+        {
+          "nacimiento": 1985,
+          "hijos": [
+            {
+              "nacimiento": 2016,
+              "reparto": "entero"
+            }
+          ],
+          "pagadores": [
+            {
+              "tipo": "empresa",
+              "dinerario": "30000.00",
+              "especie": "0.00",
+              "ingresoACuenta": "0.00",
+              "ingresoACuentaRepercutido": "0.00",
+              "seguridadSocial": "1944.00",
+              "retencion": "4800.00"
+            }
+          ]
+        }
+      ],
+      "hijosEnConjunta": [
+        {
+          "nacimiento": 2016,
+          "reparto": "entero"
+        }
+      ],
+      "simulador": {
+        "conjunta": {
+          "baseGeneral": "23906.00",
+          "baseAhorro": "0.00",
+          "minimoEstatal": "7950.00",
+          "minimoAutonomico": "8745.00",
+          "0545": "1913.40",
+          "0546": "1778.85",
+          "deduccionComunidad": "0.00",
+          "0414": "0.00",
+          "0595": "3692.25",
+          "retenciones": "4800.00",
+          "resultado": "-1107.75"
+        },
+        "individual": [
+          {
+            "baseGeneral": "26056.00",
+            "baseAhorro": "0.00",
+            "minimoEstatal": "7950.00",
+            "minimoAutonomico": "8745.00",
+            "0545": "2235.90",
+            "0546": "2101.35",
+            "deduccionComunidad": "0.00",
+            "0414": "0.00",
+            "0595": "4337.25",
+            "retenciones": "4800.00",
+            "resultado": "-462.75"
+          }
+        ]
+      }
+    },
+    {
+      "id": "extremadura-dos-sueldos-parecidos",
+      "comunidad": "extremadura",
+      "unidad": "matrimonio",
+      "personas": [
+        {
+          "nacimiento": 1985,
+          "hijos": [],
+          "pagadores": [
+            {
+              "tipo": "empresa",
+              "dinerario": "30000.00",
+              "especie": "0.00",
+              "ingresoACuenta": "0.00",
+              "ingresoACuentaRepercutido": "0.00",
+              "seguridadSocial": "1944.00",
+              "retencion": "4800.00"
+            }
+          ]
+        },
+        {
+          "nacimiento": 1986,
+          "hijos": [],
+          "pagadores": [
+            {
+              "tipo": "empresa",
+              "dinerario": "25000.00",
+              "especie": "0.00",
+              "ingresoACuenta": "0.00",
+              "ingresoACuentaRepercutido": "0.00",
+              "seguridadSocial": "1620.00",
+              "retencion": "4000.00"
+            }
+          ]
+        }
+      ],
+      "hijosEnConjunta": [],
+      "simulador": {
+        "conjunta": {
+          "baseGeneral": "46036.00",
+          "baseAhorro": "0.00",
+          "minimoEstatal": "5550.00",
+          "minimoAutonomico": "5550.00",
+          "0545": "5840.16",
+          "0546": "6167.56",
+          "deduccionComunidad": "0.00",
+          "0414": "0.00",
+          "0595": "12007.72",
+          "retenciones": "8800.00",
+          "resultado": "3207.72"
+        },
+        "individual": [
+          {
+            "baseGeneral": "26056.00",
+            "baseAhorro": "0.00",
+            "minimoEstatal": "5550.00",
+            "minimoAutonomico": "5550.00",
+            "0545": "2463.90",
+            "0546": "2291.80",
+            "deduccionComunidad": "0.00",
+            "0414": "0.00",
+            "0595": "4755.70",
+            "retenciones": "4800.00",
+            "resultado": "-44.30"
+          },
+          {
+            "baseGeneral": "21380.00",
+            "baseAhorro": "0.00",
+            "minimoEstatal": "5550.00",
+            "minimoAutonomico": "5550.00",
+            "0545": "1762.50",
+            "0546": "1515.80",
+            "deduccionComunidad": "0.00",
+            "0414": "0.00",
+            "0595": "3278.30",
+            "retenciones": "4000.00",
+            "resultado": "-721.70"
+          }
+        ]
+      }
+    },
+    {
+      "id": "galicia-mayor-de-75-y-conyuge-sin-ingresos",
+      "comunidad": "galicia",
+      "unidad": "matrimonio",
+      "personas": [
+        {
+          "nacimiento": 1950,
+          "hijos": [],
+          "pagadores": [
+            {
+              "tipo": "empresa",
+              "dinerario": "24000.00",
+              "especie": "0.00",
+              "ingresoACuenta": "0.00",
+              "ingresoACuentaRepercutido": "0.00",
+              "seguridadSocial": "1555.20",
+              "retencion": "3840.00"
+            }
+          ]
+        },
+        {
+          "nacimiento": 1970,
+          "hijos": [],
+          "pagadores": []
+        }
+      ],
+      "hijosEnConjunta": [],
+      "simulador": {
+        "conjunta": {
+          "baseGeneral": "17044.80",
+          "baseAhorro": "0.00",
+          "minimoEstatal": "8100.00",
+          "minimoAutonomico": "8448.00",
+          "0545": "964.63",
+          "0546": "881.29",
+          "deduccionComunidad": "0.00",
+          "0414": "0.00",
+          "0595": "1845.92",
+          "retenciones": "3840.00",
+          "resultado": "-1994.08"
+        },
+        "individual": [
+          {
+            "baseGeneral": "20444.80",
+            "baseAhorro": "0.00",
+            "minimoEstatal": "8100.00",
+            "minimoAutonomico": "8448.00",
+            "0545": "1379.97",
+            "0546": "1277.39",
+            "deduccionComunidad": "0.00",
+            "0414": "0.00",
+            "0595": "2657.36",
+            "retenciones": "3840.00",
+            "resultado": "-1182.64"
+          },
+          {
+            "baseGeneral": "0.00",
+            "baseAhorro": "0.00",
+            "minimoEstatal": "5550.00",
+            "minimoAutonomico": "5789.00",
+            "0545": "0.00",
+            "0546": "0.00",
+            "deduccionComunidad": "0.00",
+            "0414": "0.00",
+            "0595": "0.00",
+            "retenciones": "0.00",
+            "resultado": "0.00"
+          }
+        ]
+      }
+    },
+    {
+      "id": "madrid-deduccion-smi-con-la-suma",
+      "comunidad": "madrid",
+      "unidad": "matrimonio",
+      "personas": [
+        {
+          "nacimiento": 1985,
+          "hijos": [],
+          "pagadores": [
+            {
+              "tipo": "empresa",
+              "dinerario": "17000.00",
+              "especie": "0.00",
+              "ingresoACuenta": "0.00",
+              "ingresoACuentaRepercutido": "0.00",
+              "seguridadSocial": "1101.60",
+              "retencion": "2720.00"
+            }
+          ]
+        },
+        {
+          "nacimiento": 1986,
+          "hijos": [],
+          "pagadores": [
+            {
+              "tipo": "empresa",
+              "dinerario": "1000.00",
+              "especie": "0.00",
+              "ingresoACuenta": "0.00",
+              "ingresoACuentaRepercutido": "0.00",
+              "seguridadSocial": "64.80",
+              "retencion": "20.00"
+            }
+          ]
+        }
+      ],
+      "hijosEnConjunta": [],
+      "simulador": {
+        "conjunta": {
+          "baseGeneral": "7599.40",
+          "baseAhorro": "0.00",
+          "minimoEstatal": "5550.00",
+          "minimoAutonomico": "5956.65",
+          "0545": "194.69",
+          "0546": "139.63",
+          "deduccionComunidad": "0.00",
+          "0414": "55.20",
+          "0595": "279.12",
+          "retenciones": "2740.00",
+          "resultado": "-2460.88"
+        },
+        "individual": [
+          {
+            "baseGeneral": "8427.60",
+            "baseAhorro": "0.00",
+            "minimoEstatal": "5550.00",
+            "minimoAutonomico": "5956.65",
+            "0545": "273.37",
+            "0546": "210.03",
+            "deduccionComunidad": "0.00",
+            "0414": "255.20",
+            "0595": "228.20",
+            "retenciones": "2720.00",
+            "resultado": "-2491.80"
+          },
+          {
+            "baseGeneral": "0.00",
+            "baseAhorro": "0.00",
+            "minimoEstatal": "5550.00",
+            "minimoAutonomico": "5956.65",
+            "0545": "0.00",
+            "0546": "0.00",
+            "deduccionComunidad": "0.00",
+            "0414": "0.00",
+            "0595": "0.00",
+            "retenciones": "20.00",
+            "resultado": "-20.00"
+          }
+        ]
+      }
+    },
+    {
+      "id": "madrid-dos-hijos",
+      "comunidad": "madrid",
+      "unidad": "matrimonio",
+      "personas": [
+        {
+          "nacimiento": 1985,
+          "hijos": [
+            {
+              "nacimiento": 2016,
+              "reparto": "mitad"
+            },
+            {
+              "nacimiento": 2024,
+              "reparto": "mitad"
+            }
+          ],
+          "pagadores": [
+            {
+              "tipo": "empresa",
+              "dinerario": "35000.00",
+              "especie": "0.00",
+              "ingresoACuenta": "0.00",
+              "ingresoACuentaRepercutido": "0.00",
+              "seguridadSocial": "2268.00",
+              "retencion": "5600.00"
+            }
+          ]
+        },
+        {
+          "nacimiento": 1986,
+          "hijos": [
+            {
+              "nacimiento": 2016,
+              "reparto": "mitad"
+            },
+            {
+              "nacimiento": 2024,
+              "reparto": "mitad"
+            }
+          ],
+          "pagadores": [
+            {
+              "tipo": "empresa",
+              "dinerario": "10000.00",
+              "especie": "0.00",
+              "ingresoACuenta": "0.00",
+              "ingresoACuentaRepercutido": "0.00",
+              "seguridadSocial": "648.00",
+              "retencion": "200.00"
+            }
+          ]
+        }
+      ],
+      "hijosEnConjunta": [
+        {
+          "nacimiento": 2016,
+          "reparto": "entero"
+        },
+        {
+          "nacimiento": 2024,
+          "reparto": "entero"
+        }
+      ],
+      "simulador": {
+        "conjunta": {
+          "baseGeneral": "36684.00",
+          "baseAhorro": "0.00",
+          "minimoEstatal": "13450.00",
+          "minimoAutonomico": "14435.49",
+          "0545": "3334.54",
+          "0546": "2809.74",
+          "deduccionComunidad": "0.00",
+          "0414": "0.00",
+          "0595": "6144.28",
+          "retenciones": "5800.00",
+          "resultado": "344.28"
+        },
+        "individual": [
+          {
+            "baseGeneral": "30732.00",
+            "baseAhorro": "0.00",
+            "minimoEstatal": "9500.00",
+            "minimoAutonomico": "10196.08",
+            "0545": "2790.05",
+            "0546": "2373.96",
+            "deduccionComunidad": "0.00",
+            "0414": "0.00",
+            "0595": "5164.01",
+            "retenciones": "5600.00",
+            "resultado": "-435.99"
+          },
+          {
+            "baseGeneral": "50.00",
+            "baseAhorro": "0.00",
+            "minimoEstatal": "9500.00",
+            "minimoAutonomico": "10196.08",
+            "0545": "0.00",
+            "0546": "0.00",
+            "deduccionComunidad": "0.00",
+            "0414": "0.00",
+            "0595": "0.00",
+            "retenciones": "200.00",
+            "resultado": "-200.00"
+          }
+        ]
+      }
+    },
+    {
+      "id": "madrid-dos-salarios-minimos",
+      "comunidad": "madrid",
+      "unidad": "matrimonio",
+      "personas": [
+        {
+          "nacimiento": 1985,
+          "hijos": [],
+          "pagadores": [
+            {
+              "tipo": "empresa",
+              "dinerario": "16576.00",
+              "especie": "0.00",
+              "ingresoACuenta": "0.00",
+              "ingresoACuentaRepercutido": "0.00",
+              "seguridadSocial": "1074.12",
+              "retencion": "2652.00"
+            }
+          ]
+        },
+        {
+          "nacimiento": 1986,
+          "hijos": [],
+          "pagadores": [
+            {
+              "tipo": "empresa",
+              "dinerario": "16576.00",
+              "especie": "0.00",
+              "ingresoACuenta": "0.00",
+              "ingresoACuentaRepercutido": "0.00",
+              "seguridadSocial": "1074.12",
+              "retencion": "2652.00"
+            }
+          ]
+        }
+      ],
+      "hijosEnConjunta": [],
+      "simulador": {
+        "conjunta": {
+          "baseGeneral": "25603.76",
+          "baseAhorro": "0.00",
+          "minimoEstatal": "5550.00",
+          "minimoAutonomico": "5956.65",
+          "0545": "2396.06",
+          "0546": "2077.90",
+          "deduccionComunidad": "0.00",
+          "0414": "0.00",
+          "0595": "4473.96",
+          "retenciones": "5304.00",
+          "resultado": "-830.04"
+        },
+        "individual": [
+          {
+            "baseGeneral": "7337.17",
+            "baseAhorro": "0.00",
+            "minimoEstatal": "5550.00",
+            "minimoAutonomico": "5956.65",
+            "0545": "169.78",
+            "0546": "117.34",
+            "deduccionComunidad": "0.00",
+            "0414": "287.12",
+            "0595": "0.00",
+            "retenciones": "2652.00",
+            "resultado": "-2652.00"
+          },
+          {
+            "baseGeneral": "7337.17",
+            "baseAhorro": "0.00",
+            "minimoEstatal": "5550.00",
+            "minimoAutonomico": "5956.65",
+            "0545": "169.78",
+            "0546": "117.34",
+            "deduccionComunidad": "0.00",
+            "0414": "287.12",
+            "0595": "0.00",
+            "retenciones": "2652.00",
+            "resultado": "-2652.00"
+          }
+        ]
+      }
+    },
+    {
+      "id": "madrid-dos-sueldos-bajos",
+      "comunidad": "madrid",
+      "unidad": "matrimonio",
+      "personas": [
+        {
+          "nacimiento": 1985,
+          "hijos": [],
+          "pagadores": [
+            {
+              "tipo": "empresa",
+              "dinerario": "9000.00",
+              "especie": "0.00",
+              "ingresoACuenta": "0.00",
+              "ingresoACuentaRepercutido": "0.00",
+              "seguridadSocial": "583.20",
+              "retencion": "180.00"
+            }
+          ]
+        },
+        {
+          "nacimiento": 1986,
+          "hijos": [],
+          "pagadores": [
+            {
+              "tipo": "empresa",
+              "dinerario": "8000.00",
+              "especie": "0.00",
+              "ingresoACuenta": "0.00",
+              "ingresoACuentaRepercutido": "0.00",
+              "seguridadSocial": "518.40",
+              "retencion": "160.00"
+            }
+          ]
+        }
+      ],
+      "hijosEnConjunta": [],
+      "simulador": {
+        "conjunta": {
+          "baseGeneral": "5027.60",
+          "baseAhorro": "0.00",
+          "minimoEstatal": "5550.00",
+          "minimoAutonomico": "5956.65",
+          "0545": "0.00",
+          "0546": "0.00",
+          "deduccionComunidad": "0.00",
+          "0414": "0.00",
+          "0595": "0.00",
+          "retenciones": "340.00",
+          "resultado": "-340.00"
+        },
+        "individual": [
+          {
+            "baseGeneral": "0.00",
+            "baseAhorro": "0.00",
+            "minimoEstatal": "5550.00",
+            "minimoAutonomico": "5956.65",
+            "0545": "0.00",
+            "0546": "0.00",
+            "deduccionComunidad": "0.00",
+            "0414": "0.00",
+            "0595": "0.00",
+            "retenciones": "180.00",
+            "resultado": "-180.00"
+          },
+          {
+            "baseGeneral": "0.00",
+            "baseAhorro": "0.00",
+            "minimoEstatal": "5550.00",
+            "minimoAutonomico": "5956.65",
+            "0545": "0.00",
+            "0546": "0.00",
+            "deduccionComunidad": "0.00",
+            "0414": "0.00",
+            "0595": "0.00",
+            "retenciones": "160.00",
+            "resultado": "-160.00"
+          }
+        ]
+      }
+    },
+    {
+      "id": "madrid-dos-sueldos-muy-distintos",
+      "comunidad": "madrid",
+      "unidad": "matrimonio",
+      "personas": [
+        {
+          "nacimiento": 1985,
+          "hijos": [],
+          "pagadores": [
+            {
+              "tipo": "empresa",
+              "dinerario": "45000.00",
+              "especie": "0.00",
+              "ingresoACuenta": "0.00",
+              "ingresoACuentaRepercutido": "0.00",
+              "seguridadSocial": "2916.00",
+              "retencion": "7200.00"
+            }
+          ]
+        },
+        {
+          "nacimiento": 1986,
+          "hijos": [],
+          "pagadores": [
+            {
+              "tipo": "empresa",
+              "dinerario": "9000.00",
+              "especie": "0.00",
+              "ingresoACuenta": "0.00",
+              "ingresoACuentaRepercutido": "0.00",
+              "seguridadSocial": "583.20",
+              "retencion": "180.00"
+            }
+          ]
+        }
+      ],
+      "hijosEnConjunta": [],
+      "simulador": {
+        "conjunta": {
+          "baseGeneral": "45100.80",
+          "baseAhorro": "0.00",
+          "minimoEstatal": "5550.00",
+          "minimoAutonomico": "5956.65",
+          "0545": "5667.15",
+          "0546": "5018.57",
+          "deduccionComunidad": "0.00",
+          "0414": "0.00",
+          "0595": "10685.72",
+          "retenciones": "7380.00",
+          "resultado": "3305.72"
+        },
+        "individual": [
+          {
+            "baseGeneral": "40084.00",
+            "baseAhorro": "0.00",
+            "minimoEstatal": "5550.00",
+            "minimoAutonomico": "5956.65",
+            "0545": "4739.04",
+            "0546": "4145.65",
+            "deduccionComunidad": "0.00",
+            "0414": "0.00",
+            "0595": "8884.69",
+            "retenciones": "7200.00",
+            "resultado": "1684.69"
+          },
+          {
+            "baseGeneral": "0.00",
+            "baseAhorro": "0.00",
+            "minimoEstatal": "5550.00",
+            "minimoAutonomico": "5956.65",
+            "0545": "0.00",
+            "0546": "0.00",
+            "deduccionComunidad": "0.00",
+            "0414": "0.00",
+            "0595": "0.00",
+            "retenciones": "180.00",
+            "resultado": "-180.00"
+          }
+        ]
+      }
+    },
+    {
+      "id": "madrid-dos-sueldos-parecidos",
+      "comunidad": "madrid",
+      "unidad": "matrimonio",
+      "personas": [
+        {
+          "nacimiento": 1985,
+          "hijos": [],
+          "pagadores": [
+            {
+              "tipo": "empresa",
+              "dinerario": "30000.00",
+              "especie": "0.00",
+              "ingresoACuenta": "0.00",
+              "ingresoACuentaRepercutido": "0.00",
+              "seguridadSocial": "1944.00",
+              "retencion": "4800.00"
+            }
+          ]
+        },
+        {
+          "nacimiento": 1986,
+          "hijos": [],
+          "pagadores": [
+            {
+              "tipo": "empresa",
+              "dinerario": "25000.00",
+              "especie": "0.00",
+              "ingresoACuenta": "0.00",
+              "ingresoACuentaRepercutido": "0.00",
+              "seguridadSocial": "1620.00",
+              "retencion": "4000.00"
+            }
+          ]
+        }
+      ],
+      "hijosEnConjunta": [],
+      "simulador": {
+        "conjunta": {
+          "baseGeneral": "46036.00",
+          "baseAhorro": "0.00",
+          "minimoEstatal": "5550.00",
+          "minimoAutonomico": "5956.65",
+          "0545": "5840.16",
+          "0546": "5181.30",
+          "deduccionComunidad": "0.00",
+          "0414": "0.00",
+          "0595": "11021.46",
+          "retenciones": "8800.00",
+          "resultado": "2221.46"
+        },
+        "individual": [
+          {
+            "baseGeneral": "26056.00",
+            "baseAhorro": "0.00",
+            "minimoEstatal": "5550.00",
+            "minimoAutonomico": "5956.65",
+            "0545": "2463.90",
+            "0546": "2135.79",
+            "deduccionComunidad": "0.00",
+            "0414": "0.00",
+            "0595": "4599.69",
+            "retenciones": "4800.00",
+            "resultado": "-200.31"
+          },
+          {
+            "baseGeneral": "21380.00",
+            "baseAhorro": "0.00",
+            "minimoEstatal": "5550.00",
+            "minimoAutonomico": "5956.65",
+            "0545": "1762.50",
+            "0546": "1537.26",
+            "deduccionComunidad": "0.00",
+            "0414": "0.00",
+            "0595": "3299.76",
+            "retenciones": "4000.00",
+            "resultado": "-700.24"
+          }
+        ]
+      }
+    },
+    {
+      "id": "madrid-intereses-del-conyuge",
+      "comunidad": "madrid",
+      "unidad": "matrimonio",
+      "personas": [
+        {
+          "nacimiento": 1985,
+          "hijos": [],
+          "pagadores": [
+            {
+              "tipo": "empresa",
+              "dinerario": "18000.00",
+              "especie": "0.00",
+              "ingresoACuenta": "0.00",
+              "ingresoACuentaRepercutido": "0.00",
+              "seguridadSocial": "1166.40",
+              "retencion": "2880.00"
+            }
+          ]
+        },
+        {
+          "nacimiento": 1986,
+          "hijos": [],
+          "pagadores": [],
+          "ahorro": {
+            "intereses": "3000.00",
+            "dividendos": "0.00",
+            "gastos": "0.00",
+            "retencion": "570.00"
+          }
+        }
+      ],
+      "hijosEnConjunta": [],
+      "simulador": {
+        "conjunta": {
+          "baseGeneral": "7599.40",
+          "baseAhorro": "3000.00",
+          "minimoEstatal": "5550.00",
+          "minimoAutonomico": "5956.65",
+          "0545": "479.69",
+          "0546": "424.63",
+          "deduccionComunidad": "0.00",
+          "0414": "55.20",
+          "0595": "849.12",
+          "retenciones": "3450.00",
+          "resultado": "-2600.88"
+        },
+        "individual": [
+          {
+            "baseGeneral": "10999.40",
+            "baseAhorro": "0.00",
+            "minimoEstatal": "5550.00",
+            "minimoAutonomico": "5956.65",
+            "0545": "517.69",
+            "0546": "428.63",
+            "deduccionComunidad": "0.00",
+            "0414": "55.20",
+            "0595": "891.12",
+            "retenciones": "2880.00",
+            "resultado": "-1988.88"
+          },
+          {
+            "baseGeneral": "0.00",
+            "baseAhorro": "3000.00",
+            "minimoEstatal": "5550.00",
+            "minimoAutonomico": "5956.65",
+            "0545": "0.00",
+            "0546": "0.00",
+            "deduccionComunidad": "0.00",
+            "0414": "0.00",
+            "0595": "0.00",
+            "retenciones": "570.00",
+            "resultado": "-570.00"
+          }
+        ]
+      }
+    },
+    {
+      "id": "madrid-intereses-del-conyuge-quitan-la-reduccion",
+      "comunidad": "madrid",
+      "unidad": "matrimonio",
+      "personas": [
+        {
+          "nacimiento": 1985,
+          "hijos": [],
+          "pagadores": [
+            {
+              "tipo": "empresa",
+              "dinerario": "17000.00",
+              "especie": "0.00",
+              "ingresoACuenta": "0.00",
+              "ingresoACuentaRepercutido": "0.00",
+              "seguridadSocial": "1101.60",
+              "retencion": "2720.00"
+            }
+          ]
+        },
+        {
+          "nacimiento": 1986,
+          "hijos": [],
+          "pagadores": [],
+          "ahorro": {
+            "intereses": "7000.00",
+            "dividendos": "0.00",
+            "gastos": "0.00",
+            "retencion": "1330.00"
+          }
+        }
+      ],
+      "hijosEnConjunta": [],
+      "simulador": {
+        "conjunta": {
+          "baseGeneral": "10498.40",
+          "baseAhorro": "7000.00",
+          "minimoEstatal": "5550.00",
+          "minimoAutonomico": "5956.65",
+          "0545": "1145.10",
+          "0546": "1061.04",
+          "deduccionComunidad": "0.00",
+          "0414": "0.00",
+          "0595": "2206.14",
+          "retenciones": "4050.00",
+          "resultado": "-1843.86"
+        },
+        "individual": [
+          {
+            "baseGeneral": "8427.60",
+            "baseAhorro": "0.00",
+            "minimoEstatal": "5550.00",
+            "minimoAutonomico": "5956.65",
+            "0545": "273.37",
+            "0546": "210.03",
+            "deduccionComunidad": "0.00",
+            "0414": "255.20",
+            "0595": "228.20",
+            "retenciones": "2720.00",
+            "resultado": "-2491.80"
+          },
+          {
+            "baseGeneral": "0.00",
+            "baseAhorro": "7000.00",
+            "minimoEstatal": "5550.00",
+            "minimoAutonomico": "5956.65",
+            "0545": "147.75",
+            "0546": "109.12",
+            "deduccionComunidad": "0.00",
+            "0414": "0.00",
+            "0595": "256.87",
+            "retenciones": "1330.00",
+            "resultado": "-1073.13"
+          }
+        ]
+      }
+    },
+    {
+      "id": "madrid-mayores-de-65-y-de-75",
+      "comunidad": "madrid",
+      "unidad": "matrimonio",
+      "personas": [
+        {
+          "nacimiento": 1955,
+          "hijos": [],
+          "pagadores": [
+            {
+              "tipo": "empresa",
+              "dinerario": "30000.00",
+              "especie": "0.00",
+              "ingresoACuenta": "0.00",
+              "ingresoACuentaRepercutido": "0.00",
+              "seguridadSocial": "1944.00",
+              "retencion": "4800.00"
+            }
+          ]
+        },
+        {
+          "nacimiento": 1948,
+          "hijos": [],
+          "pagadores": [
+            {
+              "tipo": "empresa",
+              "dinerario": "12000.00",
+              "especie": "0.00",
+              "ingresoACuenta": "0.00",
+              "ingresoACuentaRepercutido": "0.00",
+              "seguridadSocial": "777.60",
+              "retencion": "240.00"
+            }
+          ]
+        }
+      ],
+      "hijosEnConjunta": [],
+      "simulador": {
+        "conjunta": {
+          "baseGeneral": "33878.40",
+          "baseAhorro": "0.00",
+          "minimoEstatal": "9250.00",
+          "minimoAutonomico": "9927.75",
+          "0545": "3285.76",
+          "0546": "2799.51",
+          "deduccionComunidad": "0.00",
+          "0414": "0.00",
+          "0595": "6085.27",
+          "retenciones": "5040.00",
+          "resultado": "1045.27"
+        },
+        "individual": [
+          {
+            "baseGeneral": "26056.00",
+            "baseAhorro": "0.00",
+            "minimoEstatal": "6700.00",
+            "minimoAutonomico": "7190.91",
+            "0545": "2354.65",
+            "0546": "2030.88",
+            "deduccionComunidad": "0.00",
+            "0414": "0.00",
+            "0595": "4385.53",
+            "retenciones": "4800.00",
+            "resultado": "-414.47"
+          },
+          {
+            "baseGeneral": "1920.40",
+            "baseAhorro": "0.00",
+            "minimoEstatal": "8100.00",
+            "minimoAutonomico": "8693.49",
+            "0545": "0.00",
+            "0546": "0.00",
+            "deduccionComunidad": "0.00",
+            "0414": "0.00",
+            "0595": "0.00",
+            "retenciones": "240.00",
+            "resultado": "-240.00"
+          }
+        ]
+      }
+    },
+    {
+      "id": "madrid-paro-del-conyuge",
+      "comunidad": "madrid",
+      "unidad": "matrimonio",
+      "personas": [
+        {
+          "nacimiento": 1985,
+          "hijos": [],
+          "pagadores": [
+            {
+              "tipo": "empresa",
+              "dinerario": "16800.00",
+              "especie": "0.00",
+              "ingresoACuenta": "0.00",
+              "ingresoACuentaRepercutido": "0.00",
+              "seguridadSocial": "1088.64",
+              "retencion": "2688.00"
+            }
+          ]
+        },
+        {
+          "nacimiento": 1986,
+          "hijos": [],
+          "pagadores": [
+            {
+              "tipo": "paro",
+              "dinerario": "4000.00",
+              "especie": "0.00",
+              "ingresoACuenta": "0.00",
+              "ingresoACuentaRepercutido": "0.00",
+              "seguridadSocial": "0.00",
+              "retencion": "0.00"
+            }
+          ]
+        }
+      ],
+      "hijosEnConjunta": [],
+      "simulador": {
+        "conjunta": {
+          "baseGeneral": "14270.16",
+          "baseAhorro": "0.00",
+          "minimoEstatal": "5550.00",
+          "minimoAutonomico": "5956.65",
+          "0545": "873.92",
+          "0546": "726.62",
+          "deduccionComunidad": "0.00",
+          "0414": "295.20",
+          "0595": "1305.34",
+          "retenciones": "2688.00",
+          "resultado": "-1382.66"
+        },
+        "individual": [
+          {
+            "baseGeneral": "7913.24",
+            "baseAhorro": "0.00",
+            "minimoEstatal": "5550.00",
+            "minimoAutonomico": "5956.65",
+            "0545": "224.51",
+            "0546": "166.31",
+            "deduccionComunidad": "0.00",
+            "0414": "295.20",
+            "0595": "95.62",
+            "retenciones": "2688.00",
+            "resultado": "-2592.38"
+          },
+          {
+            "baseGeneral": "0.00",
+            "baseAhorro": "0.00",
+            "minimoEstatal": "5550.00",
+            "minimoAutonomico": "5956.65",
+            "0545": "0.00",
+            "0546": "0.00",
+            "deduccionComunidad": "0.00",
+            "0414": "0.00",
+            "0595": "0.00",
+            "retenciones": "0.00",
+            "resultado": "0.00"
+          }
+        ]
+      }
+    },
+    {
+      "id": "madrid-paro-del-conyuge-quita-la-deduccion",
+      "comunidad": "madrid",
+      "unidad": "matrimonio",
+      "personas": [
+        {
+          "nacimiento": 1985,
+          "hijos": [],
+          "pagadores": [
+            {
+              "tipo": "empresa",
+              "dinerario": "16800.00",
+              "especie": "0.00",
+              "ingresoACuenta": "0.00",
+              "ingresoACuentaRepercutido": "0.00",
+              "seguridadSocial": "1088.64",
+              "retencion": "2688.00"
+            }
+          ]
+        },
+        {
+          "nacimiento": 1986,
+          "hijos": [],
+          "pagadores": [
+            {
+              "tipo": "paro",
+              "dinerario": "8000.00",
+              "especie": "0.00",
+              "ingresoACuenta": "0.00",
+              "ingresoACuentaRepercutido": "0.00",
+              "seguridadSocial": "300.00",
+              "retencion": "100.00"
+            }
+          ]
+        }
+      ],
+      "hijosEnConjunta": [],
+      "simulador": {
+        "conjunta": {
+          "baseGeneral": "18011.36",
+          "baseAhorro": "0.00",
+          "minimoEstatal": "5550.00",
+          "minimoAutonomico": "5956.65",
+          "0545": "1322.86",
+          "0546": "1126.93",
+          "deduccionComunidad": "0.00",
+          "0414": "0.00",
+          "0595": "2449.79",
+          "retenciones": "2788.00",
+          "resultado": "-338.21"
+        },
+        "individual": [
+          {
+            "baseGeneral": "7913.24",
+            "baseAhorro": "0.00",
+            "minimoEstatal": "5550.00",
+            "minimoAutonomico": "5956.65",
+            "0545": "224.51",
+            "0546": "166.31",
+            "deduccionComunidad": "0.00",
+            "0414": "295.20",
+            "0595": "95.62",
+            "retenciones": "2688.00",
+            "resultado": "-2592.38"
+          },
+          {
+            "baseGeneral": "0.00",
+            "baseAhorro": "0.00",
+            "minimoEstatal": "5550.00",
+            "minimoAutonomico": "5956.65",
+            "0545": "0.00",
+            "0546": "0.00",
+            "deduccionComunidad": "0.00",
+            "0414": "0.00",
+            "0595": "0.00",
+            "retenciones": "100.00",
+            "resultado": "-100.00"
+          }
+        ]
+      }
+    },
+    {
+      "id": "madrid-perdidas-anteriores-de-los-dos-tope-comun",
+      "comunidad": "madrid",
+      "unidad": "matrimonio",
+      "personas": [
+        {
+          "nacimiento": 1985,
+          "hijos": [],
+          "pagadores": [
+            {
+              "tipo": "empresa",
+              "dinerario": "30000.00",
+              "especie": "0.00",
+              "ingresoACuenta": "0.00",
+              "ingresoACuentaRepercutido": "0.00",
+              "seguridadSocial": "1944.00",
+              "retencion": "4800.00"
+            }
+          ],
+          "ventas": {
+            "gananciasFondos": "0.00",
+            "gananciasOtras": "0.00",
+            "perdidas": "0.00",
+            "perdidasAnteriores": "1200.00",
+            "retencion": "0.00"
+          }
+        },
+        {
+          "nacimiento": 1986,
+          "hijos": [],
+          "pagadores": [
+            {
+              "tipo": "empresa",
+              "dinerario": "25000.00",
+              "especie": "0.00",
+              "ingresoACuenta": "0.00",
+              "ingresoACuentaRepercutido": "0.00",
+              "seguridadSocial": "1620.00",
+              "retencion": "4000.00"
+            }
+          ],
+          "ahorro": {
+            "intereses": "2000.00",
+            "dividendos": "0.00",
+            "gastos": "0.00",
+            "retencion": "380.00"
+          },
+          "ventas": {
+            "gananciasFondos": "0.00",
+            "gananciasOtras": "0.00",
+            "perdidas": "0.00",
+            "perdidasAnteriores": "900.00",
+            "retencion": "0.00"
+          }
+        }
+      ],
+      "hijosEnConjunta": [],
+      "simulador": {
+        "conjunta": {
+          "baseGeneral": "46036.00",
+          "baseAhorro": "1500.00",
+          "minimoEstatal": "5550.00",
+          "minimoAutonomico": "5956.65",
+          "0545": "5982.66",
+          "0546": "5323.80",
+          "deduccionComunidad": "0.00",
+          "0414": "0.00",
+          "0595": "11306.46",
+          "retenciones": "9180.00",
+          "resultado": "2126.46"
+        },
+        "individual": [
+          {
+            "baseGeneral": "26056.00",
+            "baseAhorro": "0.00",
+            "minimoEstatal": "5550.00",
+            "minimoAutonomico": "5956.65",
+            "0545": "2463.90",
+            "0546": "2135.79",
+            "deduccionComunidad": "0.00",
+            "0414": "0.00",
+            "0595": "4599.69",
+            "retenciones": "4800.00",
+            "resultado": "-200.31"
+          },
+          {
+            "baseGeneral": "21380.00",
+            "baseAhorro": "1500.00",
+            "minimoEstatal": "5550.00",
+            "minimoAutonomico": "5956.65",
+            "0545": "1905.00",
+            "0546": "1679.76",
+            "deduccionComunidad": "0.00",
+            "0414": "0.00",
+            "0595": "3584.76",
+            "retenciones": "4380.00",
+            "resultado": "-795.24"
+          }
+        ]
+      }
+    },
+    {
+      "id": "madrid-perdidas-anteriores-de-uno",
+      "comunidad": "madrid",
+      "unidad": "matrimonio",
+      "personas": [
+        {
+          "nacimiento": 1985,
+          "hijos": [],
+          "pagadores": [
+            {
+              "tipo": "empresa",
+              "dinerario": "30000.00",
+              "especie": "0.00",
+              "ingresoACuenta": "0.00",
+              "ingresoACuentaRepercutido": "0.00",
+              "seguridadSocial": "1944.00",
+              "retencion": "4800.00"
+            }
+          ],
+          "ventas": {
+            "gananciasFondos": "0.00",
+            "gananciasOtras": "0.00",
+            "perdidas": "0.00",
+            "perdidasAnteriores": "4000.00",
+            "retencion": "0.00"
+          }
+        },
+        {
+          "nacimiento": 1986,
+          "hijos": [],
+          "pagadores": [
+            {
+              "tipo": "empresa",
+              "dinerario": "25000.00",
+              "especie": "0.00",
+              "ingresoACuenta": "0.00",
+              "ingresoACuentaRepercutido": "0.00",
+              "seguridadSocial": "1620.00",
+              "retencion": "4000.00"
+            }
+          ],
+          "ventas": {
+            "gananciasFondos": "5000.00",
+            "gananciasOtras": "0.00",
+            "perdidas": "0.00",
+            "perdidasAnteriores": "0.00",
+            "retencion": "950.00"
+          }
+        }
+      ],
+      "hijosEnConjunta": [],
+      "simulador": {
+        "conjunta": {
+          "baseGeneral": "46036.00",
+          "baseAhorro": "1000.00",
+          "minimoEstatal": "5550.00",
+          "minimoAutonomico": "5956.65",
+          "0545": "5935.16",
+          "0546": "5276.30",
+          "deduccionComunidad": "0.00",
+          "0414": "0.00",
+          "0595": "11211.46",
+          "retenciones": "9750.00",
+          "resultado": "1461.46"
+        },
+        "individual": [
+          {
+            "baseGeneral": "26056.00",
+            "baseAhorro": "0.00",
+            "minimoEstatal": "5550.00",
+            "minimoAutonomico": "5956.65",
+            "0545": "2463.90",
+            "0546": "2135.79",
+            "deduccionComunidad": "0.00",
+            "0414": "0.00",
+            "0595": "4599.69",
+            "retenciones": "4800.00",
+            "resultado": "-200.31"
+          },
+          {
+            "baseGeneral": "21380.00",
+            "baseAhorro": "5000.00",
+            "minimoEstatal": "5550.00",
+            "minimoAutonomico": "5956.65",
+            "0545": "2237.50",
+            "0546": "2012.26",
+            "deduccionComunidad": "0.00",
+            "0414": "0.00",
+            "0595": "4249.76",
+            "retenciones": "4950.00",
+            "resultado": "-700.24"
+          }
+        ]
+      }
+    },
+    {
+      "id": "madrid-perdidas-de-uno-e-intereses-del-otro",
+      "comunidad": "madrid",
+      "unidad": "matrimonio",
+      "personas": [
+        {
+          "nacimiento": 1985,
+          "hijos": [],
+          "pagadores": [
+            {
+              "tipo": "empresa",
+              "dinerario": "30000.00",
+              "especie": "0.00",
+              "ingresoACuenta": "0.00",
+              "ingresoACuentaRepercutido": "0.00",
+              "seguridadSocial": "1944.00",
+              "retencion": "4800.00"
+            }
+          ],
+          "ventas": {
+            "gananciasFondos": "0.00",
+            "gananciasOtras": "0.00",
+            "perdidas": "4000.00",
+            "perdidasAnteriores": "0.00",
+            "retencion": "0.00"
+          }
+        },
+        {
+          "nacimiento": 1986,
+          "hijos": [],
+          "pagadores": [
+            {
+              "tipo": "empresa",
+              "dinerario": "25000.00",
+              "especie": "0.00",
+              "ingresoACuenta": "0.00",
+              "ingresoACuentaRepercutido": "0.00",
+              "seguridadSocial": "1620.00",
+              "retencion": "4000.00"
+            }
+          ],
+          "ahorro": {
+            "intereses": "4000.00",
+            "dividendos": "0.00",
+            "gastos": "0.00",
+            "retencion": "760.00"
+          }
+        }
+      ],
+      "hijosEnConjunta": [],
+      "simulador": {
+        "conjunta": {
+          "baseGeneral": "46036.00",
+          "baseAhorro": "3000.00",
+          "minimoEstatal": "5550.00",
+          "minimoAutonomico": "5956.65",
+          "0545": "6125.16",
+          "0546": "5466.30",
+          "deduccionComunidad": "0.00",
+          "0414": "0.00",
+          "0595": "11591.46",
+          "retenciones": "9560.00",
+          "resultado": "2031.46"
+        },
+        "individual": [
+          {
+            "baseGeneral": "26056.00",
+            "baseAhorro": "0.00",
+            "minimoEstatal": "5550.00",
+            "minimoAutonomico": "5956.65",
+            "0545": "2463.90",
+            "0546": "2135.79",
+            "deduccionComunidad": "0.00",
+            "0414": "0.00",
+            "0595": "4599.69",
+            "retenciones": "4800.00",
+            "resultado": "-200.31"
+          },
+          {
+            "baseGeneral": "21380.00",
+            "baseAhorro": "4000.00",
+            "minimoEstatal": "5550.00",
+            "minimoAutonomico": "5956.65",
+            "0545": "2142.50",
+            "0546": "1917.26",
+            "deduccionComunidad": "0.00",
+            "0414": "0.00",
+            "0595": "4059.76",
+            "retenciones": "4760.00",
+            "resultado": "-700.24"
+          }
+        ]
+      }
+    },
+    {
+      "id": "madrid-perdidas-de-uno-y-ganancias-del-otro",
+      "comunidad": "madrid",
+      "unidad": "matrimonio",
+      "personas": [
+        {
+          "nacimiento": 1985,
+          "hijos": [],
+          "pagadores": [
+            {
+              "tipo": "empresa",
+              "dinerario": "30000.00",
+              "especie": "0.00",
+              "ingresoACuenta": "0.00",
+              "ingresoACuentaRepercutido": "0.00",
+              "seguridadSocial": "1944.00",
+              "retencion": "4800.00"
+            }
+          ],
+          "ventas": {
+            "gananciasFondos": "0.00",
+            "gananciasOtras": "0.00",
+            "perdidas": "4000.00",
+            "perdidasAnteriores": "0.00",
+            "retencion": "0.00"
+          }
+        },
+        {
+          "nacimiento": 1986,
+          "hijos": [],
+          "pagadores": [
+            {
+              "tipo": "empresa",
+              "dinerario": "25000.00",
+              "especie": "0.00",
+              "ingresoACuenta": "0.00",
+              "ingresoACuentaRepercutido": "0.00",
+              "seguridadSocial": "1620.00",
+              "retencion": "4000.00"
+            }
+          ],
+          "ventas": {
+            "gananciasFondos": "5000.00",
+            "gananciasOtras": "0.00",
+            "perdidas": "0.00",
+            "perdidasAnteriores": "0.00",
+            "retencion": "950.00"
+          }
+        }
+      ],
+      "hijosEnConjunta": [],
+      "simulador": {
+        "conjunta": {
+          "baseGeneral": "46036.00",
+          "baseAhorro": "1000.00",
+          "minimoEstatal": "5550.00",
+          "minimoAutonomico": "5956.65",
+          "0545": "5935.16",
+          "0546": "5276.30",
+          "deduccionComunidad": "0.00",
+          "0414": "0.00",
+          "0595": "11211.46",
+          "retenciones": "9750.00",
+          "resultado": "1461.46"
+        },
+        "individual": [
+          {
+            "baseGeneral": "26056.00",
+            "baseAhorro": "0.00",
+            "minimoEstatal": "5550.00",
+            "minimoAutonomico": "5956.65",
+            "0545": "2463.90",
+            "0546": "2135.79",
+            "deduccionComunidad": "0.00",
+            "0414": "0.00",
+            "0595": "4599.69",
+            "retenciones": "4800.00",
+            "resultado": "-200.31"
+          },
+          {
+            "baseGeneral": "21380.00",
+            "baseAhorro": "5000.00",
+            "minimoEstatal": "5550.00",
+            "minimoAutonomico": "5956.65",
+            "0545": "2237.50",
+            "0546": "2012.26",
+            "deduccionComunidad": "0.00",
+            "0414": "0.00",
+            "0595": "4249.76",
+            "retenciones": "4950.00",
+            "resultado": "-700.24"
+          }
+        ]
+      }
+    },
+    {
+      "id": "madrid-salario-minimo-y-sueldo-medio",
+      "comunidad": "madrid",
+      "unidad": "matrimonio",
+      "personas": [
+        {
+          "nacimiento": 1985,
+          "hijos": [],
+          "pagadores": [
+            {
+              "tipo": "empresa",
+              "dinerario": "17000.00",
+              "especie": "0.00",
+              "ingresoACuenta": "0.00",
+              "ingresoACuentaRepercutido": "0.00",
+              "seguridadSocial": "1101.60",
+              "retencion": "2720.00"
+            }
+          ]
+        },
+        {
+          "nacimiento": 1986,
+          "hijos": [],
+          "pagadores": [
+            {
+              "tipo": "empresa",
+              "dinerario": "40000.00",
+              "especie": "0.00",
+              "ingresoACuenta": "0.00",
+              "ingresoACuentaRepercutido": "0.00",
+              "seguridadSocial": "2592.00",
+              "retencion": "6400.00"
+            }
+          ]
+        }
+      ],
+      "hijosEnConjunta": [],
+      "simulador": {
+        "conjunta": {
+          "baseGeneral": "47906.40",
+          "baseAhorro": "0.00",
+          "minimoEstatal": "5550.00",
+          "minimoAutonomico": "5956.65",
+          "0545": "6186.18",
+          "0546": "5506.75",
+          "deduccionComunidad": "0.00",
+          "0414": "0.00",
+          "0595": "11692.93",
+          "retenciones": "9120.00",
+          "resultado": "2572.93"
+        },
+        "individual": [
+          {
+            "baseGeneral": "8427.60",
+            "baseAhorro": "0.00",
+            "minimoEstatal": "5550.00",
+            "minimoAutonomico": "5956.65",
+            "0545": "273.37",
+            "0546": "210.03",
+            "deduccionComunidad": "0.00",
+            "0414": "255.20",
+            "0595": "228.20",
+            "retenciones": "2720.00",
+            "resultado": "-2491.80"
+          },
+          {
+            "baseGeneral": "35408.00",
+            "baseAhorro": "0.00",
+            "minimoEstatal": "5550.00",
+            "minimoAutonomico": "5956.65",
+            "0545": "3873.98",
+            "0546": "3332.84",
+            "deduccionComunidad": "0.00",
+            "0414": "0.00",
+            "0595": "7206.82",
+            "retenciones": "6400.00",
+            "resultado": "806.82"
+          }
+        ]
+      }
+    },
+    {
+      "id": "madrid-sola-con-dos-hijos-sueldo-bajo",
+      "comunidad": "madrid",
+      "unidad": "hijos",
+      "personas": [
+        {
+          "nacimiento": 1985,
+          "hijos": [
+            {
+              "nacimiento": 2014,
+              "reparto": "entero"
+            },
+            {
+              "nacimiento": 2024,
+              "reparto": "entero"
+            }
+          ],
+          "pagadores": [
+            {
+              "tipo": "empresa",
+              "dinerario": "17000.00",
+              "especie": "0.00",
+              "ingresoACuenta": "0.00",
+              "ingresoACuentaRepercutido": "0.00",
+              "seguridadSocial": "1101.60",
+              "retencion": "2720.00"
+            }
+          ]
+        }
+      ],
+      "hijosEnConjunta": [
+        {
+          "nacimiento": 2014,
+          "reparto": "entero"
+        },
+        {
+          "nacimiento": 2024,
+          "reparto": "entero"
+        }
+      ],
+      "simulador": {
+        "conjunta": {
+          "baseGeneral": "6277.60",
+          "baseAhorro": "0.00",
+          "minimoEstatal": "13450.00",
+          "minimoAutonomico": "14435.49",
+          "0545": "0.00",
+          "0546": "0.00",
+          "deduccionComunidad": "0.00",
+          "0414": "0.00",
+          "0595": "0.00",
+          "retenciones": "2720.00",
+          "resultado": "-2720.00"
+        },
+        "individual": [
+          {
+            "baseGeneral": "8427.60",
+            "baseAhorro": "0.00",
+            "minimoEstatal": "13450.00",
+            "minimoAutonomico": "14435.49",
+            "0545": "0.00",
+            "0546": "0.00",
+            "deduccionComunidad": "0.00",
+            "0414": "0.00",
+            "0595": "0.00",
+            "retenciones": "2720.00",
+            "resultado": "-2720.00"
+          }
+        ]
+      }
+    },
+    {
+      "id": "madrid-sola-con-sueldo-alto",
+      "comunidad": "madrid",
+      "unidad": "hijos",
+      "personas": [
+        {
+          "nacimiento": 1985,
+          "hijos": [
+            {
+              "nacimiento": 2016,
+              "reparto": "entero"
+            }
+          ],
+          "pagadores": [
+            {
+              "tipo": "empresa",
+              "dinerario": "60000.00",
+              "especie": "0.00",
+              "ingresoACuenta": "0.00",
+              "ingresoACuentaRepercutido": "0.00",
+              "seguridadSocial": "3817.63",
+              "retencion": "9600.00"
+            }
+          ]
+        }
+      ],
+      "hijosEnConjunta": [
+        {
+          "nacimiento": 2016,
+          "reparto": "entero"
+        }
+      ],
+      "simulador": {
+        "conjunta": {
+          "baseGeneral": "52032.37",
+          "baseAhorro": "0.00",
+          "minimoEstatal": "7950.00",
+          "minimoAutonomico": "8532.50",
+          "0545": "6721.49",
+          "0546": "6005.72",
+          "deduccionComunidad": "0.00",
+          "0414": "0.00",
+          "0595": "12727.21",
+          "retenciones": "9600.00",
+          "resultado": "3127.21"
+        },
+        "individual": [
+          {
+            "baseGeneral": "54182.37",
+            "baseAhorro": "0.00",
+            "minimoEstatal": "7950.00",
+            "minimoAutonomico": "8532.50",
+            "0545": "7119.24",
+            "0546": "6379.82",
+            "deduccionComunidad": "0.00",
+            "0414": "0.00",
+            "0595": "13499.06",
+            "retenciones": "9600.00",
+            "resultado": "3899.06"
+          }
+        ]
+      }
+    },
+    {
+      "id": "madrid-sola-con-un-hijo",
+      "comunidad": "madrid",
+      "unidad": "hijos",
+      "personas": [
+        {
+          "nacimiento": 1985,
+          "hijos": [
+            {
+              "nacimiento": 2016,
+              "reparto": "entero"
+            }
+          ],
+          "pagadores": [
+            {
+              "tipo": "empresa",
+              "dinerario": "30000.00",
+              "especie": "0.00",
+              "ingresoACuenta": "0.00",
+              "ingresoACuentaRepercutido": "0.00",
+              "seguridadSocial": "1944.00",
+              "retencion": "4800.00"
+            }
+          ]
+        }
+      ],
+      "hijosEnConjunta": [
+        {
+          "nacimiento": 2016,
+          "reparto": "entero"
+        }
+      ],
+      "simulador": {
+        "conjunta": {
+          "baseGeneral": "23906.00",
+          "baseAhorro": "0.00",
+          "minimoEstatal": "7950.00",
+          "minimoAutonomico": "8532.50",
+          "0545": "1913.40",
+          "0546": "1641.65",
+          "deduccionComunidad": "0.00",
+          "0414": "0.00",
+          "0595": "3555.05",
+          "retenciones": "4800.00",
+          "resultado": "-1244.95"
+        },
+        "individual": [
+          {
+            "baseGeneral": "26056.00",
+            "baseAhorro": "0.00",
+            "minimoEstatal": "7950.00",
+            "minimoAutonomico": "8532.50",
+            "0545": "2235.90",
+            "0546": "1916.85",
+            "deduccionComunidad": "0.00",
+            "0414": "0.00",
+            "0595": "4152.75",
+            "retenciones": "4800.00",
+            "resultado": "-647.25"
+          }
+        ]
+      }
+    },
+    {
+      "id": "madrid-sola-hijos-a-medias",
+      "comunidad": "madrid",
+      "unidad": "hijos",
+      "personas": [
+        {
+          "nacimiento": 1985,
+          "hijos": [
+            {
+              "nacimiento": 2016,
+              "reparto": "mitad"
+            },
+            {
+              "nacimiento": 2024,
+              "reparto": "mitad"
+            }
+          ],
+          "pagadores": [
+            {
+              "tipo": "empresa",
+              "dinerario": "30000.00",
+              "especie": "0.00",
+              "ingresoACuenta": "0.00",
+              "ingresoACuentaRepercutido": "0.00",
+              "seguridadSocial": "1944.00",
+              "retencion": "4800.00"
+            }
+          ]
+        }
+      ],
+      "hijosEnConjunta": [
+        {
+          "nacimiento": 2016,
+          "reparto": "mitad"
+        },
+        {
+          "nacimiento": 2024,
+          "reparto": "mitad"
+        }
+      ],
+      "simulador": {
+        "conjunta": {
+          "baseGeneral": "23906.00",
+          "baseAhorro": "0.00",
+          "minimoEstatal": "9500.00",
+          "minimoAutonomico": "10196.08",
+          "0545": "1766.15",
+          "0546": "1500.24",
+          "deduccionComunidad": "0.00",
+          "0414": "0.00",
+          "0595": "3266.39",
+          "retenciones": "4800.00",
+          "resultado": "-1533.61"
+        },
+        "individual": [
+          {
+            "baseGeneral": "26056.00",
+            "baseAhorro": "0.00",
+            "minimoEstatal": "9500.00",
+            "minimoAutonomico": "10196.08",
+            "0545": "2088.65",
+            "0546": "1775.44",
+            "deduccionComunidad": "0.00",
+            "0414": "0.00",
+            "0595": "3864.09",
+            "retenciones": "4800.00",
+            "resultado": "-935.91"
+          }
+        ]
+      }
+    },
+    {
+      "id": "madrid-sola-la-rebaja-pasa-al-ahorro",
+      "comunidad": "madrid",
+      "unidad": "hijos",
+      "personas": [
+        {
+          "nacimiento": 1985,
+          "hijos": [
+            {
+              "nacimiento": 2012,
+              "reparto": "entero"
+            }
+          ],
+          "pagadores": [
+            {
+              "tipo": "empresa",
+              "dinerario": "9000.00",
+              "especie": "0.00",
+              "ingresoACuenta": "0.00",
+              "ingresoACuentaRepercutido": "0.00",
+              "seguridadSocial": "583.20",
+              "retencion": "180.00"
+            }
+          ],
+          "ahorro": {
+            "intereses": "6000.00",
+            "dividendos": "0.00",
+            "gastos": "0.00",
+            "retencion": "1140.00"
+          }
+        }
+      ],
+      "hijosEnConjunta": [
+        {
+          "nacimiento": 2012,
+          "reparto": "entero"
+        }
+      ],
+      "simulador": {
+        "conjunta": {
+          "baseGeneral": "0.00",
+          "baseAhorro": "3850.00",
+          "minimoEstatal": "7950.00",
+          "minimoAutonomico": "8532.50",
+          "0545": "0.00",
+          "0546": "0.00",
+          "deduccionComunidad": "0.00",
+          "0414": "0.00",
+          "0595": "0.00",
+          "retenciones": "1320.00",
+          "resultado": "-1320.00"
+        },
+        "individual": [
+          {
+            "baseGeneral": "0.00",
+            "baseAhorro": "6000.00",
+            "minimoEstatal": "7950.00",
+            "minimoAutonomico": "8532.50",
+            "0545": "0.00",
+            "0546": "0.00",
+            "deduccionComunidad": "0.00",
+            "0414": "0.00",
+            "0595": "0.00",
+            "retenciones": "1320.00",
+            "resultado": "-1320.00"
+          }
+        ]
+      }
+    },
+    {
+      "id": "madrid-solo-intereses-la-rebaja-pasa-al-ahorro",
+      "comunidad": "madrid",
+      "unidad": "matrimonio",
+      "personas": [
+        {
+          "nacimiento": 1985,
+          "hijos": [],
+          "pagadores": [],
+          "ahorro": {
+            "intereses": "5000.00",
+            "dividendos": "0.00",
+            "gastos": "0.00",
+            "retencion": "950.00"
+          }
+        },
+        {
+          "nacimiento": 1986,
+          "hijos": [],
+          "pagadores": [],
+          "ahorro": {
+            "intereses": "9000.00",
+            "dividendos": "0.00",
+            "gastos": "0.00",
+            "retencion": "1710.00"
+          }
+        }
+      ],
+      "hijosEnConjunta": [],
+      "simulador": {
+        "conjunta": {
+          "baseGeneral": "0.00",
+          "baseAhorro": "10600.00",
+          "minimoEstatal": "5550.00",
+          "minimoAutonomico": "5956.65",
+          "0545": "525.75",
+          "0546": "487.12",
+          "deduccionComunidad": "0.00",
+          "0414": "0.00",
+          "0595": "1012.87",
+          "retenciones": "2660.00",
+          "resultado": "-1647.13"
+        },
+        "individual": [
+          {
+            "baseGeneral": "0.00",
+            "baseAhorro": "5000.00",
+            "minimoEstatal": "5550.00",
+            "minimoAutonomico": "5956.65",
+            "0545": "0.00",
+            "0546": "0.00",
+            "deduccionComunidad": "0.00",
+            "0414": "0.00",
+            "0595": "0.00",
+            "retenciones": "950.00",
+            "resultado": "-950.00"
+          },
+          {
+            "baseGeneral": "0.00",
+            "baseAhorro": "9000.00",
+            "minimoEstatal": "5550.00",
+            "minimoAutonomico": "5956.65",
+            "0545": "357.75",
+            "0546": "319.12",
+            "deduccionComunidad": "0.00",
+            "0414": "0.00",
+            "0595": "676.87",
+            "retenciones": "1710.00",
+            "resultado": "-1033.13"
+          }
+        ]
+      }
+    },
+    {
+      "id": "madrid-sueldo-alto-e-intereses",
+      "comunidad": "madrid",
+      "unidad": "matrimonio",
+      "personas": [
+        {
+          "nacimiento": 1985,
+          "hijos": [],
+          "pagadores": [
+            {
+              "tipo": "empresa",
+              "dinerario": "90000.00",
+              "especie": "0.00",
+              "ingresoACuenta": "0.00",
+              "ingresoACuentaRepercutido": "0.00",
+              "seguridadSocial": "3817.63",
+              "retencion": "14400.00"
+            }
+          ]
+        },
+        {
+          "nacimiento": 1986,
+          "hijos": [],
+          "pagadores": [
+            {
+              "tipo": "empresa",
+              "dinerario": "20000.00",
+              "especie": "0.00",
+              "ingresoACuenta": "0.00",
+              "ingresoACuentaRepercutido": "0.00",
+              "seguridadSocial": "1296.00",
+              "retencion": "3200.00"
+            }
+          ],
+          "ahorro": {
+            "intereses": "8000.00",
+            "dividendos": "0.00",
+            "gastos": "0.00",
+            "retencion": "1520.00"
+          }
+        }
+      ],
+      "hijosEnConjunta": [],
+      "simulador": {
+        "conjunta": {
+          "baseGeneral": "99486.37",
+          "baseAhorro": "8000.00",
+          "minimoEstatal": "5550.00",
+          "minimoAutonomico": "5956.65",
+          "0545": "18087.93",
+          "0546": "16568.80",
+          "deduccionComunidad": "0.00",
+          "0414": "0.00",
+          "0595": "34656.73",
+          "retenciones": "19120.00",
+          "resultado": "15536.73"
+        },
+        "individual": [
+          {
+            "baseGeneral": "84182.37",
+            "baseAhorro": "0.00",
+            "minimoEstatal": "5550.00",
+            "minimoAutonomico": "5956.65",
+            "0545": "13864.53",
+            "0546": "12651.48",
+            "deduccionComunidad": "0.00",
+            "0414": "0.00",
+            "0595": "26516.01",
+            "retenciones": "14400.00",
+            "resultado": "12116.01"
+          },
+          {
+            "baseGeneral": "16704.00",
+            "baseAhorro": "8000.00",
+            "minimoEstatal": "5550.00",
+            "minimoAutonomico": "5956.65",
+            "0545": "1945.98",
+            "0546": "1767.04",
+            "deduccionComunidad": "0.00",
+            "0414": "0.00",
+            "0595": "3713.02",
+            "retenciones": "4720.00",
+            "resultado": "-1006.98"
+          }
+        ]
+      }
+    },
+    {
+      "id": "madrid-sueldo-bajo-y-muy-bajo",
+      "comunidad": "madrid",
+      "unidad": "matrimonio",
+      "personas": [
+        {
+          "nacimiento": 1985,
+          "hijos": [],
+          "pagadores": [
+            {
+              "tipo": "empresa",
+              "dinerario": "14000.00",
+              "especie": "0.00",
+              "ingresoACuenta": "0.00",
+              "ingresoACuentaRepercutido": "0.00",
+              "seguridadSocial": "907.20",
+              "retencion": "280.00"
+            }
+          ]
+        },
+        {
+          "nacimiento": 1986,
+          "hijos": [],
+          "pagadores": [
+            {
+              "tipo": "empresa",
+              "dinerario": "3000.00",
+              "especie": "0.00",
+              "ingresoACuenta": "0.00",
+              "ingresoACuentaRepercutido": "0.00",
+              "seguridadSocial": "194.40",
+              "retencion": "60.00"
+            }
+          ]
+        }
+      ],
+      "hijosEnConjunta": [],
+      "simulador": {
+        "conjunta": {
+          "baseGeneral": "5027.60",
+          "baseAhorro": "0.00",
+          "minimoEstatal": "5550.00",
+          "minimoAutonomico": "5956.65",
+          "0545": "0.00",
+          "0546": "0.00",
+          "deduccionComunidad": "0.00",
+          "0414": "0.00",
+          "0595": "0.00",
+          "retenciones": "340.00",
+          "resultado": "-340.00"
+        },
+        "individual": [
+          {
+            "baseGeneral": "3790.80",
+            "baseAhorro": "0.00",
+            "minimoEstatal": "5550.00",
+            "minimoAutonomico": "5956.65",
+            "0545": "0.00",
+            "0546": "0.00",
+            "deduccionComunidad": "0.00",
+            "0414": "0.00",
+            "0595": "0.00",
+            "retenciones": "280.00",
+            "resultado": "-280.00"
+          },
+          {
+            "baseGeneral": "0.00",
+            "baseAhorro": "0.00",
+            "minimoEstatal": "5550.00",
+            "minimoAutonomico": "5956.65",
+            "0545": "0.00",
+            "0546": "0.00",
+            "deduccionComunidad": "0.00",
+            "0414": "0.00",
+            "0595": "0.00",
+            "retenciones": "60.00",
+            "resultado": "-60.00"
+          }
+        ]
+      }
+    },
+    {
+      "id": "madrid-tres-hijos-un-sueldo",
+      "comunidad": "madrid",
+      "unidad": "matrimonio",
+      "personas": [
+        {
+          "nacimiento": 1985,
+          "hijos": [
+            {
+              "nacimiento": 2008,
+              "reparto": "mitad"
+            },
+            {
+              "nacimiento": 2012,
+              "reparto": "mitad"
+            },
+            {
+              "nacimiento": 2016,
+              "reparto": "mitad"
+            }
+          ],
+          "pagadores": [
+            {
+              "tipo": "empresa",
+              "dinerario": "28000.00",
+              "especie": "0.00",
+              "ingresoACuenta": "0.00",
+              "ingresoACuentaRepercutido": "0.00",
+              "seguridadSocial": "1814.40",
+              "retencion": "4480.00"
+            }
+          ]
+        },
+        {
+          "nacimiento": 1986,
+          "hijos": [
+            {
+              "nacimiento": 2008,
+              "reparto": "mitad"
+            },
+            {
+              "nacimiento": 2012,
+              "reparto": "mitad"
+            },
+            {
+              "nacimiento": 2016,
+              "reparto": "mitad"
+            }
+          ],
+          "pagadores": []
+        }
+      ],
+      "hijosEnConjunta": [
+        {
+          "nacimiento": 2008,
+          "reparto": "entero"
+        },
+        {
+          "nacimiento": 2012,
+          "reparto": "entero"
+        },
+        {
+          "nacimiento": 2016,
+          "reparto": "entero"
+        }
+      ],
+      "simulador": {
+        "conjunta": {
+          "baseGeneral": "20785.60",
+          "baseAhorro": "0.00",
+          "minimoEstatal": "14650.00",
+          "minimoAutonomico": "15830.33",
+          "0545": "753.84",
+          "0546": "567.61",
+          "deduccionComunidad": "0.00",
+          "0414": "0.00",
+          "0595": "1321.45",
+          "retenciones": "4480.00",
+          "resultado": "-3158.55"
+        },
+        "individual": [
+          {
+            "baseGeneral": "24185.60",
+            "baseAhorro": "0.00",
+            "minimoEstatal": "10100.00",
+            "minimoAutonomico": "10893.50",
+            "0545": "1751.09",
+            "0546": "1476.74",
+            "deduccionComunidad": "0.00",
+            "0414": "0.00",
+            "0595": "3227.83",
+            "retenciones": "4480.00",
+            "resultado": "-1252.17"
+          },
+          {
+            "baseGeneral": "0.00",
+            "baseAhorro": "0.00",
+            "minimoEstatal": "10100.00",
+            "minimoAutonomico": "10893.50",
+            "0545": "0.00",
+            "0546": "0.00",
+            "deduccionComunidad": "0.00",
+            "0414": "0.00",
+            "0595": "0.00",
+            "retenciones": "0.00",
+            "resultado": "0.00"
+          }
+        ]
+      }
+    },
+    {
+      "id": "madrid-un-salario-minimo",
+      "comunidad": "madrid",
+      "unidad": "matrimonio",
+      "personas": [
+        {
+          "nacimiento": 1985,
+          "hijos": [],
+          "pagadores": [
+            {
+              "tipo": "empresa",
+              "dinerario": "16576.00",
+              "especie": "0.00",
+              "ingresoACuenta": "0.00",
+              "ingresoACuentaRepercutido": "0.00",
+              "seguridadSocial": "1074.12",
+              "retencion": "2652.00"
+            }
+          ]
+        },
+        {
+          "nacimiento": 1986,
+          "hijos": [],
+          "pagadores": []
+        }
+      ],
+      "hijosEnConjunta": [],
+      "simulador": {
+        "conjunta": {
+          "baseGeneral": "3937.17",
+          "baseAhorro": "0.00",
+          "minimoEstatal": "5550.00",
+          "minimoAutonomico": "5956.65",
+          "0545": "0.00",
+          "0546": "0.00",
+          "deduccionComunidad": "0.00",
+          "0414": "0.00",
+          "0595": "0.00",
+          "retenciones": "2652.00",
+          "resultado": "-2652.00"
+        },
+        "individual": [
+          {
+            "baseGeneral": "7337.17",
+            "baseAhorro": "0.00",
+            "minimoEstatal": "5550.00",
+            "minimoAutonomico": "5956.65",
+            "0545": "169.78",
+            "0546": "117.34",
+            "deduccionComunidad": "0.00",
+            "0414": "287.12",
+            "0595": "0.00",
+            "retenciones": "2652.00",
+            "resultado": "-2652.00"
+          },
+          {
+            "baseGeneral": "0.00",
+            "baseAhorro": "0.00",
+            "minimoEstatal": "5550.00",
+            "minimoAutonomico": "5956.65",
+            "0545": "0.00",
+            "0546": "0.00",
+            "deduccionComunidad": "0.00",
+            "0414": "0.00",
+            "0595": "0.00",
+            "retenciones": "0.00",
+            "resultado": "0.00"
+          }
+        ]
+      }
+    },
+    {
+      "id": "madrid-un-solo-sueldo",
+      "comunidad": "madrid",
+      "unidad": "matrimonio",
+      "personas": [
+        {
+          "nacimiento": 1985,
+          "hijos": [],
+          "pagadores": [
+            {
+              "tipo": "empresa",
+              "dinerario": "40000.00",
+              "especie": "0.00",
+              "ingresoACuenta": "0.00",
+              "ingresoACuentaRepercutido": "0.00",
+              "seguridadSocial": "2592.00",
+              "retencion": "6400.00"
+            }
+          ]
+        },
+        {
+          "nacimiento": 1986,
+          "hijos": [],
+          "pagadores": []
+        }
+      ],
+      "hijosEnConjunta": [],
+      "simulador": {
+        "conjunta": {
+          "baseGeneral": "32008.00",
+          "baseAhorro": "0.00",
+          "minimoEstatal": "5550.00",
+          "minimoAutonomico": "5956.65",
+          "0545": "3356.70",
+          "0546": "2897.64",
+          "deduccionComunidad": "0.00",
+          "0414": "0.00",
+          "0595": "6254.34",
+          "retenciones": "6400.00",
+          "resultado": "-145.66"
+        },
+        "individual": [
+          {
+            "baseGeneral": "35408.00",
+            "baseAhorro": "0.00",
+            "minimoEstatal": "5550.00",
+            "minimoAutonomico": "5956.65",
+            "0545": "3873.98",
+            "0546": "3332.84",
+            "deduccionComunidad": "0.00",
+            "0414": "0.00",
+            "0595": "7206.82",
+            "retenciones": "6400.00",
+            "resultado": "806.82"
+          },
+          {
+            "baseGeneral": "0.00",
+            "baseAhorro": "0.00",
+            "minimoEstatal": "5550.00",
+            "minimoAutonomico": "5956.65",
+            "0545": "0.00",
+            "0546": "0.00",
+            "deduccionComunidad": "0.00",
+            "0414": "0.00",
+            "0595": "0.00",
+            "retenciones": "0.00",
+            "resultado": "0.00"
+          }
+        ]
+      }
+    }
+  ]
+}
