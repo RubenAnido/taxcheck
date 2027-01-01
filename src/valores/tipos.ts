@@ -104,6 +104,15 @@ export interface ValoresEstado {
     otrasRentas: Decimal;
     fuente: Fuente;
   };
+  /** Rebaja de la base en la declaración conjunta (LIRPF, arts. 82 y 84). */
+  conjunta: {
+    matrimonio: Decimal;
+    /** Una persona sola con hijos, si no vive con el otro progenitor. */
+    conHijos: Decimal;
+    /** Solo entran los hijos menores de esta edad el 31 de diciembre. */
+    hijosMenoresDe: number;
+    fuente: Fuente;
+  };
   /** Deducción por maternidad y guardería (LIRPF, art. 81). */
   maternidad: {
     porMes: Decimal;

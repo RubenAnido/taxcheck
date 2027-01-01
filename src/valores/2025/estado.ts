@@ -79,6 +79,12 @@ export const estado2025: ValoresEstado = {
       estado: "definitivo",
     },
   },
+  conjunta: {
+    matrimonio: "3400",
+    conHijos: "2150",
+    hijosMenoresDe: 18,
+    fuente: { ...fuente("arts. 82 y 84"), comprobado: "2027-01-01" },
+  },
   maternidad: {
     porMes: "100",
     altaPosterior: "150",

@@ -1,6 +1,6 @@
 # Plan de la declaración conjunta
 
-**Estado:** aprobado el 1-1-2027. Paso 1 hecho. Desarrolla la entrega 2 de [requisitos.md](requisitos.md).
+**Estado:** aprobado el 1-1-2027. Pasos 1 y 2 hechos. Desarrolla la entrega 2 de [requisitos.md](requisitos.md).
 
 ## Resultado
 
@@ -29,12 +29,12 @@ Todas salen de la Ley 35/2006, arts. 82 a 84.
 
 ### Lo que se comprobó con el simulador
 
-La ley no lo deja del todo claro. Comprobado el 1-1-2027 con 35 casos inventados de 2025 en Renta WEB Open, guardados en [renta-2025-conjunta.json](../pruebas/casos/renta-2025-conjunta.json):
+La ley no lo deja del todo claro. Comprobado el 1-1-2027 con 39 casos inventados de 2025 en Renta WEB Open, guardados en [renta-2025-conjunta.json](../pruebas/casos/renta-2025-conjunta.json):
 
 | Duda | Respuesta |
 |---|---|
 | Los 2.000 € de otros gastos | Se restan **una sola vez**, aunque trabajen los dos |
-| La deducción ligada al salario mínimo | Se mira la **suma de los sueldos**. Con dos salarios mínimos se pierde entera. El paro y los ahorros del otro cuentan para el límite de 6.500 € |
+| La deducción ligada al salario mínimo | Se mira la **suma de los sueldos**. Con dos salarios mínimos se pierde entera. El paro y los ahorros del otro cuentan para el límite de 6.500 €. Su tope se reparte sobre la base de antes de la rebaja |
 | Las pérdidas de uno y las ganancias del otro | **Se restan entre sí**, también las de otros años. El tope del 25 % es común y se calcula sobre los intereses de los dos |
 | La deducción catalana | Es la misma resta, con las cuotas de la declaración conjunta. El simulador no comprueba si hay derecho: eso sigue el manual y mira los pagadores de cada cónyuge |
 

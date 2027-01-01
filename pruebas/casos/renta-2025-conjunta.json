@@ -1,7 +1,7 @@
 {
   "origen": "Renta WEB Open, ejercicio 2025",
   "comparado": "2027-01-01",
-  "nota": "Personas inventadas. «individual» tiene una columna por persona, y «conjunta» es la declaración de todos juntos. 0414 es la diferencia entre la cuota líquida total y la 0595. En el caso catalán se escribió en el simulador un solo pagador con la suma y se marcó la deducción a mano.",
+  "nota": "Personas inventadas. «individual» tiene una columna por persona, y «conjunta» es la declaración de todos juntos. 0414 es la diferencia entre la cuota líquida total y la 0595. Con dos pagadores, en el simulador se escribió uno solo con la suma; la deducción catalana se marcó a mano.",
   "casos": [
     {
       "id": "andalucia-un-solo-sueldo",
@@ -157,6 +157,69 @@
             "0595": "3798.70",
             "retenciones": "4720.00",
             "resultado": "-921.30"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cataluna-sola-con-un-hijo",
+      "comunidad": "cataluna",
+      "unidad": "hijos",
+      "personas": [
+        {
+          "nacimiento": 1985,
+          "hijos": [
+            {
+              "nacimiento": 2016,
+              "reparto": "entero"
+            }
+          ],
+          "pagadores": [
+            {
+              "tipo": "empresa",
+              "dinerario": "30000.00",
+              "especie": "0.00",
+              "ingresoACuenta": "0.00",
+              "ingresoACuentaRepercutido": "0.00",
+              "seguridadSocial": "1944.00",
+              "retencion": "4800.00"
+            }
+          ]
+        }
+      ],
+      "hijosEnConjunta": [
+        {
+          "nacimiento": 2016,
+          "reparto": "entero"
+        }
+      ],
+      "simulador": {
+        "conjunta": {
+          "baseGeneral": "23906.00",
+          "baseAhorro": "0.00",
+          "minimoEstatal": "7950.00",
+          "minimoAutonomico": "7950.00",
+          "0545": "1913.40",
+          "0546": "1924.71",
+          "deduccionComunidad": "0.00",
+          "0414": "0.00",
+          "0595": "3838.11",
+          "retenciones": "4800.00",
+          "resultado": "-961.89"
+        },
+        "individual": [
+          {
+            "baseGeneral": "26056.00",
+            "baseAhorro": "0.00",
+            "minimoEstatal": "7950.00",
+            "minimoAutonomico": "7950.00",
+            "0545": "2235.90",
+            "0546": "2268.71",
+            "deduccionComunidad": "0.00",
+            "0414": "0.00",
+            "0595": "4504.61",
+            "retenciones": "4800.00",
+            "resultado": "-295.39"
           }
         ]
       }
@@ -558,6 +621,69 @@
             "0595": "3278.30",
             "retenciones": "4000.00",
             "resultado": "-721.70"
+          }
+        ]
+      }
+    },
+    {
+      "id": "extremadura-sola-con-sueldo-alto",
+      "comunidad": "extremadura",
+      "unidad": "hijos",
+      "personas": [
+        {
+          "nacimiento": 1985,
+          "hijos": [
+            {
+              "nacimiento": 2016,
+              "reparto": "entero"
+            }
+          ],
+          "pagadores": [
+            {
+              "tipo": "empresa",
+              "dinerario": "60000.00",
+              "especie": "0.00",
+              "ingresoACuenta": "0.00",
+              "ingresoACuentaRepercutido": "0.00",
+              "seguridadSocial": "3817.63",
+              "retencion": "9600.00"
+            }
+          ]
+        }
+      ],
+      "hijosEnConjunta": [
+        {
+          "nacimiento": 2016,
+          "reparto": "entero"
+        }
+      ],
+      "simulador": {
+        "conjunta": {
+          "baseGeneral": "52032.37",
+          "baseAhorro": "0.00",
+          "minimoEstatal": "7950.00",
+          "minimoAutonomico": "7950.00",
+          "0545": "6721.49",
+          "0546": "7234.80",
+          "deduccionComunidad": "0.00",
+          "0414": "0.00",
+          "0595": "13956.29",
+          "retenciones": "9600.00",
+          "resultado": "4356.29"
+        },
+        "individual": [
+          {
+            "baseGeneral": "54182.37",
+            "baseAhorro": "0.00",
+            "minimoEstatal": "7950.00",
+            "minimoAutonomico": "7950.00",
+            "0545": "7119.24",
+            "0546": "7686.30",
+            "deduccionComunidad": "0.00",
+            "0414": "0.00",
+            "0595": "14805.54",
+            "retenciones": "9600.00",
+            "resultado": "5205.54"
           }
         ]
       }
@@ -2076,6 +2202,147 @@
             "0595": "0.00",
             "retenciones": "2720.00",
             "resultado": "-2720.00"
+          }
+        ]
+      }
+    },
+    {
+      "id": "madrid-sola-con-intereses",
+      "comunidad": "madrid",
+      "unidad": "hijos",
+      "personas": [
+        {
+          "nacimiento": 1985,
+          "hijos": [
+            {
+              "nacimiento": 2012,
+              "reparto": "entero"
+            }
+          ],
+          "pagadores": [
+            {
+              "tipo": "empresa",
+              "dinerario": "16800.00",
+              "especie": "0.00",
+              "ingresoACuenta": "0.00",
+              "ingresoACuentaRepercutido": "0.00",
+              "seguridadSocial": "1088.64",
+              "retencion": "2688.00"
+            }
+          ],
+          "ahorro": {
+            "intereses": "2500.00",
+            "dividendos": "0.00",
+            "gastos": "0.00",
+            "retencion": "475.00"
+          }
+        }
+      ],
+      "hijosEnConjunta": [
+        {
+          "nacimiento": 2012,
+          "reparto": "entero"
+        }
+      ],
+      "simulador": {
+        "conjunta": {
+          "baseGeneral": "5763.24",
+          "baseAhorro": "2500.00",
+          "minimoEstatal": "7950.00",
+          "minimoAutonomico": "8532.50",
+          "0545": "29.76",
+          "0546": "0.00",
+          "deduccionComunidad": "0.00",
+          "0414": "0.00",
+          "0595": "29.76",
+          "retenciones": "3163.00",
+          "resultado": "-3133.24"
+        },
+        "individual": [
+          {
+            "baseGeneral": "7913.24",
+            "baseAhorro": "2500.00",
+            "minimoEstatal": "7950.00",
+            "minimoAutonomico": "8532.50",
+            "0545": "234.01",
+            "0546": "178.67",
+            "deduccionComunidad": "0.00",
+            "0414": "0.00",
+            "0595": "412.68",
+            "retenciones": "3163.00",
+            "resultado": "-2750.32"
+          }
+        ]
+      }
+    },
+    {
+      "id": "madrid-sola-con-paro-y-deduccion-limitada",
+      "comunidad": "madrid",
+      "unidad": "hijos",
+      "personas": [
+        {
+          "nacimiento": 1985,
+          "hijos": [
+            {
+              "nacimiento": 2016,
+              "reparto": "entero"
+            }
+          ],
+          "pagadores": [
+            {
+              "tipo": "empresa",
+              "dinerario": "10700.00",
+              "especie": "0.00",
+              "ingresoACuenta": "0.00",
+              "ingresoACuentaRepercutido": "0.00",
+              "seguridadSocial": "693.36",
+              "retencion": "300.00"
+            },
+            {
+              "tipo": "paro",
+              "dinerario": "7200.00",
+              "especie": "0.00",
+              "ingresoACuenta": "0.00",
+              "ingresoACuentaRepercutido": "0.00",
+              "seguridadSocial": "0.00",
+              "retencion": "0.00"
+            }
+          ]
+        }
+      ],
+      "hijosEnConjunta": [
+        {
+          "nacimiento": 2016,
+          "reparto": "entero"
+        }
+      ],
+      "simulador": {
+        "conjunta": {
+          "baseGeneral": "9875.26",
+          "baseAhorro": "0.00",
+          "minimoEstatal": "7950.00",
+          "minimoAutonomico": "8532.50",
+          "0545": "182.90",
+          "0546": "114.14",
+          "deduccionComunidad": "0.00",
+          "0414": "218.45",
+          "0595": "78.59",
+          "retenciones": "300.00",
+          "resultado": "-221.41"
+        },
+        "individual": [
+          {
+            "baseGeneral": "12025.26",
+            "baseAhorro": "0.00",
+            "minimoEstatal": "7950.00",
+            "minimoAutonomico": "8532.50",
+            "0545": "387.15",
+            "0546": "296.89",
+            "deduccionComunidad": "0.00",
+            "0414": "340.00",
+            "0595": "344.04",
+            "retenciones": "300.00",
+            "resultado": "44.04"
           }
         ]
       }

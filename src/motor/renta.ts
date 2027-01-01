@@ -53,6 +53,12 @@ export interface DatosVentas {
   retencion: string;
 }
 
+/** Declaración conjunta de una persona sin cónyuge con sus hijos menores. */
+export interface DatosConjunta {
+  /** Si vive con el padre o la madre de alguno de esos hijos: pierde la rebaja. */
+  conOtroProgenitor: boolean;
+}
+
 export interface DatosRenta {
   nacimiento: number;
   /** Solo los que dan derecho al mínimo: el motor comprueba la edad. */
@@ -60,6 +66,8 @@ export interface DatosRenta {
   pagadores: DatosPagador[];
   ahorro?: DatosAhorro | null;
   ventas?: DatosVentas | null;
+  /** Sin esto, la declaración es individual. */
+  conjunta?: DatosConjunta | null;
 }
 
 export interface RetencionPagador {
@@ -110,6 +118,8 @@ export interface ResultadoRenta {
   rendimientoPrevio: string;
   otrosGastos: string;
   reduccionTrabajo: string;
+  /** Lo que baja la base por declarar juntos: del sueldo y, si sobra, del ahorro. */
+  rebajaConjunta: string;
   /** Lo que tributa con la escala general: el sueldo. */
   baseLiquidable: string;
   /** Intereses, dividendos y ventas. `null` si no hay. */
@@ -313,8 +323,8 @@ function obligacionDeDeclarar(
 
 /**
  * La renta de un año para una persona con uno o varios pagadores, con o sin
- * hijos, en declaración individual, con sus intereses, dividendos y ventas, y sin
- * otras rentas.
+ * hijos, con sus intereses, dividendos y ventas, y sin otras rentas. La declaración
+ * es individual, o conjunta con sus hijos menores si no tiene cónyuge.
  */
 export function calcularRenta(
   datos: DatosRenta,
@@ -329,6 +339,21 @@ export function calcularRenta(
     throw new RangeError(`Año de nacimiento no válido: ${datos.nacimiento}`);
   }
 
+  if (
+    datos.conjunta &&
+    !datos.hijos.some((h) => estado.ejercicio - h.nacimiento < estado.conjunta.hijosMenoresDe)
+  ) {
+    throw new RangeError("Para declarar con los hijos hace falta al menos uno menor de edad");
+  }
+  return calcular(datos, estado, comunidad);
+}
+
+function calcular(
+  datos: DatosRenta,
+  estado: ValoresEstado,
+  comunidad: ValoresComunidad,
+): ResultadoRenta {
+  const edad = estado.ejercicio - datos.nacimiento;
   const hijos = [...datos.hijos].sort((a, b) => a.nacimiento - b.nacimiento);
   for (const { nacimiento } of hijos) {
     const edadHijo = estado.ejercicio - nacimiento;
@@ -382,7 +407,7 @@ export function calcularRenta(
   const pendienteAnterior = perdidasAnteriores.minus(anterioresEnVentas).minus(anterioresEnAhorro);
   const compensado = delAnoEnAhorro.plus(anterioresEnVentas).plus(anterioresEnAhorro);
   const antesDeCompensar = rendimientosAhorro.plus(ganadoEnVentas);
-  const baseAhorro = antesDeCompensar.minus(compensado);
+  const ahorroImponible = antesDeCompensar.minus(compensado);
   // Para perder las ayudas a sueldos bajos, el simulador resta enteras las pérdidas
   // del año y no cuenta las anteriores. Comprobado con Renta WEB Open de 2025 el
   // 31-12-2026.
@@ -449,13 +474,13 @@ export function calcularRenta(
   const muchoAhorro = ahorroComoOtrasRentas.gt(vr.otrasRentas);
   const reduccionTeorica = muchoAhorro ? cero : reduccionPorTrabajo(previo, vr);
   const reduccion = D.min(neto, reduccionTeorica);
-  const base = neto.minus(reduccion);
+  const imponible = neto.minus(reduccion);
   anotar({
     id: "reduccion-trabajo",
     nombre: "Reducción por rendimientos del trabajo",
     queEs: "Una rebaja de los ingresos que tributan, pensada para sueldos bajos.",
     importe: reduccion,
-    operacion: `${e(neto)} − ${e(reduccion)} = ${e(base)}`,
+    operacion: `${e(neto)} − ${e(reduccion)} = ${e(imponible)}`,
     motivo: previo.lt(vr.limite) && muchoAhorro
       ? `No se aplica: tus ahorros te dieron ${e(ahorroComoOtrasRentas)}, sin gastos ni las pérdidas de este año, y el máximo es ${e(new D(vr.otrasRentas))}.`
       : previo.lt(vr.limite)
@@ -511,7 +536,7 @@ export function calcularRenta(
       importe: compensado,
       operacion:
         partes.length > 0
-          ? `Se restan ${partes.join(" + ")}. ${e(antesDeCompensar)} − ${e(compensado)} = ${e(baseAhorro)}`
+          ? `Se restan ${partes.join(" + ")}. ${e(antesDeCompensar)} − ${e(compensado)} = ${e(ahorroImponible)}`
           : `No hay ganancias, intereses ni dividendos de los que restarlas. Quedan ${e(pendiente)}`,
       motivo: `De las ganancias se restan sin límite. De los intereses y dividendos, solo hasta el ${vp.limite} %${
         rendimientosAhorro.gt(0) ? `, que en tu caso son ${e(topePerdidas)}` : ""
@@ -525,6 +550,35 @@ export function calcularRenta(
           : ""
       }`,
       fuentes: [vp.fuente],
+    });
+  }
+
+  // La rebaja por declarar juntos: primero del sueldo y, si sobra, del ahorro.
+  const vc = estado.conjunta;
+  const rebajaTeorica =
+    datos.conjunta && !datos.conjunta.conOtroProgenitor ? new D(vc.conHijos) : cero;
+  const rebajaSueldo = D.min(imponible, rebajaTeorica);
+  const rebajaAhorro = D.min(ahorroImponible, rebajaTeorica.minus(rebajaSueldo));
+  const rebajaConjunta = rebajaSueldo.plus(rebajaAhorro);
+  const base = imponible.minus(rebajaSueldo);
+  const baseAhorro = ahorroImponible.minus(rebajaAhorro);
+  if (datos.conjunta) {
+    anotar({
+      id: "rebaja-conjunta",
+      nombre: "Rebaja por declarar con tus hijos",
+      queEs: "Una cantidad que no tributa cuando una persona sin cónyuge declara junto a sus hijos menores.",
+      importe: rebajaConjunta,
+      operacion: `${e(imponible)} − ${e(rebajaSueldo)} = ${e(base)}${
+        rebajaAhorro.gt(0)
+          ? `. El resto, de tus ahorros: ${e(ahorroImponible)} − ${e(rebajaAhorro)} = ${e(baseAhorro)}`
+          : ""
+      }`,
+      motivo: datos.conjunta.conOtroProgenitor
+        ? "No se aplica: la ley la quita si vives con el padre o la madre de alguno de tus hijos."
+        : rebajaConjunta.lt(rebajaTeorica)
+          ? `Son ${e(rebajaTeorica)}, pero no puede restar más de lo que tributa.`
+          : "Es una cantidad fija. No depende de cuántos hijos tengas ni de lo que ganes.",
+      fuentes: [vc.fuente],
     });
   }
 
@@ -650,9 +704,10 @@ export function calcularRenta(
   const excesoOtras = otrasRentas.gt(vd.otrasRentas);
   const deduccionTeorica =
     sueldo.isZero() || excesoOtras ? cero : deduccionPorSalarioMinimo(sueldo, vd);
-  const cuotaDelSueldo = base.isZero()
+  // El reparto se hace sobre la base de antes de la rebaja por declarar juntos.
+  const cuotaDelSueldo = imponible.isZero()
     ? cero
-    : centimos(sumaGeneral.times(D.min(1, netoDe(previoSueldo).div(base))));
+    : centimos(sumaGeneral.times(D.min(1, netoDe(previoSueldo).div(imponible))));
   const deduccion = D.min(cuotaDelSueldo, deduccionTeorica, sumaLiquida);
   const impuesto = sumaLiquida.minus(deduccion);
   anotar({
@@ -735,7 +790,8 @@ export function calcularRenta(
 
   let ahorroHijos: AhorroHijos | null = null;
   if (hijos.length > 0) {
-    const sin = calcularRenta({ ...datos, hijos: [] }, estado, comunidad);
+    // En conjunta se mantiene la rebaja: aquí solo se mide el mínimo por hijos.
+    const sin = calcular({ ...datos, hijos: [] }, estado, comunidad);
     ahorroHijos = {
       hijos: hijos.map((hijo, i) => ({
         nombre: `Nacido en ${hijo.nacimiento}`,
@@ -772,6 +828,7 @@ export function calcularRenta(
     rendimientoPrevio: texto(previo),
     otrosGastos: texto(otrosGastos),
     reduccionTrabajo: texto(reduccion),
+    rebajaConjunta: texto(rebajaConjunta),
     baseLiquidable: texto(base),
     ahorro: hayAhorro
       ? {
